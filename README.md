@@ -208,11 +208,11 @@ Last Updated: Saturday, November 28th, 2026, 10:55:12 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/) — *Simon Willison's Weblog* `11-27`
-- [OpenAI Countersues Apple for Stealing Trade Secrets](https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1) — *Daring Fireball* `11-27`
-- [Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed](https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&leadSource=article-gifting) — *Daring Fireball* `11-27`
-- [UI style guides](https://aresluna.org/ui-style-guides) — *Aresluna* `11-27`
-- [Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized](https://minimaxir.com/2026/11/opus-fable/) — *Max Woolf's Blog* `11-27`
+- [The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving) — *Giles' blog* `11-28`
+- [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/) — *John D. Cook* `11-28`
+- [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026) — *Construction Physics* `11-28`
+- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — *Simon Willison's Weblog* `11-28`
+- [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/) — *John D. Cook* `11-28`
 <!--BLOG_RADAR:end-->
 
 ---
