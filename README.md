@@ -208,11 +208,11 @@ Last Updated: Sunday, November 29th, 2026, 1:05:59 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [The Shaving of Yaks is a difficult matter](https://www.gilesthomas.com/2026/11/yak-shaving) — *Giles' blog* `11-28`
-- [Measures of graph robustness](https://www.johndcook.com/blog/2026/11/28/graph-robustness/) — *John D. Cook* `11-28`
-- [Reading List 11/28/2026](https://www.construction-physics.com/p/reading-list-11282026) — *Construction Physics* `11-28`
-- [Code-driven AI illustrations are more useful than images from dedicated image models](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/) — *Simon Willison's Weblog* `11-28`
-- [Sets of equiangular lines](https://www.johndcook.com/blog/2026/11/28/equiangular-lines/) — *John D. Cook* `11-28`
+- [Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/) — *seangoedecke.com RSS feed* `11-29`
+- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `11-28`
+- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `11-28`
+- [An elementary refutation of ETH](https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/) — *John D. Cook* `11-28`
+- [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/) — *John D. Cook* `11-28`
 <!--BLOG_RADAR:end-->
 
 ---
