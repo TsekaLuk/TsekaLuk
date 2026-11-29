@@ -208,11 +208,11 @@ Last Updated: Sunday, November 29th, 2026, 10:53:58 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/) — *John D. Cook* `11-29`
+- [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/) — *Daring Fireball* `11-29`
+- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) — *Terence Eden’s Blog* `11-29`
+- [Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser](https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html) — *Jayden’s Blog* `11-29`
 - [Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/) — *seangoedecke.com RSS feed* `11-29`
-- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `11-28`
-- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `11-28`
-- [An elementary refutation of ETH](https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/) — *John D. Cook* `11-28`
-- [Cryptography in the Age of AI](https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/) — *John D. Cook* `11-28`
 <!--BLOG_RADAR:end-->
 
 ---
