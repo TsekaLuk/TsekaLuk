@@ -208,11 +208,11 @@ Last Updated: Monday, November 30th, 2026, 1:44:40 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Block designs as matrices](https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/) — *John D. Cook* `11-29`
-- [Ladybird Is Now in Alpha](https://ladybird.org/posts/alpha/) — *Daring Fireball* `11-29`
-- [Your family should have a shared two-factor authentication code](https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/) — *Terence Eden’s Blog* `11-29`
-- [Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser](https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html) — *Jayden’s Blog* `11-29`
-- [Just pick the smarter model](https://seangoedecke.com/just-pick-the-smarter-model/) — *seangoedecke.com RSS feed* `11-29`
+- [Refurb weekend: Silicon Graphics Fuel ... times two](https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html) — *Old Vintage Computing Research* `11-30`
+- [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/) — *Troy Hunt* `11-30`
+- [Extending the Riemann Hypothesis](https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/) — *John D. Cook* `11-30`
+- [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) — *Simon Willison's Weblog* `11-29`
+- [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) — *Simon Willison's Weblog* `11-29`
 <!--BLOG_RADAR:end-->
 
 ---
