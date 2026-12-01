@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 1st, 2026, 2:03:38 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Refurb weekend: Silicon Graphics Fuel ... times two](https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html) — *Old Vintage Computing Research* `11-30`
-- [Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis](https://www.troyhunt.com/weekly-update-532/) — *Troy Hunt* `11-30`
-- [Extending the Riemann Hypothesis](https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/) — *John D. Cook* `11-30`
-- [Lenny's Podcast: Coding is solved—now what do we do? - Simon Willison](https://simonwillison.net/2026/Nov/29/lennys-podcast/) — *Simon Willison's Weblog* `11-29`
-- [sqlite-utils 4.2.2](https://simonwillison.net/2026/Nov/29/sqlite-utils/) — *Simon Willison's Weblog* `11-29`
+- [A Closer Look at Claude’s Mac ‘Apps’](https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/) — *Daring Fireball* `11-30`
+- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) — *Simon Willison's Weblog* `11-30`
+- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `11-30`
+- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `11-30`
+- [Version control is not the same as version numbers](https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/) — *The Old New Thing* `11-30`
 <!--BLOG_RADAR:end-->
 
 ---
