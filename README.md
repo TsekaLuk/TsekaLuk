@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 1st, 2026, 9:45:19 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [A Closer Look at Claude’s Mac ‘Apps’](https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/) — *Daring Fireball* `11-30`
-- [Week Progress](https://simonwillison.net/2026/Nov/30/week-progress/) — *Simon Willison's Weblog* `11-30`
-- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `11-30`
-- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `11-30`
-- [Version control is not the same as version numbers](https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/) — *The Old New Thing* `11-30`
+- [Michael Caine Dies at 93](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl) — *Daring Fireball* `12-01`
+- [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) — *Simon Willison's Weblog* `12-01`
+- [Warren Buffett Dies at Age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166) — *Daring Fireball* `12-01`
+- [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/) — *Simon Willison's Weblog* `12-01`
+- [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) — *Simon Willison's Weblog* `12-01`
 <!--BLOG_RADAR:end-->
 
 ---
