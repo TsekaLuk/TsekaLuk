@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 2nd, 2026, 10:46:49 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Michael Caine Dies at 93](https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl) — *Daring Fireball* `12-01`
-- [Large CSV imports in Datasette (Datasette Advent Day 1)](https://simonwillison.net/2026/Dec/1/large-csv-imports-in-datasette-datasette-advent-day-1/) — *Simon Willison's Weblog* `12-01`
-- [Warren Buffett Dies at Age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166) — *Daring Fireball* `12-01`
-- [datasette 1.0a46](https://simonwillison.net/2026/Dec/1/datasette-2/) — *Simon Willison's Weblog* `12-01`
-- [ty 1.0](https://simonwillison.net/2026/Dec/1/ty/) — *Simon Willison's Weblog* `12-01`
+- [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — *Simon Willison's Weblog* `12-03`
+- [Privacy horse trading](https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/) — *John D. Cook* `12-03`
+- [The invariant subspace problem](https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/) — *John D. Cook* `12-03`
+- [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers) — *Daring Fireball* `12-03`
+- [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — *Simon Willison's Weblog* `12-02`
 <!--BLOG_RADAR:end-->
 
 ---

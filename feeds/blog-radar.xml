@@ -4,7 +4,140 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:53:46 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:50:00 +0000</lastBuildDate>
+    <item>
+      <title>Quoting Matthew Prince</title>
+      <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
+      <pubDate>Thu, 03 Dec 2026 05:06:41 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Privacy horse trading</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:48:07 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>The invariant subspace problem</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/</guid>
+      <pubDate>Thu, 03 Dec 2026 02:19:56 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers</title>
+      <link>https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers</link>
+      <guid isPermaLink="true">https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers</guid>
+      <pubDate>Thu, 03 Dec 2026 00:31:16 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Datasette Charts: Datasette Advent Day 2</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette-charts/</guid>
+      <pubDate>Wed, 02 Dec 2026 23:59:03 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Top Five Takeaways From Jensen Huang’s Transcribed Interview With the House Foreign Affairs Committee</title>
+      <link>https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee</link>
+      <guid isPermaLink="true">https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee</guid>
+      <pubDate>Wed, 02 Dec 2026 23:05:41 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Prepper Cryptography</title>
+      <link>https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</guid>
+      <pubDate>Wed, 02 Dec 2026 21:39:07 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>How to install an app on your Commodore 64</title>
+      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:59:47 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>NYC’s venture capitalists need to love themselves</title>
+      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:59:47 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>datasette 1.0a47</title>
+      <link>https://simonwillison.net/2026/Dec/2/datasette/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette/</guid>
+      <pubDate>Wed, 02 Dec 2026 20:09:05 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Anthropic &amp; OpenAI should release their secret internal models</title>
+      <link>https://www.dwarkesh.com/p/no-internal-external-gap</link>
+      <guid isPermaLink="true">https://www.dwarkesh.com/p/no-internal-external-gap</guid>
+      <pubDate>Wed, 02 Dec 2026 19:23:03 +0000</pubDate>
+      <description>Dwarkesh Podcast</description>
+    </item>
+    <item>
+      <title>A(I)rt-Directed Blog Posts</title>
+      <link>https://blog.jim-nielsen.com/2026/art-directed-blog-posts/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/art-directed-blog-posts/</guid>
+      <pubDate>Wed, 02 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
+      <title>Christopher Nolan on Michael Caine</title>
+      <link>https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/</link>
+      <guid isPermaLink="true">https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/</guid>
+      <pubDate>Wed, 02 Dec 2026 16:36:06 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Lawmakers Probe Data Security at ID Verification Firms</title>
+      <link>https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</link>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:17:48 +0000</pubDate>
+      <description>Krebs on Security</description>
+    </item>
+    <item>
+      <title>The dialog manager doesn’t remember the resource ID, but that doesn’t stop you from leaving your own breadcrumbs</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261202-00/?p=112913/</guid>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
+    </item>
+    <item>
+      <title>Pluralistic: Every book I reviewed in 2026 (02 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/02/too-busy-writing/</link>
+      <guid isPermaLink="true">https://pluralistic.net/2026/12/02/too-busy-writing/</guid>
+      <pubDate>Wed, 02 Dec 2026 10:23:46 +0000</pubDate>
+      <description>Pluralistic: Daily links from Cory Doctorow</description>
+    </item>
+    <item>
+      <title>This Week in Source Control: 2 December 2026</title>
+      <link>https://nesbitt.io/2026/12/02/this-week-in-source-control.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/02/this-week-in-source-control.html</guid>
+      <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>Java and JavaScript are similar, actually</title>
+      <link>https://evanhahn.com/java-and-javascript-are-similar-actually/</link>
+      <guid isPermaLink="true">https://evanhahn.com/java-and-javascript-are-similar-actually/</guid>
+      <pubDate>Wed, 02 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Evan Hahn (dot com)</description>
+    </item>
+    <item>
+      <title>advent of places - cinelease studios</title>
+      <link>https://computer.rip/2026-12-02-advent-2.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-02-advent-2.html</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
+    </item>
     <item>
       <title>Michael Caine Dies at 93</title>
       <link>https://www.nytimes.com/2026/12/01/movies/michael-caine-dead.html?unlocked_article_code=1.UlE.m8Ww.5zzFQOu4zsMl</link>
@@ -20,7 +153,7 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Warren Buffett Dies at Age 96</title>
+      <title>Warren Buffett Dies at 96</title>
       <link>https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166</link>
       <guid isPermaLink="true">https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html?taid=6b0f5221c5a9b0000128f166</guid>
       <pubDate>Tue, 01 Dec 2026 23:29:50 +0000</pubDate>
@@ -74,6 +207,13 @@
       <guid isPermaLink="true">https://www.wheresyoured.at/the-rot-bomb-bubble/</guid>
       <pubDate>Tue, 01 Dec 2026 15:25:58 +0000</pubDate>
       <description>Ed Zitron's Where's Your Ed At</description>
+    </item>
+    <item>
+      <title>Why is Windows Explorer displaying a message about a software conflict with Roblox?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
+      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
     </item>
     <item>
       <title>Chipping away at the Extended Riemann Hypothesis</title>
@@ -132,6 +272,13 @@
       <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
+      <title>advent of places - elk ridge mobile home park</title>
+      <link>https://computer.rip/2026-12-01-advent-1.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-01-advent-1.html</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
+    </item>
+    <item>
       <title>Killed any mutants lately?</title>
       <link>https://entropicthoughts.com/killed-any-mutants-recently</link>
       <guid isPermaLink="true">https://entropicthoughts.com/killed-any-mutants-recently</guid>
@@ -165,20 +312,6 @@
       <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/lil-blog-updates/</guid>
       <pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate>
       <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>How to install an app on your Commodore 64</title>
-      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:41:32 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>NYC’s venture capitalists need to love themselves</title>
-      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:41:32 +0000</pubDate>
-      <description>Anil Dash</description>
     </item>
     <item>
       <title>Version control is not the same as version numbers</title>
@@ -711,139 +844,6 @@
       <guid isPermaLink="true">https://pluralistic.net/2026/11/25/empire-state-strikes-back/</guid>
       <pubDate>Wed, 25 Nov 2026 13:42:12 +0000</pubDate>
       <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>Book Review: Slow Gods by Claire North ★★★★⯪</title>
-      <link>https://shkspr.mobi/blog/2026/11/book-review-slow-gods-by-claire-north/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/11/book-review-slow-gods-by-claire-north/</guid>
-      <pubDate>Wed, 25 Nov 2026 12:34:34 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>This Week in Source Control: 25 November 2026</title>
-      <link>https://nesbitt.io/2026/11/25/this-week-in-source-control.html</link>
-      <guid isPermaLink="true">https://nesbitt.io/2026/11/25/this-week-in-source-control.html</guid>
-      <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
-      <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>Abolish Lock Poisoning</title>
-      <link>https://lucumr.pocoo.org/2026/11/25/poisoning/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/11/25/poisoning/</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
-    </item>
-    <item>
-      <title>Has Jevons paradox broken down?</title>
-      <link>https://martinalderson.com/posts/has-jevons-paradox-broken-down/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid isPermaLink="true">https://martinalderson.com/posts/has-jevons-paradox-broken-down/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Martin Alderson</description>
-    </item>
-    <item>
-      <title>Engadget Scoop Claims iPhone 18e Will Have a Camera Plateau</title>
-      <link>https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/</link>
-      <guid isPermaLink="true">https://www.engadget.com/2325828/new-leaks-reveal-the-iphone-18e-will-have-a-redesigned-camera-plateau/</guid>
-      <pubDate>Tue, 24 Nov 2026 23:41:23 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Trump Made Up to $15M on Nvidia Stock After Huang’s Return</title>
-      <link>https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market</link>
-      <guid isPermaLink="true">https://www.theguardian.com/technology/2026/nov/24/donald-trump-nvidia-stock-jensen-huang-stock-market</guid>
-      <pubDate>Tue, 24 Nov 2026 23:07:02 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Three LLM inflection points in twelve months</title>
-      <link>https://simonwillison.net/2026/Nov/24/llm-inflection-points/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/24/llm-inflection-points/</guid>
-      <pubDate>Tue, 24 Nov 2026 23:02:07 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Nvidia and Trump’s State Capitalism</title>
-      <link>https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c</link>
-      <guid isPermaLink="true">https://www.wsj.com/opinion/nvidia-jensen-huang-donald-trump-130e644c</guid>
-      <pubDate>Tue, 24 Nov 2026 22:15:54 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Patriotism, Trump-Style</title>
-      <link>https://nypost.com/2026/11/23/us-news/trump-suggests-jensen-huang-could-have-moved-to-china-if-not-reinstated-as-nvidia-ceo-sex-sells-fellas/</link>
-      <guid isPermaLink="true">https://nypost.com/2026/11/23/us-news/trump-suggests-jensen-huang-could-have-moved-to-china-if-not-reinstated-as-nvidia-ceo-sex-sells-fellas/</guid>
-      <pubDate>Tue, 24 Nov 2026 22:06:56 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Responding to objections to recursive self-improvement</title>
-      <link>https://www.dwarkesh.com/p/rsiobjections</link>
-      <guid isPermaLink="true">https://www.dwarkesh.com/p/rsiobjections</guid>
-      <pubDate>Tue, 24 Nov 2026 21:45:30 +0000</pubDate>
-      <description>Dwarkesh Podcast</description>
-    </item>
-    <item>
-      <title>Blogger broke the lightbox</title>
-      <link>https://oldvcr.blogspot.com/2026/11/blogger-broke-lightbox.html</link>
-      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/11/blogger-broke-lightbox.html</guid>
-      <pubDate>Tue, 24 Nov 2026 21:27:04 +0000</pubDate>
-      <description>Old Vintage Computing Research</description>
-    </item>
-    <item>
-      <title>Advent of Microarchitecture 2026</title>
-      <link>http://xania.org/202611/advent-of-what?utm_source=feed&amp;utm_medium=rss</link>
-      <guid isPermaLink="true">http://xania.org/202611/advent-of-what?utm_source=feed&amp;utm_medium=rss</guid>
-      <pubDate>Tue, 24 Nov 2026 20:00:00 +0000</pubDate>
-      <description>Matt Godbolt’s blog</description>
-    </item>
-    <item>
-      <title>‘The Economy Is a Hostage Situation’</title>
-      <link>https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gift=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY&amp;</link>
-      <guid isPermaLink="true">https://www.theatlantic.com/technology/2026/11/ai-hostage-economy-nvidia-huang/689552/?gift=aQyUJR7AIw1mJWdQ6Ed6yMQrokNaYAmgr0aVusAzQCY&amp;</guid>
-      <pubDate>Tue, 24 Nov 2026 19:16:24 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>I Told You to Bet the Over</title>
-      <link>https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=HzeUyV</link>
-      <guid isPermaLink="true">https://www.wsj.com/business/nvidia-jensen-huang-white-house-9ad03961?st=HzeUyV</guid>
-      <pubDate>Tue, 24 Nov 2026 19:12:09 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Defective Accelerationism</title>
-      <link>https://www.wheresyoured.at/defective-accelerationism/</link>
-      <guid isPermaLink="true">https://www.wheresyoured.at/defective-accelerationism/</guid>
-      <pubDate>Tue, 24 Nov 2026 18:08:05 +0000</pubDate>
-      <description>Ed Zitron's Where's Your Ed At</description>
-    </item>
-    <item>
-      <title>Restoring a 1982 ‘Star Wars’ Poster From Japan</title>
-      <link>https://www.instagram.com/p/DcUk0WjBwVI/</link>
-      <guid isPermaLink="true">https://www.instagram.com/p/DcUk0WjBwVI/</guid>
-      <pubDate>Tue, 24 Nov 2026 17:29:01 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Everything I know about writing</title>
-      <link>https://www.experimental-history.com/p/everything-i-know-about-writing</link>
-      <guid isPermaLink="true">https://www.experimental-history.com/p/everything-i-know-about-writing</guid>
-      <pubDate>Tue, 24 Nov 2026 17:18:25 +0000</pubDate>
-      <description>Experimental History</description>
-    </item>
-    <item>
-      <title>Enron Employees Give Kenneth Lay a Standing Ovation Upon His Return as CEO in 2001</title>
-      <link>https://www.threads.com/@meidastouch/post/DgGKhbTAka5</link>
-      <guid isPermaLink="true">https://www.threads.com/@meidastouch/post/DgGKhbTAka5</guid>
-      <pubDate>Tue, 24 Nov 2026 17:00:41 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>GPT 6.2 Astra Solves a Historical Mystery</title>
-      <link>https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/24/astra-historical-mystery/</guid>
-      <pubDate>Tue, 24 Nov 2026 16:53:59 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
     </item>
   </channel>
 </rss>
