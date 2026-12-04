@@ -208,11 +208,11 @@ Last Updated: Friday, December 4th, 2026, 3:13:14 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Quoting Matthew Prince](https://simonwillison.net/2026/Dec/3/matthew-prince/) — *Simon Willison's Weblog* `12-03`
-- [Privacy horse trading](https://www.johndcook.com/blog/2026/12/02/privacy-horse-trading/) — *John D. Cook* `12-03`
-- [The invariant subspace problem](https://www.johndcook.com/blog/2026/12/02/the-invariant-subspace-problem/) — *John D. Cook* `12-03`
-- [Jensen Huang’s Full Prepared Statement for Closed-Door Session With Lawmakers](https://www.pbs.org/newshour/politics/read-nvidia-ceo-jensen-huangs-full-prepared-statement-for-closed-door-session-with-lawmakers) — *Daring Fireball* `12-03`
-- [Datasette Charts: Datasette Advent Day 2](https://simonwillison.net/2026/Dec/2/datasette-charts/) — *Simon Willison's Weblog* `12-02`
+- [AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/) — *seangoedecke.com RSS feed* `12-04`
+- [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — *Simon Willison's Weblog* `12-03`
+- [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — *Simon Willison's Weblog* `12-03`
+- [Joint Statement on Transition to Post-Quantum Cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) — *Daring Fireball* `12-03`
+- [What does Windows “posix-style delete” mean, and how do I get it?](https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/) — *The Old New Thing* `12-03`
 <!--BLOG_RADAR:end-->
 
 ---

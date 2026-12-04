@@ -4,7 +4,98 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:50:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:41:15 +0000</lastBuildDate>
+    <item>
+      <title>AI mathematics does not rely on brute force</title>
+      <link>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
+      <link>https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/</guid>
+      <pubDate>Thu, 03 Dec 2026 23:59:21 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>datasette-graphql 3.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/3/datasette-graphql/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
+      <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Joint Statement on Transition to Post-Quantum Cryptography</title>
+      <link>https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</link>
+      <guid isPermaLink="true">https://www.anthropic.com/news/joint-statement-post-quantum-cryptography</guid>
+      <pubDate>Thu, 03 Dec 2026 15:47:14 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>What does Windows “posix-style delete” mean, and how do I get it?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/</guid>
+      <pubDate>Thu, 03 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
+    </item>
+    <item>
+      <title>The rehabilitation of a curve</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/the-rehabilitation-of-a-curve/</guid>
+      <pubDate>Thu, 03 Dec 2026 13:01:50 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>The LessWrong House Style</title>
+      <link>https://borretti.me/article/the-lesswrong-house-style</link>
+      <guid isPermaLink="true">https://borretti.me/article/the-lesswrong-house-style</guid>
+      <pubDate>Thu, 03 Dec 2026 13:00:00 +0000</pubDate>
+      <description>Fernando Borretti</description>
+    </item>
+    <item>
+      <title>The Internet of Letterboxes - ZG-102ZM review ★★★☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/the-internet-of-letterboxes-zg-102zm-review/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:34:08 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Pluralistic: A year in illustration (2026 edition) (03 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/03/eating-the-elephant/</link>
+      <guid isPermaLink="true">https://pluralistic.net/2026/12/03/eating-the-elephant/</guid>
+      <pubDate>Thu, 03 Dec 2026 12:00:59 +0000</pubDate>
+      <description>Pluralistic: Daily links from Cory Doctorow</description>
+    </item>
+    <item>
+      <title>Regular primes</title>
+      <link>https://www.johndcook.com/blog/2026/12/03/regular-primes/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/03/regular-primes/</guid>
+      <pubDate>Thu, 03 Dec 2026 11:29:40 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>PURL and VERS in Practice</title>
+      <link>https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/03/purl-and-vers-in-practice.html</guid>
+      <pubDate>Thu, 03 Dec 2026 11:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>How to install an app on your Commodore 64</title>
+      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:36:06 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>NYC’s venture capitalists need to love themselves</title>
+      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
+      <pubDate>Thu, 03 Dec 2026 07:36:06 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
     <item>
       <title>Quoting Matthew Prince</title>
       <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
@@ -34,6 +125,13 @@
       <description>Daring Fireball</description>
     </item>
     <item>
+      <title>advent of places - the GAPA site</title>
+      <link>https://computer.rip/2026-12-03-advent-3.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-03-advent-3.html</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
+    </item>
+    <item>
       <title>Datasette Charts: Datasette Advent Day 2</title>
       <link>https://simonwillison.net/2026/Dec/2/datasette-charts/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/2/datasette-charts/</guid>
@@ -48,25 +146,18 @@
       <description>Daring Fireball</description>
     </item>
     <item>
+      <title>Stable element ids in blog article lists</title>
+      <link>https://entropicthoughts.com/stable-element-ids-in-article-list</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/stable-element-ids-in-article-list</guid>
+      <pubDate>Wed, 02 Dec 2026 23:00:00 +0000</pubDate>
+      <description>Entropic Thoughts</description>
+    </item>
+    <item>
       <title>Prepper Cryptography</title>
       <link>https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/02/prepper-cryptography/</guid>
       <pubDate>Wed, 02 Dec 2026 21:39:07 +0000</pubDate>
       <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>How to install an app on your Commodore 64</title>
-      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
-      <pubDate>Wed, 02 Dec 2026 20:59:47 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>NYC’s venture capitalists need to love themselves</title>
-      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
-      <pubDate>Wed, 02 Dec 2026 20:59:47 +0000</pubDate>
-      <description>Anil Dash</description>
     </item>
     <item>
       <title>datasette 1.0a47</title>
@@ -258,18 +349,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Temporary credentials travel with requests</title>
-      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
-      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>You have to be disagreeable to use AI well</title>
       <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
       <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Temporary credentials travel with requests</title>
+      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
+      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -753,97 +844,6 @@
       <guid isPermaLink="true">https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/</guid>
       <pubDate>Thu, 26 Nov 2026 00:16:54 +0000</pubDate>
       <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Underrated reasons to be thankful VI</title>
-      <link>https://dynomight.net/thanks-6/</link>
-      <guid isPermaLink="true">https://dynomight.net/thanks-6/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0000</pubDate>
-      <description>DYNOMIGHT</description>
-    </item>
-    <item>
-      <title>Quoting Scott Aaronson</title>
-      <link>https://simonwillison.net/2026/Nov/25/scott-aaronson/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/25/scott-aaronson/</guid>
-      <pubDate>Wed, 25 Nov 2026 23:26:32 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>1Password’s Backend Systems Were Compromised, Revealing Only Customer Account Metadata</title>
-      <link>https://1password.com/blog/update-on-nov-2026-security-incident</link>
-      <guid isPermaLink="true">https://1password.com/blog/update-on-nov-2026-security-incident</guid>
-      <pubDate>Wed, 25 Nov 2026 22:52:37 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>‘Trump Wanted Jensen Huang Back. Now, the President Is Alone in Washington’</title>
-      <link>https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html</link>
-      <guid isPermaLink="true">https://www.cnbc.com/2026/11/24/trump-jensen-huang-nvidia.html</guid>
-      <pubDate>Wed, 25 Nov 2026 22:31:10 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Ansible Fails waiting for privilege escalation on Ubuntu 26</title>
-      <link>https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/ansible-fails-become-ubuntu2604/</guid>
-      <pubDate>Wed, 25 Nov 2026 21:43:00 +0000</pubDate>
-      <description>Jeff Geerling</description>
-    </item>
-    <item>
-      <title>Have You Tried Using Your Agent?</title>
-      <link>https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/have-you-tried-your-agent/</guid>
-      <pubDate>Wed, 25 Nov 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>datasette-charts 0.3a0</title>
-      <link>https://simonwillison.net/2026/Nov/25/datasette-charts/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/25/datasette-charts/</guid>
-      <pubDate>Wed, 25 Nov 2026 18:16:50 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>‘The Life of a Composer’</title>
-      <link>https://composer.pablostanley.com/#1</link>
-      <guid isPermaLink="true">https://composer.pablostanley.com/#1</guid>
-      <pubDate>Wed, 25 Nov 2026 17:04:06 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>20 Percent He Has Other Problems, Which This Margin Is Too Narrow to Contain</title>
-      <link>https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP</link>
-      <guid isPermaLink="true">https://www.wsj.com/politics/policy/trump-says-he-protects-brilliant-ceos-like-elon-musk-and-jensen-huang-b977cfda?st=7ctVgP</guid>
-      <pubDate>Wed, 25 Nov 2026 16:22:27 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Why did it seem that the entries in the CoreApplication Properties expired when the source application shut down?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261125-00/?p=112895/</guid>
-      <pubDate>Wed, 25 Nov 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Covering a body with eight smaller copies of itself</title>
-      <link>https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/25/hadwiger-covering/</guid>
-      <pubDate>Wed, 25 Nov 2026 14:51:58 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Polynomials and Planets</title>
-      <link>https://www.johndcook.com/blog/2026/11/25/polynomials-and-planets/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/25/polynomials-and-planets/</guid>
-      <pubDate>Wed, 25 Nov 2026 13:44:21 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Pluralistic: New York vs auto-enshittification (25 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/25/empire-state-strikes-back/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/11/25/empire-state-strikes-back/</guid>
-      <pubDate>Wed, 25 Nov 2026 13:42:12 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
     </item>
   </channel>
 </rss>
