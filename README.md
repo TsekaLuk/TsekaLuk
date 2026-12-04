@@ -208,11 +208,11 @@ Last Updated: Friday, December 4th, 2026, 8:31:35 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [AI mathematics does not rely on brute force](https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/) — *seangoedecke.com RSS feed* `12-04`
-- [Creating tables and data entry in Datasette (Datasette Advent Day 3)](https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/) — *Simon Willison's Weblog* `12-03`
-- [datasette-graphql 3.1a0](https://simonwillison.net/2026/Dec/3/datasette-graphql/) — *Simon Willison's Weblog* `12-03`
-- [Joint Statement on Transition to Post-Quantum Cryptography](https://www.anthropic.com/news/joint-statement-post-quantum-cryptography) — *Daring Fireball* `12-03`
-- [What does Windows “posix-style delete” mean, and how do I get it?](https://devblogs.microsoft.com/oldnewthing/20261203-00/?p=112918/) — *The Old New Thing* `12-03`
+- [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) — *Simon Willison's Weblog* `12-04`
+- [The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans) — *Giles' blog* `12-04`
+- [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/) — *The Digital Antiquarian* `12-04`
+- [Visualizing post-quantum key sizes](https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/) — *John D. Cook* `12-04`
+- [Premium: The Applied Digital Files](https://www.wheresyoured.at/premium-the-applied-digital-files/) — *Ed Zitron's Where's Your Ed At* `12-04`
 <!--BLOG_RADAR:end-->
 
 ---

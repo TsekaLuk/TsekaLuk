@@ -4,7 +4,77 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 04 Dec 2026 07:41:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:37:05 +0000</lastBuildDate>
+    <item>
+      <title>November sponsors-only newsletter</title>
+      <link>https://simonwillison.net/2026/Dec/4/november/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november/</guid>
+      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>The GradScaler implosion: how filtered-out NaN gradients became NaN weights</title>
+      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
+      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
+      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Giles' blog</description>
+    </item>
+    <item>
+      <title>Icewind Dale</title>
+      <link>https://www.filfre.net/2026/12/icewind-dale/</link>
+      <guid isPermaLink="true">https://www.filfre.net/2026/12/icewind-dale/</guid>
+      <pubDate>Fri, 04 Dec 2026 16:54:37 +0000</pubDate>
+      <description>The Digital Antiquarian</description>
+    </item>
+    <item>
+      <title>Visualizing post-quantum key sizes</title>
+      <link>https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:44:07 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Premium: The Applied Digital Files</title>
+      <link>https://www.wheresyoured.at/premium-the-applied-digital-files/</link>
+      <guid isPermaLink="true">https://www.wheresyoured.at/premium-the-applied-digital-files/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:20:06 +0000</pubDate>
+      <description>Ed Zitron's Where's Your Ed At</description>
+    </item>
+    <item>
+      <title>Conjugacy class sizes</title>
+      <link>https://www.johndcook.com/blog/2026/12/04/markel-s3/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/04/markel-s3/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:08:36 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
+      <guid isPermaLink="true">https://pluralistic.net/2026/12/04/quick-fixes/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
+      <description>Pluralistic: Daily links from Cory Doctorow</description>
+    </item>
+    <item>
+      <title>Why Did Big Pharmaceutical Companies Abandon Antibiotics?</title>
+      <link>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</link>
+      <guid isPermaLink="true">https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</guid>
+      <pubDate>Fri, 04 Dec 2026 13:02:09 +0000</pubDate>
+      <description>Construction Physics</description>
+    </item>
+    <item>
+      <title>Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</guid>
+      <pubDate>Fri, 04 Dec 2026 12:34:11 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>I Have Post-Quantum Depression</title>
+      <link>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</link>
+      <guid isPermaLink="true">https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</guid>
+      <pubDate>Fri, 04 Dec 2026 12:07:37 +0000</pubDate>
+      <description>Miguel Grinberg's Blog</description>
+    </item>
     <item>
       <title>AI mathematics does not rely on brute force</title>
       <link>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</link>
@@ -349,18 +419,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>You have to be disagreeable to use AI well</title>
-      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
       <title>Temporary credentials travel with requests</title>
       <link>https://www.tigrisdata.com/blog/temp-creds/</link>
       <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>Xe Iaso's blog</description>
+    </item>
+    <item>
+      <title>You have to be disagreeable to use AI well</title>
+      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -774,76 +844,6 @@
       <guid isPermaLink="true">https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>The agent tax has arrived: Google Workspace's MCP pricing</title>
-      <link>https://martinalderson.com/posts/the-agent-tax-has-arrived/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid isPermaLink="true">https://martinalderson.com/posts/the-agent-tax-has-arrived/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Martin Alderson</description>
-    </item>
-    <item>
-      <title>★ Obvious Affordances Are Due for a Comeback</title>
-      <link>https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback</link>
-      <guid isPermaLink="true">https://daringfireball.net/2026/11/obvious_affordances_are_due_for_a_comeback</guid>
-      <pubDate>Thu, 26 Nov 2026 15:11:46 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Quoting Jack Despain Zhou</title>
-      <link>https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/jack-despain-zhou/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:09:31 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>What happens when you put a non-agile object in the CoreApplication Properties?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261126-00/?p=112899/</guid>
-      <pubDate>Thu, 26 Nov 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Las Vegas, Monte Carlo, and Integer Factorization</title>
-      <link>https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/26/las-vegas-monte-carlo/</guid>
-      <pubDate>Thu, 26 Nov 2026 13:14:07 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>OGP Image Format Support on Major Sites and Apps</title>
-      <link>https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/11/ogp-image-format-support-on-major-sites-and-apps/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:34:04 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Pluralistic: Charles Koch is a cult leader (26 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/26/science-of-liberty/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/11/26/science-of-liberty/</guid>
-      <pubDate>Thu, 26 Nov 2026 12:31:19 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>sqlite3_rsync: Database Remote-Copy Tool For SQLite</title>
-      <link>https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/sqlite3-rsync/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:08:25 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>The New York Times warns photographers not to update Photoshop over AI features</title>
-      <link>https://simonwillison.net/2026/Nov/26/hn-50651685/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/26/hn-50651685/</guid>
-      <pubDate>Thu, 26 Nov 2026 05:08:46 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Electrek Speculates on Trump’s Claim He ‘Protected’ Elon Musk After a ‘Very Tough Incident’ During His First Term</title>
-      <link>https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/</link>
-      <guid isPermaLink="true">https://electrek.co/2026/11/24/trump-protected-elon-musk-first-term-tough-incident/</guid>
-      <pubDate>Thu, 26 Nov 2026 00:16:54 +0000</pubDate>
-      <description>Daring Fireball</description>
     </item>
   </channel>
 </rss>
