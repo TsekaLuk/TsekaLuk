@@ -208,11 +208,11 @@ Last Updated: Saturday, December 5th, 2026, 11:02:43 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — *Simon Willison's Weblog* `12-05`
-- [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006) — *Daring Fireball* `12-05`
-- [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) — *Simon Willison's Weblog* `12-04`
-- [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) — *Simon Willison's Weblog* `12-04`
-- [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) — *Simon Willison's Weblog* `12-04`
+- [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/) — *Daring Fireball* `12-05`
+- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — *Simon Willison's Weblog* `12-05`
+- [Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)](https://pluralistic.net/2026/12/05/thank-you-come-again/) — *Pluralistic: Daily links from Cory Doctorow* `12-05`
+- [Cryptography rumors are getting more specific](https://www.johndcook.com/blog/2026/12/05/dlp-attack/) — *John D. Cook* `12-05`
+- [Reading List 12/05/2026](https://www.construction-physics.com/p/reading-list-12052026) — *Construction Physics* `12-05`
 <!--BLOG_RADAR:end-->
 
 ---
