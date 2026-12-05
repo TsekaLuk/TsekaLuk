@@ -4,7 +4,35 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 04 Dec 2026 20:37:05 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 07:10:56 +0000</lastBuildDate>
+    <item>
+      <title>Quoting Lawrence Lessig</title>
+      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Jensen Huang’s Week Before Congress Went Terribly</title>
+      <link>https://x.com/Acyn/status/2128521225047790006</link>
+      <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
+      <pubDate>Sat, 05 Dec 2026 00:45:56 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
+      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
+      <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>November sponsors-only newsletter</title>
       <link>https://simonwillison.net/2026/Dec/4/november/</link>
@@ -48,6 +76,13 @@
       <description>John D. Cook</description>
     </item>
     <item>
+      <title>Fun fact: HTML DOM addEventListener discards duplicates</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
+      <pubDate>Fri, 04 Dec 2026 15:00:32 +0000</pubDate>
+      <description>The Old New Thing</description>
+    </item>
+    <item>
       <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
       <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
       <guid isPermaLink="true">https://pluralistic.net/2026/12/04/quick-fixes/</guid>
@@ -81,6 +116,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</guid>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>advent of places - kelly butte</title>
+      <link>https://computer.rip/2026-12-04-advent-4.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-04-advent-4.html</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Creating tables and data entry in Datasette (Datasette Advent Day 3)</title>
@@ -419,18 +461,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Temporary credentials travel with requests</title>
-      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
-      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>You have to be disagreeable to use AI well</title>
       <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
       <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Temporary credentials travel with requests</title>
+      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
+      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">https://pluralistic.net/2026/11/27/taylor-made/</guid>
       <pubDate>Fri, 27 Nov 2026 13:38:29 +0000</pubDate>
       <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>Counterexamples to proof by example</title>
-      <link>https://www.johndcook.com/blog/2026/11/27/counterexample-to-proof-by-example/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/27/counterexample-to-proof-by-example/</guid>
-      <pubDate>Fri, 27 Nov 2026 13:03:22 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Gadget Review: WiFi Carbon Monoxide Alarm (JKD-625W) ★★★★⯪</title>
-      <link>https://shkspr.mobi/blog/2026/11/gadget-review-wifi-carbon-monoxide-alarm-jkd-625w/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/11/gadget-review-wifi-carbon-monoxide-alarm-jkd-625w/</guid>
-      <pubDate>Fri, 27 Nov 2026 12:34:56 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Het succesvolle Fieldlab van de Nederlandse Digitale Dienst deze week</title>
-      <link>https://berthub.eu/articles/posts/fieldlab-is-van-de-it/</link>
-      <guid isPermaLink="true">https://berthub.eu/articles/posts/fieldlab-is-van-de-it/</guid>
-      <pubDate>Fri, 27 Nov 2026 11:35:00 +0000</pubDate>
-      <description>Bert Hubert's writings</description>
-    </item>
-    <item>
-      <title>Remotely unplugging a USB device on my Mac, without touching it</title>
-      <link>https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/remote-control-usb-hub/</guid>
-      <pubDate>Fri, 27 Nov 2026 05:18:00 +0000</pubDate>
-      <description>Jeff Geerling</description>
-    </item>
-    <item>
-      <title>datasette-mcp 0.4</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-mcp/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-mcp/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:26:17 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Who gets to decide if something is written by AI?</title>
-      <link>https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/who-gets-to-decide-if-something-is-written-by-ai/</guid>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
     </item>
   </channel>
 </rss>

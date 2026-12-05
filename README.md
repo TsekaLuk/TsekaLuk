@@ -208,11 +208,11 @@ Last Updated: Saturday, December 5th, 2026, 8:30:47 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Quoting Lawrence Lessig](https://simonwillison.net/2026/Dec/5/lawrence-lessig/) — *Simon Willison's Weblog* `12-05`
+- [Jensen Huang’s Week Before Congress Went Terribly](https://x.com/Acyn/status/2128521225047790006) — *Daring Fireball* `12-05`
+- [Talk Python: Hello Python 3.15, now we can use 3.11](https://simonwillison.net/2026/Dec/4/talk-python/) — *Simon Willison's Weblog* `12-04`
+- [Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/4/datasette-lite/) — *Simon Willison's Weblog* `12-04`
 - [November sponsors-only newsletter](https://simonwillison.net/2026/Dec/4/november/) — *Simon Willison's Weblog* `12-04`
-- [The GradScaler implosion: how filtered-out NaN gradients became NaN weights](https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans) — *Giles' blog* `12-04`
-- [Icewind Dale](https://www.filfre.net/2026/12/icewind-dale/) — *The Digital Antiquarian* `12-04`
-- [Visualizing post-quantum key sizes](https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/) — *John D. Cook* `12-04`
-- [Premium: The Applied Digital Files](https://www.wheresyoured.at/premium-the-applied-digital-files/) — *Ed Zitron's Where's Your Ed At* `12-04`
 <!--BLOG_RADAR:end-->
 
 ---
