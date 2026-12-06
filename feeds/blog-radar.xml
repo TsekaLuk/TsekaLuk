@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 06 Dec 2026 06:58:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:14:37 +0000</lastBuildDate>
+    <item>
+      <title>Goldilocks and Elliptic Curve Cryptography</title>
+      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
+      <pubDate>Sun, 06 Dec 2026 13:49:36 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Every Book I Read in the Last Year</title>
+      <link>https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</guid>
+      <pubDate>Sun, 06 Dec 2026 12:34:21 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>If Europe does not support the ICC, then what good is Europe?</title>
+      <link>https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/</link>
+      <guid isPermaLink="true">https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/</guid>
+      <pubDate>Sun, 06 Dec 2026 10:25:00 +0000</pubDate>
+      <description>Bert Hubert's writings</description>
+    </item>
     <item>
       <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
       <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
@@ -503,13 +524,6 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
-      <title>The Great Unlock</title>
-      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
-      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</guid>
-      <pubDate>Tue, 01 Dec 2026 04:06:03 +0000</pubDate>
-      <description>Tedium: The Dull Side of the Internet.</description>
-    </item>
-    <item>
       <title>The Talk Show: ‘Lick Fewer Things’</title>
       <link>https://daringfireball.net/thetalkshow/2026/11/30/ep-458</link>
       <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/11/30/ep-458</guid>
@@ -531,18 +545,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>You have to be disagreeable to use AI well</title>
-      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
       <title>Temporary credentials travel with requests</title>
       <link>https://www.tigrisdata.com/blog/temp-creds/</link>
       <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>Xe Iaso's blog</description>
+    </item>
+    <item>
+      <title>You have to be disagreeable to use AI well</title>
+      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -655,6 +669,13 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</guid>
       <pubDate>Mon, 30 Nov 2026 01:57:03 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>The Great Unlock</title>
+      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
+      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
+      <description>Tedium: The Dull Side of the Internet.</description>
     </item>
     <item>
       <title>Why almost every real founder is bad at promoting their product</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Nov/28/datasette-charts/</guid>
       <pubDate>Sat, 28 Nov 2026 02:50:55 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Bob’s Company</title>
-      <link>https://lucumr.pocoo.org/2026/11/28/bob/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/11/28/bob/</guid>
-      <pubDate>Sat, 28 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
-    </item>
-    <item>
-      <title>datasette-charts 0.4a0</title>
-      <link>https://simonwillison.net/2026/Nov/27/datasette-charts/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/27/datasette-charts/</guid>
-      <pubDate>Fri, 27 Nov 2026 23:57:17 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>OpenAI Countersues Apple for Stealing Trade Secrets</title>
-      <link>https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1</link>
-      <guid isPermaLink="true">https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1</guid>
-      <pubDate>Fri, 27 Nov 2026 23:50:13 +0000</pubDate>
-      <description>Daring Fireball</description>
     </item>
   </channel>
 </rss>

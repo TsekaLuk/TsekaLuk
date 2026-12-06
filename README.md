@@ -208,11 +208,11 @@ Last Updated: Sunday, December 6th, 2026, 11:02:50 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) — *John D. Cook* `12-06`
+- [Every Book I Read in the Last Year](https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/) — *Terence Eden’s Blog* `12-06`
+- [If Europe does not support the ICC, then what good is Europe?](https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/) — *Bert Hubert's writings* `12-06`
 - [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/) — *Simon Willison's Weblog* `12-05`
 - [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) — *Simon Willison's Weblog* `12-05`
-- [OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement](https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/) — *Daring Fireball* `12-05`
-- [Quoting Joint statement from OpenAI and Anthropic](https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/) — *Simon Willison's Weblog* `12-05`
-- [Pluralistic: Californians have the legal right to bypass customer service chatbots (05 Dec 2026)](https://pluralistic.net/2026/12/05/thank-you-come-again/) — *Pluralistic: Daily links from Cory Doctorow* `12-05`
 <!--BLOG_RADAR:end-->
 
 ---
