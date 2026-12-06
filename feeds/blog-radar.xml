@@ -4,7 +4,21 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:14:19 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 06:58:39 +0000</lastBuildDate>
+    <item>
+      <title>Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-agent/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-agent/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:57:34 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>datasette-llm 0.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/5/datasette-llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/datasette-llm/</guid>
+      <pubDate>Sat, 05 Dec 2026 23:12:52 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>OpenAI Is Retiring the ChatGPT Classic App at the End of January, and I Haven’t Found an Even Vaguely Satisfying Replacement</title>
       <link>https://9to5mac.com/2026/11/02/openai-is-retiring-chatgpt-classic-app-will-soon-combine-chat-and-work-tabs-in-new-app/</link>
@@ -67,6 +81,13 @@
       <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
       <pubDate>Sat, 05 Dec 2026 00:45:56 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>advent of places - mesa verde</title>
+      <link>https://computer.rip/2026-12-05-advent-5.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-05-advent-5.html</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
@@ -510,18 +531,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Temporary credentials travel with requests</title>
-      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
-      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>You have to be disagreeable to use AI well</title>
       <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
       <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Temporary credentials travel with requests</title>
+      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
+      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://www.ft.com/content/af599e07-d44c-4068-ab84-6ee3c85551d4?syn-25a6b1a6=1</guid>
       <pubDate>Fri, 27 Nov 2026 23:50:13 +0000</pubDate>
       <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Serial Numbers in Chinese Filings Reveal That Nvidia’s Restricted Blackwell Chips Were Installed at a Shanghai Datacenter Linked to Alice Huang and Megaspeed</title>
-      <link>https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&amp;leadSource=article-gifting</link>
-      <guid isPermaLink="true">https://www.bloomberg.com/news/articles/2026-11-27/nvidia-blackwell-chips-turn-up-at-china-site-tied-to-alice-huang?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc4ODgyMywiZXhwIjoxNzk2MzkzNjIzLCJhcnRpY2xlSWQiOiJUUDFVMFJUOU5KTFMwMCIsImJjb25uZWN0SWQiOiI3QTcxRTEyQjY2RTM0RkI3ODlCQTA5NEZBQzVGMkE0OSJ9.tcyYBUyKr7A_4Qyf4S69z95uT1ZiyuOyOOZi73bhQ7Q&amp;leadSource=article-gifting</guid>
-      <pubDate>Fri, 27 Nov 2026 23:41:26 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>UI style guides</title>
-      <link>https://aresluna.org/ui-style-guides</link>
-      <guid isPermaLink="true">https://aresluna.org/ui-style-guides</guid>
-      <pubDate>Fri, 27 Nov 2026 22:07:21 +0000</pubDate>
-      <description>Aresluna</description>
-    </item>
-    <item>
-      <title>Opus 5.5 and Fable 5.2 made my overoptimized Rust code even more overoptimized</title>
-      <link>https://minimaxir.com/2026/11/opus-fable/</link>
-      <guid isPermaLink="true">https://minimaxir.com/2026/11/opus-fable/</guid>
-      <pubDate>Fri, 27 Nov 2026 20:10:00 +0000</pubDate>
-      <description>Max Woolf's Blog</description>
     </item>
   </channel>
 </rss>
