@@ -208,11 +208,11 @@ Last Updated: Monday, December 7th, 2026, 1:46:24 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Goldilocks and Elliptic Curve Cryptography](https://www.johndcook.com/blog/2026/12/06/ed448/) — *John D. Cook* `12-06`
-- [Every Book I Read in the Last Year](https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/) — *Terence Eden’s Blog* `12-06`
-- [If Europe does not support the ICC, then what good is Europe?](https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/) — *Bert Hubert's writings* `12-06`
-- [Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)](https://simonwillison.net/2026/Dec/5/datasette-agent/) — *Simon Willison's Weblog* `12-05`
-- [datasette-llm 0.2a0](https://simonwillison.net/2026/Dec/5/datasette-llm/) — *Simon Willison's Weblog* `12-05`
+- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — *Simon Willison's Weblog* `12-07`
+- [Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/) — *seangoedecke.com RSS feed* `12-07`
+- [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/) — *Downtown Doug Brown* `12-06`
+- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) — *Simon Willison's Weblog* `12-06`
+- [WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-06`
 <!--BLOG_RADAR:end-->
 
 ---
