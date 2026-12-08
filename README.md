@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 8th, 2026, 5:27:02 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) — *Daring Fireball* `12-08`
-- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) — *Simon Willison's Weblog* `12-07`
-- [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) — *Daring Fireball* `12-07`
-- [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) — *Simon Willison's Weblog* `12-07`
-- [Goldilocks and Solinas Primes](https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/) — *John D. Cook* `12-07`
+- [The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) — *Ed Zitron's Where's Your Ed At* `12-08`
+- [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) — *Ken Shirriff's blog* `12-08`
+- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `12-08`
+- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `12-08`
+- [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) — *Experimental History* `12-08`
 <!--BLOG_RADAR:end-->
 
 ---

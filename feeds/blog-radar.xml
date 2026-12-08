@@ -4,7 +4,70 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 08 Dec 2026 01:44:06 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:59:25 +0000</lastBuildDate>
+    <item>
+      <title>The Great SiliConspiracy</title>
+      <link>https://www.wheresyoured.at/the-great-siliconspiracy/</link>
+      <guid isPermaLink="true">https://www.wheresyoured.at/the-great-siliconspiracy/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:38:24 +0000</pubDate>
+      <description>Ed Zitron's Where's Your Ed At</description>
+    </item>
+    <item>
+      <title>Inside the Intel 8087 chip: logarithm algorithms</title>
+      <link>http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
+      <pubDate>Tue, 08 Dec 2026 17:33:50 +0000</pubDate>
+      <description>Ken Shirriff's blog</description>
+    </item>
+    <item>
+      <title>How to install an app on your Commodore 64</title>
+      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:25:09 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>NYC’s venture capitalists need to love themselves</title>
+      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
+      <pubDate>Tue, 08 Dec 2026 17:25:09 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>Life has seven secrets but I can only remember one at a time</title>
+      <link>https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</link>
+      <guid isPermaLink="true">https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can</guid>
+      <pubDate>Tue, 08 Dec 2026 16:30:26 +0000</pubDate>
+      <description>Experimental History</description>
+    </item>
+    <item>
+      <title>Who Paid for Your Assistant's Opinion?</title>
+      <link>https://simone.org/seeding/</link>
+      <guid isPermaLink="true">https://simone.org/seeding/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:00:00 +0000</pubDate>
+      <description>Simone Salis</description>
+    </item>
+    <item>
+      <title>Gig Review: BareNaked Ladies - Yuletide Ride London ★★★★⯪</title>
+      <link>https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gig-review-barenaked-ladies-yuletide-ride-london/</guid>
+      <pubDate>Tue, 08 Dec 2026 12:34:07 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>The Links We Leave Behind</title>
+      <link>https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/08/the-links-we-leave-behind/</guid>
+      <pubDate>Tue, 08 Dec 2026 08:51:00 +0000</pubDate>
+      <description>IT Notes</description>
+    </item>
+    <item>
+      <title>Weekly Update 533: The LifeStance Breach</title>
+      <link>https://www.troyhunt.com/weekly-update-533/</link>
+      <guid isPermaLink="true">https://www.troyhunt.com/weekly-update-533/</guid>
+      <pubDate>Tue, 08 Dec 2026 07:33:31 +0000</pubDate>
+      <description>Troy Hunt</description>
+    </item>
     <item>
       <title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
       <link>https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</link>
@@ -69,6 +132,13 @@
       <description>Daring Fireball</description>
     </item>
     <item>
+      <title>Netlitics: Mentions for My Netlify Sites</title>
+      <link>https://blog.jim-nielsen.com/2026/netlitics/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/netlitics/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
       <title>In Defence of Lockfiles</title>
       <link>https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</link>
       <guid isPermaLink="true">https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</guid>
@@ -130,6 +200,13 @@
       <guid isPermaLink="true">https://refactoringenglish.com/blog/tech-stack-first-book/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>Refactoring English</description>
+    </item>
+    <item>
+      <title>advent of places - sugarite canyon</title>
+      <link>https://computer.rip/2026-12-07-advent-7.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-07-advent-7.html</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
@@ -468,20 +545,6 @@
       <description>Andrew Nesbitt</description>
     </item>
     <item>
-      <title>How to install an app on your Commodore 64</title>
-      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:36:06 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>NYC’s venture capitalists need to love themselves</title>
-      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
-      <pubDate>Thu, 03 Dec 2026 07:36:06 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
       <title>Quoting Matthew Prince</title>
       <link>https://simonwillison.net/2026/Dec/3/matthew-prince/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/matthew-prince/</guid>
@@ -720,18 +783,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>You have to be disagreeable to use AI well</title>
-      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
       <title>Temporary credentials travel with requests</title>
       <link>https://www.tigrisdata.com/blog/temp-creds/</link>
       <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>Xe Iaso's blog</description>
+    </item>
+    <item>
+      <title>You have to be disagreeable to use AI well</title>
+      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -781,69 +844,6 @@
       <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/</guid>
       <pubDate>Mon, 30 Nov 2026 15:00:05 +0000</pubDate>
       <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Notes on Alignment</title>
-      <link>https://borretti.me/article/notes-on-alignment</link>
-      <guid isPermaLink="true">https://borretti.me/article/notes-on-alignment</guid>
-      <pubDate>Mon, 30 Nov 2026 13:00:00 +0000</pubDate>
-      <description>Fernando Borretti</description>
-    </item>
-    <item>
-      <title>DNA identificatie met het Y-chromosoom</title>
-      <link>https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/</link>
-      <guid isPermaLink="true">https://berthub.eu/articles/posts/dna-identificatie-y-chromosoom/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:35:00 +0000</pubDate>
-      <description>Bert Hubert's writings</description>
-    </item>
-    <item>
-      <title>Concert Review: in the dark PULSE under Cutty Sark ★★★★★</title>
-      <link>https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/11/concert-review-in-the-dark-pulse-under-cutty-sark/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:34:22 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Pluralistic: Personal computing (30 Nov 2026)</title>
-      <link>https://pluralistic.net/2026/11/30/rainbows-end/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/11/30/rainbows-end/</guid>
-      <pubDate>Mon, 30 Nov 2026 12:19:31 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>The Contributor Pledge</title>
-      <link>https://nesbitt.io/2026/11/30/the-contributor-pledge.html</link>
-      <guid isPermaLink="true">https://nesbitt.io/2026/11/30/the-contributor-pledge.html</guid>
-      <pubDate>Mon, 30 Nov 2026 11:00:00 +0000</pubDate>
-      <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>Notes from November 2026</title>
-      <link>https://evanhahn.com/notes-from-november-2026/</link>
-      <guid isPermaLink="true">https://evanhahn.com/notes-from-november-2026/</guid>
-      <pubDate>Mon, 30 Nov 2026 06:00:00 +0000</pubDate>
-      <description>Evan Hahn (dot com)</description>
-    </item>
-    <item>
-      <title>Refurb weekend: Silicon Graphics Fuel ... times two</title>
-      <link>https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html</link>
-      <guid isPermaLink="true">https://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html</guid>
-      <pubDate>Mon, 30 Nov 2026 04:20:45 +0000</pubDate>
-      <description>Old Vintage Computing Research</description>
-    </item>
-    <item>
-      <title>Weekly Update 532: The HIBP CLI, MZK9-GH0, AI Breach Disclosure Analysis</title>
-      <link>https://www.troyhunt.com/weekly-update-532/</link>
-      <guid isPermaLink="true">https://www.troyhunt.com/weekly-update-532/</guid>
-      <pubDate>Mon, 30 Nov 2026 04:14:45 +0000</pubDate>
-      <description>Troy Hunt</description>
-    </item>
-    <item>
-      <title>Extending the Riemann Hypothesis</title>
-      <link>https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</guid>
-      <pubDate>Mon, 30 Nov 2026 01:57:03 +0000</pubDate>
-      <description>John D. Cook</description>
     </item>
   </channel>
 </rss>
