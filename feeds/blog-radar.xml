@@ -4,7 +4,112 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Mon, 07 Dec 2026 07:34:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 01:44:06 +0000</lastBuildDate>
+    <item>
+      <title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
+      <link>https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</guid>
+      <pubDate>Tue, 08 Dec 2026 00:29:27 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
+      <link>https://simonwillison.net/2026/Dec/7/llm/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
+      <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>[Sponsor] Copilot Money</title>
+      <link>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</link>
+      <guid isPermaLink="true">https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</guid>
+      <pubDate>Mon, 07 Dec 2026 22:04:07 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>A web app for running live transcription through Cohere Transcribe 2</title>
+      <link>https://simonwillison.net/2026/Dec/7/transcribe-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/transcribe-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:46:56 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Goldilocks and Solinas Primes</title>
+      <link>https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/</guid>
+      <pubDate>Mon, 07 Dec 2026 21:05:48 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>The Raspberry Pi 5 can FINALLY go to sleep</title>
+      <link>https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/pi-5-suspend-to-ram/</guid>
+      <pubDate>Mon, 07 Dec 2026 20:50:00 +0000</pubDate>
+      <description>Jeff Geerling</description>
+    </item>
+    <item>
+      <title>‘Down the Drain’</title>
+      <link>https://leancrew.com/all-this/2026/12/down-the-drain/</link>
+      <guid isPermaLink="true">https://leancrew.com/all-this/2026/12/down-the-drain/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:50:06 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>The New York Times Acquires Letterboxd for $330 Million</title>
+      <link>https://www.nytco.com/press/letterboxd/</link>
+      <guid isPermaLink="true">https://www.nytco.com/press/letterboxd/</guid>
+      <pubDate>Mon, 07 Dec 2026 19:21:19 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Tesla and SpaceX End Merger Talks, for Now</title>
+      <link>https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/business/tesla-spacex-merger-talks-musk.html?unlocked_article_code=1.WFE.xZ8W.z58h1e38kT60</guid>
+      <pubDate>Mon, 07 Dec 2026 19:00:27 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>In Defence of Lockfiles</title>
+      <link>https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</guid>
+      <pubDate>Mon, 07 Dec 2026 18:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>API design note: Avoiding the mutex trap</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261207-00/?p=112931/</guid>
+      <pubDate>Mon, 07 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
+    </item>
+    <item>
+      <title>Gadget Review: Smart Clock Pro Ultra - Mini WiFi Display ★★★★⯪</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-smart-clock-pro-ultra-mini-wifi-display/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:34:11 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Pluralistic: Ben Hatke's "Home/World" (07 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/07/phineas-fogged/</link>
+      <guid isPermaLink="true">https://pluralistic.net/2026/12/07/phineas-fogged/</guid>
+      <pubDate>Mon, 07 Dec 2026 10:01:18 +0000</pubDate>
+      <description>Pluralistic: Daily links from Cory Doctorow</description>
+    </item>
+    <item>
+      <title>We Are Still Trying to Hire Software Engineers</title>
+      <link>https://idiallo.com/blog/we-are-still-hiring-software-engineers</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/we-are-still-hiring-software-engineers</guid>
+      <pubDate>Mon, 07 Dec 2026 09:00:00 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
+    <item>
+      <title>datasette-llm 0.3a0</title>
+      <link>https://simonwillison.net/2026/Dec/7/datasette-llm-2/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/datasette-llm-2/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:03:41 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>LLM UI Smells &amp; How to Avoid Them</title>
       <link>https://simonwillison.net/2026/Dec/7/llm-ui-smells/</link>
@@ -18,6 +123,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/relentless-positivity-in-big-tech-companies/</guid>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>The Tech Stack for My First Book</title>
+      <link>https://refactoringenglish.com/blog/tech-stack-first-book/</link>
+      <guid isPermaLink="true">https://refactoringenglish.com/blog/tech-stack-first-book/</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Refactoring English</description>
     </item>
     <item>
       <title>Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?</title>
@@ -76,18 +188,18 @@
       <description>Bert Hubert's writings</description>
     </item>
     <item>
-      <title>Seeing Red</title>
-      <link>https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</link>
-      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Tedium: The Dull Side of the Internet.</description>
-    </item>
-    <item>
       <title>Six Years of Mathematics</title>
       <link>https://susam.net/msc-maths.html</link>
       <guid isPermaLink="true">https://susam.net/msc-maths.html</guid>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>Susam Pal</description>
+    </item>
+    <item>
+      <title>Seeing Red</title>
+      <link>https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</link>
+      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17559294/tedium-red-custom-cms-astro-platform</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tedium: The Dull Side of the Internet.</description>
     </item>
     <item>
       <title>advent of places - the taos gorge bridge</title>
@@ -608,18 +720,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Temporary credentials travel with requests</title>
-      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
-      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>You have to be disagreeable to use AI well</title>
       <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
       <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Temporary credentials travel with requests</title>
+      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
+      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - elk ridge mobile home park</title>
@@ -731,118 +843,6 @@
       <link>https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/29/extending-the-riemann-hypothesis/</guid>
       <pubDate>Mon, 30 Nov 2026 01:57:03 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>The Great Unlock</title>
-      <link>https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</link>
-      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17544024/technology-business-models-consumer-pushback</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Tedium: The Dull Side of the Internet.</description>
-    </item>
-    <item>
-      <title>Why almost every real founder is bad at promoting their product</title>
-      <link>https://anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/11/30/real-founders-bad-at-promoting-their-product/</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>Lenny's Podcast: Coding is solved—now what do we do?</title>
-      <link>https://simonwillison.net/2026/Nov/29/lennys-podcast/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/lennys-podcast/</guid>
-      <pubDate>Sun, 29 Nov 2026 23:58:09 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>sqlite-utils 4.2.2</title>
-      <link>https://simonwillison.net/2026/Nov/29/sqlite-utils/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/29/sqlite-utils/</guid>
-      <pubDate>Sun, 29 Nov 2026 22:28:22 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Finalist</title>
-      <link>https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026</link>
-      <guid isPermaLink="true">https://www.finalist.works/iphone-duo-planner/?utm_source=df-nov-2026</guid>
-      <pubDate>Sun, 29 Nov 2026 22:07:57 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>AI is Now Smarter than Me</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</link>
-      <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</guid>
-      <pubDate>Sun, 29 Nov 2026 21:00:00 +0000</pubDate>
-      <description>the singularity is nearer</description>
-    </item>
-    <item>
-      <title>Block designs as matrices</title>
-      <link>https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/29/block-designs-as-matrices/</guid>
-      <pubDate>Sun, 29 Nov 2026 19:42:08 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Ladybird Is Now in Alpha</title>
-      <link>https://ladybird.org/posts/alpha/</link>
-      <guid isPermaLink="true">https://ladybird.org/posts/alpha/</guid>
-      <pubDate>Sun, 29 Nov 2026 18:00:05 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Your family should have a shared two-factor authentication code</title>
-      <link>https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/11/your-family-should-have-a-shared-two-factor-authentication-code/</guid>
-      <pubDate>Sun, 29 Nov 2026 12:34:18 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Laserweb: Decoding and Playing 4K UHD Blu-ray Discs in your browser and Android and ChromeOS</title>
-      <link>https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html</link>
-      <guid isPermaLink="true">https://jayd.ml/2026/11/29/laserweb-playing-4k-uhd-in-browser.html</guid>
-      <pubDate>Sun, 29 Nov 2026 08:55:00 +0000</pubDate>
-      <description>Jayden’s Blog</description>
-    </item>
-    <item>
-      <title>Just pick the smarter model</title>
-      <link>https://seangoedecke.com/just-pick-the-smarter-model/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/just-pick-the-smarter-model/</guid>
-      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>An elementary refutation of ETH</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/28/elementary-refutation-of-eth/</guid>
-      <pubDate>Sat, 28 Nov 2026 22:48:04 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Dario Amodei</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html</link>
-      <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/11/29/dario-amodei.html</guid>
-      <pubDate>Sat, 28 Nov 2026 21:00:00 +0000</pubDate>
-      <description>the singularity is nearer</description>
-    </item>
-    <item>
-      <title>Cryptography in the Age of AI</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/28/cryptography-and-ai/</guid>
-      <pubDate>Sat, 28 Nov 2026 20:07:12 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>The Shaving of Yaks is a difficult matter</title>
-      <link>https://www.gilesthomas.com/2026/11/yak-shaving</link>
-      <guid isPermaLink="true">https://www.gilesthomas.com/2026/11/yak-shaving</guid>
-      <pubDate>Sat, 28 Nov 2026 19:20:00 +0000</pubDate>
-      <description>Giles' blog</description>
-    </item>
-    <item>
-      <title>Measures of graph robustness</title>
-      <link>https://www.johndcook.com/blog/2026/11/28/graph-robustness/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/11/28/graph-robustness/</guid>
-      <pubDate>Sat, 28 Nov 2026 18:22:51 +0000</pubDate>
       <description>John D. Cook</description>
     </item>
   </channel>

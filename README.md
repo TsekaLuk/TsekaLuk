@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 8th, 2026, 2:10:52 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [LLM UI Smells & How to Avoid Them](https://simonwillison.net/2026/Dec/7/llm-ui-smells/) — *Simon Willison's Weblog* `12-07`
-- [Relentless positivity in big tech companies](https://seangoedecke.com/relentless-positivity-in-big-tech-companies/) — *seangoedecke.com RSS feed* `12-07`
-- [Final cheap Altera USB Blaster clones follow-up: where did their CPLD bitstream come from?](https://www.downtowndougbrown.com/2026/12/final-cheap-altera-usb-blaster-clones-follow-up-where-did-their-cpld-bitstream-come-from/) — *Downtown Doug Brown* `12-06`
-- [Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)](https://simonwillison.net/2026/Dec/6/datasette-apps/) — *Simon Willison's Weblog* `12-06`
-- [WorkOS: Internal Apps, Protected From Day One](http://www.workos.com/atlas?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-06`
+- [Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change](https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO) — *Daring Fireball* `12-08`
+- [The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)](https://simonwillison.net/2026/Dec/7/llm/) — *Simon Willison's Weblog* `12-07`
+- [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) — *Daring Fireball* `12-07`
+- [A web app for running live transcription through Cohere Transcribe 2](https://simonwillison.net/2026/Dec/7/transcribe-2/) — *Simon Willison's Weblog* `12-07`
+- [Goldilocks and Solinas Primes](https://www.johndcook.com/blog/2026/12/07/goldilocks-solinas/) — *John D. Cook* `12-07`
 <!--BLOG_RADAR:end-->
 
 ---
