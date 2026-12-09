@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 9th, 2026, 6:56:45 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [The Great SiliConspiracy](https://www.wheresyoured.at/the-great-siliconspiracy/) — *Ed Zitron's Where's Your Ed At* `12-08`
-- [Inside the Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) — *Ken Shirriff's blog* `12-08`
-- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `12-08`
-- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `12-08`
-- [Life has seven secrets but I can only remember one at a time](https://www.experimental-history.com/p/life-has-seven-secrets-but-i-can) — *Experimental History* `12-08`
+- [★ Britches Resizing](https://daringfireball.net/2026/12/britches_resizing) — *Daring Fireball* `12-09`
+- [Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day](https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/) — *Krebs on Security* `12-09`
+- [The Datasette JSON API (Datasette Advent Day 8)](https://simonwillison.net/2026/Dec/8/the-datasette-json-api/) — *Simon Willison's Weblog* `12-08`
+- [More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’](https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/) — *Daring Fireball* `12-08`
+- [Earshot: speech to text that stays on your device](https://simonwillison.net/2026/Dec/8/earshot/) — *Simon Willison's Weblog* `12-08`
 <!--BLOG_RADAR:end-->
 
 ---

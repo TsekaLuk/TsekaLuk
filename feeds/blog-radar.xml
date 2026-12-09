@@ -4,7 +4,77 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:59:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 03:37:40 +0000</lastBuildDate>
+    <item>
+      <title>★ Britches Resizing</title>
+      <link>https://daringfireball.net/2026/12/britches_resizing</link>
+      <guid isPermaLink="true">https://daringfireball.net/2026/12/britches_resizing</guid>
+      <pubDate>Wed, 09 Dec 2026 02:31:09 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day</title>
+      <link>https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</link>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/</guid>
+      <pubDate>Wed, 09 Dec 2026 00:42:14 +0000</pubDate>
+      <description>Krebs on Security</description>
+    </item>
+    <item>
+      <title>The Datasette JSON API (Datasette Advent Day 8)</title>
+      <link>https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/the-datasette-json-api/</guid>
+      <pubDate>Tue, 08 Dec 2026 23:58:28 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>More on the New MacOS 27.3 Warnings: ‘Two Steps Forward and an Awkward Shuffle Back?’</title>
+      <link>https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</link>
+      <guid isPermaLink="true">https://sixcolors.com/link/2026/12/macos-27-3-warnings-two-steps-forward-and-an-awkward-shuffle-back/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:48:49 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Earshot: speech to text that stays on your device</title>
+      <link>https://simonwillison.net/2026/Dec/8/earshot/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/earshot/</guid>
+      <pubDate>Tue, 08 Dec 2026 22:38:00 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Self-hosting email is easier than ever</title>
+      <link>https://idiallo.com/blog/self-hosting-email-is-easier-than-ever</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/self-hosting-email-is-easier-than-ever</guid>
+      <pubDate>Tue, 08 Dec 2026 22:00:00 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
+    <item>
+      <title>Quoting Anthropic</title>
+      <link>https://simonwillison.net/2026/Dec/8/anthropic/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/8/anthropic/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:17:25 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>How to install an app on your Commodore 64</title>
+      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:05:45 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>NYC’s venture capitalists need to love themselves</title>
+      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
+      <pubDate>Tue, 08 Dec 2026 19:05:45 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>★ MacOS 27.3’s Live Activity Indicator for ‘System &amp; App Protection Override’</title>
+      <link>https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override</link>
+      <guid isPermaLink="true">https://daringfireball.net/2026/12/macos_27-3_live_activity_protection_override</guid>
+      <pubDate>Tue, 08 Dec 2026 19:02:12 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
     <item>
       <title>The Great SiliConspiracy</title>
       <link>https://www.wheresyoured.at/the-great-siliconspiracy/</link>
@@ -18,20 +88,6 @@
       <guid isPermaLink="true">http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html</guid>
       <pubDate>Tue, 08 Dec 2026 17:33:50 +0000</pubDate>
       <description>Ken Shirriff's blog</description>
-    </item>
-    <item>
-      <title>How to install an app on your Commodore 64</title>
-      <link>https://anildash.com/2026/10/08/install-an-app-commodore-64/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:25:09 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>NYC’s venture capitalists need to love themselves</title>
-      <link>https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
-      <guid isPermaLink="true">https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
-      <pubDate>Tue, 08 Dec 2026 17:25:09 +0000</pubDate>
-      <description>Anil Dash</description>
     </item>
     <item>
       <title>Life has seven secrets but I can only remember one at a time</title>
@@ -69,6 +125,20 @@
       <description>Troy Hunt</description>
     </item>
     <item>
+      <title>Could the Huang-Trump Affair turn out to be the worst scandal in American history?</title>
+      <link>https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn</link>
+      <guid isPermaLink="true">https://garymarcus.substack.com/p/could-the-huang-trump-affair-turn</guid>
+      <pubDate>Tue, 08 Dec 2026 06:28:03 +0000</pubDate>
+      <description>Marcus on AI</description>
+    </item>
+    <item>
+      <title>Announcing Helmet v9</title>
+      <link>https://evanhahn.com/helmet-9/</link>
+      <guid isPermaLink="true">https://evanhahn.com/helmet-9/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 +0000</pubDate>
+      <description>Evan Hahn (dot com)</description>
+    </item>
+    <item>
       <title>Lisa Jackson Is Taking the Helm of Laurene Powell Jobs’s Foundation to Combat Climate Change</title>
       <link>https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</link>
       <guid isPermaLink="true">https://www.nytimes.com/2026/12/07/climate/lisa-jackson-laurene-powell-jobs-waverley-street.html?unlocked_article_code=1.WVE.cjYM.5_kUAAeDc8pO</guid>
@@ -76,11 +146,46 @@
       <description>Daring Fireball</description>
     </item>
     <item>
+      <title>Announcing post-quantum signatures</title>
+      <link>https://keygen.sh/blog/announcing-post-quantum-signatures/</link>
+      <guid isPermaLink="true">https://keygen.sh/blog/announcing-post-quantum-signatures/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Keygen Blog</description>
+    </item>
+    <item>
+      <title>Out and About</title>
+      <link>https://anildash.com/2026/12/08/out-and-about/</link>
+      <guid isPermaLink="true">https://anildash.com/2026/12/08/out-and-about/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>advent of places - the bdm rooftop solar array</title>
+      <link>https://computer.rip/2026-12-08-advent-8.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-08-advent-8.html</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
+    </item>
+    <item>
       <title>The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</title>
       <link>https://simonwillison.net/2026/Dec/7/llm/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/7/llm/</guid>
       <pubDate>Mon, 07 Dec 2026 23:57:32 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Let’s make a theremin</title>
+      <link>https://blog.coredump.cx/p/lets-make-a-theremin</link>
+      <guid isPermaLink="true">https://blog.coredump.cx/p/lets-make-a-theremin</guid>
+      <pubDate>Mon, 07 Dec 2026 23:41:58 +0000</pubDate>
+      <description>lcamtuf’s thing</description>
+    </item>
+    <item>
+      <title>He drew from the heaven the strange, fierce fire</title>
+      <link>https://entropicthoughts.com/victory</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/victory</guid>
+      <pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
+      <description>Entropic Thoughts</description>
     </item>
     <item>
       <title>[Sponsor] Copilot Money</title>
@@ -356,6 +461,13 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
+      <title>Cursed circuits #7: incandescent gain control</title>
+      <link>https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain</link>
+      <guid isPermaLink="true">https://blog.coredump.cx/p/cursed-circuits-7-incandescent-gain</guid>
+      <pubDate>Sat, 05 Dec 2026 04:42:02 +0000</pubDate>
+      <description>lcamtuf’s thing</description>
+    </item>
+    <item>
       <title>Jensen Huang’s Week Before Congress Went Terribly</title>
       <link>https://x.com/Acyn/status/2128521225047790006</link>
       <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
@@ -454,13 +566,6 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
-      <title>I Have Post-Quantum Depression</title>
-      <link>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</link>
-      <guid isPermaLink="true">https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</guid>
-      <pubDate>Fri, 04 Dec 2026 12:07:37 +0000</pubDate>
-      <description>Miguel Grinberg's Blog</description>
-    </item>
-    <item>
       <title>AI mathematics does not rely on brute force</title>
       <link>https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</link>
       <guid isPermaLink="true">https://seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/</guid>
@@ -487,6 +592,13 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/3/datasette-graphql/</guid>
       <pubDate>Thu, 03 Dec 2026 19:04:57 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Jensen Huang’s timeline may be falling apart</title>
+      <link>https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</link>
+      <guid isPermaLink="true">https://garymarcus.substack.com/p/jensen-huangs-timeline-may-be-falling</guid>
+      <pubDate>Thu, 03 Dec 2026 17:07:36 +0000</pubDate>
+      <description>Marcus on AI</description>
     </item>
     <item>
       <title>Joint Statement on Transition to Post-Quantum Cryptography</title>
@@ -629,6 +741,13 @@
       <description>Jim Nielsen’s Blog</description>
     </item>
     <item>
+      <title>Something appears to be rotten in the state of Nvidia</title>
+      <link>https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</link>
+      <guid isPermaLink="true">https://garymarcus.substack.com/p/something-appears-to-be-rotten-in</guid>
+      <pubDate>Wed, 02 Dec 2026 16:44:23 +0000</pubDate>
+      <description>Marcus on AI</description>
+    </item>
+    <item>
       <title>Christopher Nolan on Michael Caine</title>
       <link>https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/</link>
       <guid isPermaLink="true">https://deadline.com/2026/12/christopher-nolan-michael-caine-tribute-1237237204/</guid>
@@ -713,137 +832,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
+      <title>Generative AI’s “Total Addressable Profitable Market” remains low</title>
+      <link>https://garymarcus.substack.com/p/generative-ais-total-addressable</link>
+      <guid isPermaLink="true">https://garymarcus.substack.com/p/generative-ais-total-addressable</guid>
+      <pubDate>Tue, 01 Dec 2026 21:21:41 +0000</pubDate>
+      <description>Marcus on AI</description>
+    </item>
+    <item>
       <title>AT Protocol: The Spaces Public Beta is Now Live</title>
       <link>https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/at-protocol-spaces/</guid>
       <pubDate>Tue, 01 Dec 2026 20:48:54 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Crooked FIFA May Scrap the Absurd Peace Prize It Gave to Crooked Trump</title>
-      <link>https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html?unlocked_article_code=1.UlE.j7uV.aiwHvpLuHlgo</guid>
-      <pubDate>Tue, 01 Dec 2026 20:44:46 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Can Apple TV 4K + 4 HomePods Replace a Real Soundbar?</title>
-      <link>https://www.youtube.com/watch?v=2TFjTjwoOdc</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=2TFjTjwoOdc</guid>
-      <pubDate>Tue, 01 Dec 2026 16:41:38 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Quoting Josh Dunsterville</title>
-      <link>https://simonwillison.net/2026/Dec/1/josh-dunsterville/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/josh-dunsterville/</guid>
-      <pubDate>Tue, 01 Dec 2026 16:10:18 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>The Rot-Bomb Bubble</title>
-      <link>https://www.wheresyoured.at/the-rot-bomb-bubble/</link>
-      <guid isPermaLink="true">https://www.wheresyoured.at/the-rot-bomb-bubble/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:25:58 +0000</pubDate>
-      <description>Ed Zitron's Where's Your Ed At</description>
-    </item>
-    <item>
-      <title>Why is Windows Explorer displaying a message about a software conflict with Roblox?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261201-00/?p=112909/</guid>
-      <pubDate>Tue, 01 Dec 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Chipping away at the Extended Riemann Hypothesis</title>
-      <link>https://www.johndcook.com/blog/2026/12/01/quasi-erh/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/01/quasi-erh/</guid>
-      <pubDate>Tue, 01 Dec 2026 13:50:34 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Gadget Review: Meross MS700 and MS220 - paired with MSH450P ★⯪☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-meross-ms700-and-ms220-paired-with-msh450p/</guid>
-      <pubDate>Tue, 01 Dec 2026 12:34:53 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>The Talk Show: ‘Lick Fewer Things’</title>
-      <link>https://daringfireball.net/thetalkshow/2026/11/30/ep-458</link>
-      <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/11/30/ep-458</guid>
-      <pubDate>Tue, 01 Dec 2026 03:30:38 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>datasette 1.0a45</title>
-      <link>https://simonwillison.net/2026/Dec/1/datasette/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/1/datasette/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:04:32 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Temporary credentials travel with requests</title>
-      <link>https://www.tigrisdata.com/blog/temp-creds/</link>
-      <guid isPermaLink="true">https://www.tigrisdata.com/blog/temp-creds/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
-      <title>You have to be disagreeable to use AI well</title>
-      <link>https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/you-have-to-be-disagreeable-to-use-AI-well/</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>advent of places - elk ridge mobile home park</title>
-      <link>https://computer.rip/2026-12-01-advent-1.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-01-advent-1.html</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Killed any mutants lately?</title>
-      <link>https://entropicthoughts.com/killed-any-mutants-recently</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/killed-any-mutants-recently</guid>
-      <pubDate>Mon, 30 Nov 2026 23:00:00 +0000</pubDate>
-      <description>Entropic Thoughts</description>
-    </item>
-    <item>
-      <title>A Closer Look at Claude’s Mac ‘Apps’</title>
-      <link>https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/</link>
-      <guid isPermaLink="true">https://www.macstories.net/stories/a-closer-look-at-claudes-mac-apps/</guid>
-      <pubDate>Mon, 30 Nov 2026 22:29:19 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Get in losers, we’re building AI</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html</link>
-      <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/01/get-in-losers-were-building-ai.html</guid>
-      <pubDate>Mon, 30 Nov 2026 21:00:00 +0000</pubDate>
-      <description>the singularity is nearer</description>
-    </item>
-    <item>
-      <title>Week Progress</title>
-      <link>https://simonwillison.net/2026/Nov/30/week-progress/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Nov/30/week-progress/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:57:27 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Little Blog Updates</title>
-      <link>https://blog.jim-nielsen.com/2026/lil-blog-updates/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/lil-blog-updates/</guid>
-      <pubDate>Mon, 30 Nov 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>Version control is not the same as version numbers</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261130-05/?p=112904/</guid>
-      <pubDate>Mon, 30 Nov 2026 15:00:05 +0000</pubDate>
-      <description>The Old New Thing</description>
     </item>
   </channel>
 </rss>
