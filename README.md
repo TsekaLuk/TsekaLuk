@@ -208,11 +208,11 @@ Last Updated: Thursday, December 10th, 2026, 10:09:09 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Completing a partial finite projective plane](https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/) — *John D. Cook* `12-09`
-- [Permanents and Products](https://www.johndcook.com/blog/2026/12/09/permanents-and-products/) — *John D. Cook* `12-09`
-- [Determinant, Permanent, Immanant](https://www.johndcook.com/blog/2026/12/09/determinant-permanent-immanant/) — *John D. Cook* `12-09`
-- [How to install an app on your Commodore 64](https://anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `12-09`
-- [NYC’s venture capitalists need to love themselves](https://anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `12-09`
+- [The Structure of Technological Search](https://www.construction-physics.com/p/the-structure-of-technological-search) — *Construction Physics* `12-10`
+- [uvx livereload is the easiest server for testing static HTML pages](https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/) — *Terence Eden’s Blog* `12-10`
+- [Pluralistic: Swindle or scam (10 Dec 2026)](https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/) — *Pluralistic: Daily links from Cory Doctorow* `12-10`
+- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) — *Simon Willison's Weblog* `12-10`
+- [Can we improve macOS System Settings?](https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/) — *Jeff Geerling* `12-10`
 <!--BLOG_RADAR:end-->
 
 ---
