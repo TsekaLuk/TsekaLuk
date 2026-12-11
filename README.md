@@ -208,11 +208,11 @@ Last Updated: Friday, December 11th, 2026, 5:49:07 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [The Structure of Technological Search](https://www.construction-physics.com/p/the-structure-of-technological-search) — *Construction Physics* `12-10`
-- [uvx livereload is the easiest server for testing static HTML pages](https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/) — *Terence Eden’s Blog* `12-10`
-- [Pluralistic: Swindle or scam (10 Dec 2026)](https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/) — *Pluralistic: Daily links from Cory Doctorow* `12-10`
-- [Quoting Claude Model 4](https://simonwillison.net/2026/Dec/10/claude-model-4/) — *Simon Willison's Weblog* `12-10`
-- [Can we improve macOS System Settings?](https://www.jeffgeerling.com/blog/2026/can-we-improve-macos-system-settings/) — *Jeff Geerling* `12-10`
+- [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) — *Simon Willison's Weblog* `12-11`
+- [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/) — *seangoedecke.com RSS feed* `12-11`
+- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) — *Simon Willison's Weblog* `12-10`
+- [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/) — *Simon Willison's Weblog* `12-10`
+- [‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) — *Daring Fireball* `12-10`
 <!--BLOG_RADAR:end-->
 
 ---
