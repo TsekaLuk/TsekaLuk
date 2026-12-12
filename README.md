@@ -208,11 +208,11 @@ Last Updated: Saturday, December 12th, 2026, 5:03:18 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — *Simon Willison's Weblog* `12-11`
-- [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) — *Simon Willison's Weblog* `12-11`
-- [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) — *Simon Willison's Weblog* `12-11`
-- [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/) — *Jeff Geerling* `12-11`
-- [‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) — *Daring Fireball* `12-11`
+- [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) — *Daring Fireball* `12-12`
+- [Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)](https://pluralistic.net/2026/12/12/vaderism/) — *Pluralistic: Daily links from Cory Doctorow* `12-12`
+- [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/) — *Daring Fireball* `12-12`
+- [Reading List 12/12/26](https://www.construction-physics.com/p/reading-list-121226) — *Construction Physics* `12-12`
+- [Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) — *Terence Eden’s Blog* `12-12`
 <!--BLOG_RADAR:end-->
 
 ---
