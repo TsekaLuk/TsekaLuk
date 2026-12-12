@@ -4,7 +4,112 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 11 Dec 2026 09:03:50 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 05:39:41 +0000</lastBuildDate>
+    <item>
+      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
+      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
+      <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra</title>
+      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
+      <pubDate>Fri, 11 Dec 2026 22:30:41 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>datasette-graphql 3.2a0</title>
+      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/datasette-graphql/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:16:05 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Flashing the NanoVNA DipStick Firmware for a modern VNA UI</title>
+      <link>https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</guid>
+      <pubDate>Fri, 11 Dec 2026 21:10:00 +0000</pubDate>
+      <description>Jeff Geerling</description>
+    </item>
+    <item>
+      <title>‘Rebuild What, Exactly?’</title>
+      <link>https://samhenri.gold/blog/20261209-rebuild-what-exactly/</link>
+      <guid isPermaLink="true">https://samhenri.gold/blog/20261209-rebuild-what-exactly/</guid>
+      <pubDate>Fri, 11 Dec 2026 20:29:45 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Loud</title>
+      <link>https://idiallo.com/blog/loud</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/loud</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
+    <item>
+      <title>re: Infecting</title>
+      <link>https://blog.jim-nielsen.com/2026/re-infecting/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/re-infecting/</guid>
+      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
+      <title>Premium: Did SoftBank Work With Alice Huang?</title>
+      <link>https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/</link>
+      <guid isPermaLink="true">https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/</guid>
+      <pubDate>Fri, 11 Dec 2026 17:39:12 +0000</pubDate>
+      <description>Ed Zitron's Where's Your Ed At</description>
+    </item>
+    <item>
+      <title>This Week on The Analog Antiquarian</title>
+      <link>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</link>
+      <guid isPermaLink="true">https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:43:50 +0000</pubDate>
+      <description>The Digital Antiquarian</description>
+    </item>
+    <item>
+      <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
+      <link>https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</link>
+      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/dragon-labs-cr8-sdr/</guid>
+      <pubDate>Fri, 11 Dec 2026 15:00:00 +0000</pubDate>
+      <description>Jeff Geerling</description>
+    </item>
+    <item>
+      <title>Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model</title>
+      <link>https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</link>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/</guid>
+      <pubDate>Fri, 11 Dec 2026 13:07:34 +0000</pubDate>
+      <description>Krebs on Security</description>
+    </item>
+    <item>
+      <title>Simple Self-Sovereign OpenBadges (V3)</title>
+      <link>https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/simple-self-sovereign-openbadges-v3/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:34:23 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Whoops We All Relied on Microsoft and Got Burned Again</title>
+      <link>https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</link>
+      <guid isPermaLink="true">https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/</guid>
+      <pubDate>Fri, 11 Dec 2026 12:01:05 +0000</pubDate>
+      <description>matduggan.com</description>
+    </item>
+    <item>
+      <title>Package Management Devroom at FOSDEM 2027: Schedule Announced</title>
+      <link>https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/11/package-management-devroom-at-fosdem-2027-schedule-announced.html</guid>
+      <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>Maar waarom toch niet onze cloud?</title>
+      <link>https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/</link>
+      <guid isPermaLink="true">https://berthub.eu/articles/posts/dcc-waarom-niet-onze-cloud/</guid>
+      <pubDate>Fri, 11 Dec 2026 10:45:00 +0000</pubDate>
+      <description>Bert Hubert's writings</description>
+    </item>
     <item>
       <title>Unpatched critical vulnerabilities in orjson</title>
       <link>https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/</link>
@@ -18,6 +123,27 @@
       <guid isPermaLink="true">https://seangoedecke.com/software-factories-should-have-a-low-output-volume/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Photos, Ready-to-Link</title>
+      <link>https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos</link>
+      <guid isPermaLink="true">https://feed.tedium.co/link/15204/17568024/arkivism-public-domain-photos</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Tedium: The Dull Side of the Internet.</description>
+    </item>
+    <item>
+      <title>Looking at IR is good, actually</title>
+      <link>https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</link>
+      <guid isPermaLink="true">https://bernsteinbear.com/blog/looking-at-ir-is-good-actually/?utm_source=rss</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Max Bernstein's Blog</description>
+    </item>
+    <item>
+      <title>advent of places - the monarch pass tram</title>
+      <link>https://computer.rip/2026-12-11-advent-11.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-11-advent-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</title>
@@ -111,6 +237,13 @@
       <description>Computer Things</description>
     </item>
     <item>
+      <title>What happens when you set a local value on a XAML property that has a binding?</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261210-00/?p=112942/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
+    </item>
+    <item>
       <title>The Structure of Technological Search</title>
       <link>https://www.construction-physics.com/p/the-structure-of-technological-search</link>
       <guid isPermaLink="true">https://www.construction-physics.com/p/the-structure-of-technological-search</guid>
@@ -151,6 +284,13 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/donate/</guid>
       <pubDate>Thu, 10 Dec 2026 01:39:20 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Building a UI machine</title>
+      <link>https://danielwirtz.com/blog/building-a-ui-machine</link>
+      <guid isPermaLink="true">https://danielwirtz.com/blog/building-a-ui-machine</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Blog – Daniel Wirtz</description>
     </item>
     <item>
       <title>Portal is now generally available</title>
@@ -426,18 +566,18 @@
       <description>Daring Fireball</description>
     </item>
     <item>
-      <title>Announcing post-quantum signatures</title>
-      <link>https://keygen.sh/blog/announcing-post-quantum-signatures/</link>
-      <guid isPermaLink="true">https://keygen.sh/blog/announcing-post-quantum-signatures/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Keygen Blog</description>
-    </item>
-    <item>
       <title>Out and About</title>
       <link>https://www.anildash.com/2026/12/08/out-and-about/</link>
       <guid isPermaLink="true">https://www.anildash.com/2026/12/08/out-and-about/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>Announcing post-quantum signatures</title>
+      <link>https://keygen.sh/blog/announcing-post-quantum-signatures/</link>
+      <guid isPermaLink="true">https://keygen.sh/blog/announcing-post-quantum-signatures/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Keygen Blog</description>
     </item>
     <item>
       <title>advent of places - the bdm rooftop solar array</title>
@@ -704,146 +844,6 @@
       <guid isPermaLink="true">https://pluralistic.net/2026/12/05/thank-you-come-again/</guid>
       <pubDate>Sat, 05 Dec 2026 14:24:20 +0000</pubDate>
       <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>Cryptography rumors are getting more specific</title>
-      <link>https://www.johndcook.com/blog/2026/12/05/dlp-attack/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/05/dlp-attack/</guid>
-      <pubDate>Sat, 05 Dec 2026 13:55:09 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Reading List 12/05/2026</title>
-      <link>https://www.construction-physics.com/p/reading-list-12052026</link>
-      <guid isPermaLink="true">https://www.construction-physics.com/p/reading-list-12052026</guid>
-      <pubDate>Sat, 05 Dec 2026 13:02:24 +0000</pubDate>
-      <description>Construction Physics</description>
-    </item>
-    <item>
-      <title>Book Review: Be Funny or Die - How Comedy Works and Why It Matters by Joel Morris ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-be-funny-or-die-how-comedy-works-and-why-it-matters-by-joel-morris/</guid>
-      <pubDate>Sat, 05 Dec 2026 12:34:17 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>This Week in Package Management: 5 December 2026</title>
-      <link>https://nesbitt.io/2026/12/05/this-week-in-package-management.html</link>
-      <guid isPermaLink="true">https://nesbitt.io/2026/12/05/this-week-in-package-management.html</guid>
-      <pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>Quoting Lawrence Lessig</title>
-      <link>https://simonwillison.net/2026/Dec/5/lawrence-lessig/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/5/lawrence-lessig/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:14:18 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Jensen Huang’s Week Before Congress Went Terribly</title>
-      <link>https://x.com/Acyn/status/2128521225047790006</link>
-      <guid isPermaLink="true">https://x.com/Acyn/status/2128521225047790006</guid>
-      <pubDate>Sat, 05 Dec 2026 00:45:56 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>advent of places - mesa verde</title>
-      <link>https://computer.rip/2026-12-05-advent-5.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-05-advent-5.html</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Talk Python: Hello Python 3.15, now we can use 3.11</title>
-      <link>https://simonwillison.net/2026/Dec/4/talk-python/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/talk-python/</guid>
-      <pubDate>Fri, 04 Dec 2026 23:54:46 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</title>
-      <link>https://simonwillison.net/2026/Dec/4/datasette-lite/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/datasette-lite/</guid>
-      <pubDate>Fri, 04 Dec 2026 23:34:10 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>November sponsors-only newsletter</title>
-      <link>https://simonwillison.net/2026/Dec/4/november/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/4/november/</guid>
-      <pubDate>Fri, 04 Dec 2026 18:48:52 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>The GradScaler implosion: how filtered-out NaN gradients became NaN weights</title>
-      <link>https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</link>
-      <guid isPermaLink="true">https://www.gilesthomas.com/2026/12/gradscaler-implosion-nans-from-filtered-nans</guid>
-      <pubDate>Fri, 04 Dec 2026 18:00:00 +0000</pubDate>
-      <description>Giles' blog</description>
-    </item>
-    <item>
-      <title>Icewind Dale</title>
-      <link>https://www.filfre.net/2026/12/icewind-dale/</link>
-      <guid isPermaLink="true">https://www.filfre.net/2026/12/icewind-dale/</guid>
-      <pubDate>Fri, 04 Dec 2026 16:54:37 +0000</pubDate>
-      <description>The Digital Antiquarian</description>
-    </item>
-    <item>
-      <title>Visualizing post-quantum key sizes</title>
-      <link>https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/04/visualizing-post-quantum-key-sizes/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:44:07 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Premium: The Applied Digital Files</title>
-      <link>https://www.wheresyoured.at/premium-the-applied-digital-files/</link>
-      <guid isPermaLink="true">https://www.wheresyoured.at/premium-the-applied-digital-files/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:20:06 +0000</pubDate>
-      <description>Ed Zitron's Where's Your Ed At</description>
-    </item>
-    <item>
-      <title>Conjugacy class sizes</title>
-      <link>https://www.johndcook.com/blog/2026/12/04/markel-s3/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/04/markel-s3/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:08:36 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Fun fact: HTML DOM addEventListener discards duplicates</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261204-32/?p=112926/</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:32 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Pluralistic: Regulating, fast and slow (04 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/04/quick-fixes/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/12/04/quick-fixes/</guid>
-      <pubDate>Fri, 04 Dec 2026 13:05:24 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
-    </item>
-    <item>
-      <title>Why Did Big Pharmaceutical Companies Abandon Antibiotics?</title>
-      <link>https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</link>
-      <guid isPermaLink="true">https://www.construction-physics.com/p/why-did-big-pharmaceutical-companies</guid>
-      <pubDate>Fri, 04 Dec 2026 13:02:09 +0000</pubDate>
-      <description>Construction Physics</description>
-    </item>
-    <item>
-      <title>Gadget Review: Emergency Radio + Solar + Hand Crank = DAB376BT ★★★⯪☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-emergency-radio-solar-hand-crank-dab376bt/</guid>
-      <pubDate>Fri, 04 Dec 2026 12:34:11 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>I Have Post-Quantum Depression</title>
-      <link>https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</link>
-      <guid isPermaLink="true">https://blog.miguelgrinberg.com/post/i-have-post-quantum-depression</guid>
-      <pubDate>Fri, 04 Dec 2026 12:07:37 +0000</pubDate>
-      <description>Miguel Grinberg's Blog</description>
     </item>
   </channel>
 </rss>

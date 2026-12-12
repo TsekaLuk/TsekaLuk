@@ -208,11 +208,11 @@ Last Updated: Friday, December 11th, 2026, 9:14:52 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Unpatched critical vulnerabilities in orjson](https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/) — *Simon Willison's Weblog* `12-11`
-- [Software factories should have a low output volume](https://seangoedecke.com/software-factories-should-have-a-low-output-volume/) — *seangoedecke.com RSS feed* `12-11`
-- [sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)](https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/) — *Simon Willison's Weblog* `12-10`
-- [sqlite-utils 4.3](https://simonwillison.net/2026/Dec/10/sqlite-utils/) — *Simon Willison's Weblog* `12-10`
-- [‘Once Worth Over $1B, Bankrupt Character.AI Is Poised to Sell User Data for $10M to an Anonymous Bidder’](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/) — *Daring Fireball* `12-10`
+- [Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/) — *Simon Willison's Weblog* `12-11`
+- [GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/) — *Simon Willison's Weblog* `12-11`
+- [datasette-graphql 3.2a0](https://simonwillison.net/2026/Dec/11/datasette-graphql/) — *Simon Willison's Weblog* `12-11`
+- [Flashing the NanoVNA DipStick Firmware for a modern VNA UI](https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/) — *Jeff Geerling* `12-11`
+- [‘Rebuild What, Exactly?’](https://samhenri.gold/blog/20261209-rebuild-what-exactly/) — *Daring Fireball* `12-11`
 <!--BLOG_RADAR:end-->
 
 ---
