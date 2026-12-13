@@ -4,7 +4,49 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 12 Dec 2026 21:54:46 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:56:43 +0000</lastBuildDate>
+    <item>
+      <title>RSS to LinkedIn</title>
+      <link>https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</guid>
+      <pubDate>Sun, 13 Dec 2026 12:34:17 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Software bugs are socially constructed</title>
+      <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
+      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</guid>
+      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Copilot Money</title>
+      <link>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</link>
+      <guid isPermaLink="true">https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</guid>
+      <pubDate>Sat, 12 Dec 2026 23:39:16 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>datasette-auth-atproto 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/</guid>
+      <pubDate>Sat, 12 Dec 2026 23:35:39 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>ERH and abc</title>
+      <link>https://www.johndcook.com/blog/2026/12/12/erh-and-abc/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/12/erh-and-abc/</guid>
+      <pubDate>Sat, 12 Dec 2026 22:50:46 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
     <item>
       <title>SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings</title>
       <link>https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/</link>
@@ -53,6 +95,13 @@
       <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/12/debugging-routers/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
+    <item>
+      <title>advent of places - the vermilion plains</title>
+      <link>https://computer.rip/2026-12-12-advent-12.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
@@ -615,18 +664,18 @@
       <description>Daring Fireball</description>
     </item>
     <item>
-      <title>Announcing post-quantum signatures</title>
-      <link>https://keygen.sh/blog/announcing-post-quantum-signatures/</link>
-      <guid isPermaLink="true">https://keygen.sh/blog/announcing-post-quantum-signatures/</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Keygen Blog</description>
-    </item>
-    <item>
       <title>Out and About</title>
       <link>https://www.anildash.com/2026/12/08/out-and-about/</link>
       <guid isPermaLink="true">https://www.anildash.com/2026/12/08/out-and-about/</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
       <description>Anil Dash</description>
+    </item>
+    <item>
+      <title>Announcing post-quantum signatures</title>
+      <link>https://keygen.sh/blog/announcing-post-quantum-signatures/</link>
+      <guid isPermaLink="true">https://keygen.sh/blog/announcing-post-quantum-signatures/</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Keygen Blog</description>
     </item>
     <item>
       <title>advent of places - the bdm rooftop solar array</title>
@@ -648,13 +697,6 @@
       <guid isPermaLink="true">https://entropicthoughts.com/victory</guid>
       <pubDate>Mon, 07 Dec 2026 23:00:00 +0000</pubDate>
       <description>Entropic Thoughts</description>
-    </item>
-    <item>
-      <title>[Sponsor] Copilot Money</title>
-      <link>https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</link>
-      <guid isPermaLink="true">https://www.copilot.money/download?utm_source=daringfireball&amp;utm_medium=editorial&amp;utm_campaign=daringfireball_120726&amp;promo=DARING</guid>
-      <pubDate>Mon, 07 Dec 2026 22:04:07 +0000</pubDate>
-      <description>Daring Fireball</description>
     </item>
     <item>
       <title>A web app for running live transcription through Cohere Transcribe 2</title>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">http://www.workos.com/atlas?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</guid>
       <pubDate>Sun, 06 Dec 2026 21:20:13 +0000</pubDate>
       <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Winners of the 2026 App Store Awards — Including Not Boring Camera as iPhone App of the Year</title>
-      <link>https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</link>
-      <guid isPermaLink="true">https://www.apple.com/newsroom/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/</guid>
-      <pubDate>Sun, 06 Dec 2026 21:17:20 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Goldilocks and Elliptic Curve Cryptography</title>
-      <link>https://www.johndcook.com/blog/2026/12/06/ed448/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/06/ed448/</guid>
-      <pubDate>Sun, 06 Dec 2026 13:49:36 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Born Against</title>
-      <link>https://borretti.me/article/born-against</link>
-      <guid isPermaLink="true">https://borretti.me/article/born-against</guid>
-      <pubDate>Sun, 06 Dec 2026 13:00:00 +0000</pubDate>
-      <description>Fernando Borretti</description>
-    </item>
-    <item>
-      <title>Every Book I Read in the Last Year</title>
-      <link>https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/every-book-i-read-in-the-last-year/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:34:21 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>If Europe does not support the ICC, then what good is Europe?</title>
-      <link>https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/</link>
-      <guid isPermaLink="true">https://berthub.eu/articles/posts/if-europe-does-not-support-the-icc-then-what-good-is-europe/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:25:00 +0000</pubDate>
-      <description>Bert Hubert's writings</description>
-    </item>
-    <item>
-      <title>Six Years of Mathematics</title>
-      <link>https://susam.net/msc-maths.html</link>
-      <guid isPermaLink="true">https://susam.net/msc-maths.html</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Susam Pal</description>
     </item>
   </channel>
 </rss>

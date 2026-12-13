@@ -208,11 +208,11 @@ Last Updated: Sunday, December 13th, 2026, 11:44:04 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [SoundSource 6.3 and the New MacOS 27.3 App Permission Warnings](https://weblog.rogueamoeba.com/2026/12/09/soundsource-6-3-and-new-macos-permissions/) — *Daring Fireball* `12-12`
-- [Pluralistic: The Darth Vader MBA enshittified Windows Solitaire (12 Dec 2026)](https://pluralistic.net/2026/12/12/vaderism/) — *Pluralistic: Daily links from Cory Doctorow* `12-12`
-- [Original 2007 iPhone OS 1.0, Emulated on the Web](https://2007.mobile/) — *Daring Fireball* `12-12`
-- [Reading List 12/12/26](https://www.construction-physics.com/p/reading-list-121226) — *Construction Physics* `12-12`
-- [Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★](https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/) — *Terence Eden’s Blog* `12-12`
+- [RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — *Terence Eden’s Blog* `12-13`
+- [Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/) — *seangoedecke.com RSS feed* `12-13`
+- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — *Simon Willison's Weblog* `12-12`
+- [Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) — *Daring Fireball* `12-12`
+- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — *Simon Willison's Weblog* `12-12`
 <!--BLOG_RADAR:end-->
 
 ---
