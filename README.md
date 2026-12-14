@@ -208,11 +208,11 @@ Last Updated: Monday, December 14th, 2026, 4:45:32 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [RSS to LinkedIn](https://shkspr.mobi/blog/2026/12/rss-to-linkedin/) — *Terence Eden’s Blog* `12-13`
-- [Software bugs are socially constructed](https://seangoedecke.com/software-bugs-are-socially-constructed/) — *seangoedecke.com RSS feed* `12-13`
-- [Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)](https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/) — *Simon Willison's Weblog* `12-12`
-- [Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_120726&promo=DARING) — *Daring Fireball* `12-12`
-- [datasette-auth-atproto 0.1](https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/) — *Simon Willison's Weblog* `12-12`
+- [A Brief History of Modern AI Systems](https://www.abortretry.fail/p/a-brief-history-of-modern-ai-systems) — *Abort Retry Fail* `12-14`
+- [Bound a function, bound its series coefficients](https://www.johndcook.com/blog/2026/12/13/krzyz/) — *John D. Cook* `12-14`
+- [shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/) — *Simon Willison's Weblog* `12-13`
+- [GPT-6.3 Astra is a beast at video creation and 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/) — *Simon Willison's Weblog* `12-13`
+- [Absorbing Friction For Others](https://blog.jim-nielsen.com/2026/absorbing-friction/) — *Jim Nielsen’s Blog* `12-13`
 <!--BLOG_RADAR:end-->
 
 ---
