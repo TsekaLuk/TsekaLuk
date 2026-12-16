@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 16th, 2026, 1:29:08 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [New discrete logarithm algorithm](https://www.johndcook.com/blog/2026/12/14/binary-field-discrete-log/) — *John D. Cook* `12-15`
-- [[Sponsor] WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-15`
-- [By the Way, Those Siri AI By-the-Way’s Suck](https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates) — *Daring Fireball* `12-15`
-- [Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)](https://simonwillison.net/2026/Dec/14/refactoring-tables/) — *Simon Willison's Weblog* `12-14`
-- [Quoting Sarah Drasner](https://simonwillison.net/2026/Dec/14/sarah-drasner/) — *Simon Willison's Weblog* `12-14`
+- [macOS 27 runs on Raspberry Pi 5 (bare metal XNU)](https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/) — *Jeff Geerling* `12-16`
+- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — *Krebs on Security* `12-16`
+- [New discrete logarithm algorithm for elliptic curves](https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/) — *John D. Cook* `12-16`
+- [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) — *Simon Willison's Weblog* `12-15`
+- [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) — *Simon Willison's Weblog* `12-15`
 <!--BLOG_RADAR:end-->
 
 ---
