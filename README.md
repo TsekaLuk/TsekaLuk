@@ -208,11 +208,11 @@ Last Updated: Thursday, December 17th, 2026, 12:36:48 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [macOS 27 runs on Raspberry Pi 5 (bare metal XNU)](https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/) — *Jeff Geerling* `12-16`
-- [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — *Krebs on Security* `12-16`
-- [New discrete logarithm algorithm for elliptic curves](https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/) — *John D. Cook* `12-16`
-- [Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)](https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/) — *Simon Willison's Weblog* `12-15`
-- [datasette-agent-sandbox-sprites 0.1a0](https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/) — *Simon Willison's Weblog* `12-15`
+- [Apple + Micron, Sitting in a Tree](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx) — *Daring Fireball* `12-16`
+- [Variable Tab Widths in Pure CSS](https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/) — *Terence Eden’s Blog* `12-16`
+- [This Week in Source Control: 16 December 2026](https://nesbitt.io/2026/12/16/this-week-in-source-control.html) — *Andrew Nesbitt* `12-16`
+- [Handen uit de mouwen, voordat we compleet de moeder gehackt worden](https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/) — *Bert Hubert's writings* `12-16`
+- [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) — *Simon Willison's Weblog* `12-16`
 <!--BLOG_RADAR:end-->
 
 ---

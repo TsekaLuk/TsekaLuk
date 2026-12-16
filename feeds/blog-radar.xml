@@ -4,7 +4,42 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Wed, 16 Dec 2026 05:48:44 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 16:58:01 +0000</lastBuildDate>
+    <item>
+      <title>Apple + Micron, Sitting in a Tree</title>
+      <link>https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</link>
+      <guid isPermaLink="true">https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</guid>
+      <pubDate>Wed, 16 Dec 2026 16:40:53 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Variable Tab Widths in Pure CSS</title>
+      <link>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:34:01 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>This Week in Source Control: 16 December 2026</title>
+      <link>https://nesbitt.io/2026/12/16/this-week-in-source-control.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/16/this-week-in-source-control.html</guid>
+      <pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>Handen uit de mouwen, voordat we compleet de moeder gehackt worden</title>
+      <link>https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/</link>
+      <guid isPermaLink="true">https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/</guid>
+      <pubDate>Wed, 16 Dec 2026 08:45:00 +0000</pubDate>
+      <description>Bert Hubert's writings</description>
+    </item>
+    <item>
+      <title>datasette 1.0a49</title>
+      <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette/</guid>
+      <pubDate>Wed, 16 Dec 2026 05:30:37 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
       <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
@@ -363,6 +398,13 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
+    </item>
+    <item>
       <title>Software bugs are socially constructed</title>
       <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
       <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
@@ -382,13 +424,6 @@
       <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Armin Ronacher's Thoughts and Writings</description>
-    </item>
-    <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - sun sites</title>
@@ -543,6 +578,13 @@
       <guid isPermaLink="true">https://www.wheresyoured.at/premium-did-softbank-work-with-alice-huang/</guid>
       <pubDate>Fri, 11 Dec 2026 17:39:12 +0000</pubDate>
       <description>Ed Zitron's Where's Your Ed At</description>
+    </item>
+    <item>
+      <title>This Week on The Analog Antiquarian</title>
+      <link>https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</link>
+      <guid isPermaLink="true">https://www.filfre.net/2026/12/this-week-on-the-analog-antiquarian/</guid>
+      <pubDate>Fri, 11 Dec 2026 16:43:50 +0000</pubDate>
+      <description>The Digital Antiquarian</description>
     </item>
     <item>
       <title>Dragon Labs CR-8 8-channel SDR is great for RF experiments</title>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">https://science.nasa.gov/mission/roman-space-telescope/first-images/</guid>
       <pubDate>Wed, 09 Dec 2026 23:25:00 +0000</pubDate>
       <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>datasette-llama-server-mac 1.1.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:58:54 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>datasette-llama-server 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/9/datasette-llama-server/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/datasette-llama-server/</guid>
-      <pubDate>Wed, 09 Dec 2026 22:49:53 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Local Note: This Is Why People Despise ‘Big Tech’ and AI Especially</title>
-      <link>https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</link>
-      <guid isPermaLink="true">https://6abc.com/post/market-street-bridge-pedestrian-closure-last-2028/20135293/</guid>
-      <pubDate>Wed, 09 Dec 2026 21:50:19 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Becoming</title>
-      <link>https://blog.jim-nielsen.com/2026/becoming/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/becoming/</guid>
-      <pubDate>Wed, 09 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>Completing a partial finite projective plane</title>
-      <link>https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/09/finite-partial-plane/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:18:24 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Permanents and Products</title>
-      <link>https://www.johndcook.com/blog/2026/12/09/permanents-and-products/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/09/permanents-and-products/</guid>
-      <pubDate>Wed, 09 Dec 2026 15:55:54 +0000</pubDate>
-      <description>John D. Cook</description>
     </item>
   </channel>
 </rss>
