@@ -4,13 +4,41 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Wed, 16 Dec 2026 16:58:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 23:54:46 +0000</lastBuildDate>
+    <item>
+      <title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive</title>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</guid>
+      <pubDate>Wed, 16 Dec 2026 23:46:41 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Pluralistic: More of something worse (16 Dec 2026)</title>
+      <link>https://pluralistic.net/2026/12/16/see-you-in-2027/</link>
+      <guid isPermaLink="true">https://pluralistic.net/2026/12/16/see-you-in-2027/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:54:32 +0000</pubDate>
+      <description>Pluralistic: Daily links from Cory Doctorow</description>
+    </item>
+    <item>
+      <title>xkcd 3338: Internet Friends</title>
+      <link>https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/</guid>
+      <pubDate>Wed, 16 Dec 2026 22:17:40 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>Apple + Micron, Sitting in a Tree</title>
       <link>https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</link>
       <guid isPermaLink="true">https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx</guid>
       <pubDate>Wed, 16 Dec 2026 16:40:53 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>California Brown Pelican</title>
+      <link>https://simonwillison.net/2026/Dec/16/sighting-420517649/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/sighting-420517649/</guid>
+      <pubDate>Wed, 16 Dec 2026 16:35:00 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
     </item>
     <item>
       <title>Variable Tab Widths in Pure CSS</title>
@@ -60,6 +88,13 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/</guid>
       <pubDate>Wed, 16 Dec 2026 00:25:31 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Anthropic has a new remote browser in Claude</title>
+      <link>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
+      <guid isPermaLink="true">https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Martin Alderson</description>
     </item>
     <item>
       <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
@@ -165,6 +200,13 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/</guid>
       <pubDate>Tue, 15 Dec 2026 15:03:44 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>The case of the bug that caused network cards to catch fire, literally</title>
+      <link>https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</link>
+      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261215-00/?p=112952/</guid>
+      <pubDate>Tue, 15 Dec 2026 15:00:00 +0000</pubDate>
+      <description>The Old New Thing</description>
     </item>
     <item>
       <title>Major Generalization of Fermat’s Theorem</title>
@@ -398,13 +440,6 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>Software bugs are socially constructed</title>
       <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
       <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
@@ -417,6 +452,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>A Language For Nobody</title>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/10/donate/</guid>
       <pubDate>Thu, 10 Dec 2026 01:39:20 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Building a UI machine</title>
-      <link>https://danielwirtz.com/blog/building-a-ui-machine</link>
-      <guid isPermaLink="true">https://danielwirtz.com/blog/building-a-ui-machine</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Blog – Daniel Wirtz</description>
-    </item>
-    <item>
-      <title>Portal is now generally available</title>
-      <link>https://keygen.sh/blog/portal-is-now-generally-available/</link>
-      <guid isPermaLink="true">https://keygen.sh/blog/portal-is-now-generally-available/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Keygen Blog</description>
-    </item>
-    <item>
-      <title>advent of places - AT&amp;T; searchlight</title>
-      <link>https://computer.rip/2026-12-10-advent-10.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-10-advent-10.html</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Funding incentives for OSS are changing</title>
-      <link>https://jyn.dev/funding-incentives-for-oss-are-changing/</link>
-      <guid isPermaLink="true">https://jyn.dev/funding-incentives-for-oss-are-changing/</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <description>the website of jyn</description>
-    </item>
-    <item>
-      <title>Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</title>
-      <link>https://simonwillison.net/2026/Dec/9/running-local-llms/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/9/running-local-llms/</guid>
-      <pubDate>Wed, 09 Dec 2026 23:56:27 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>NASA Releases First Photos From Nancy Grace Roman Space Telescope</title>
-      <link>https://science.nasa.gov/mission/roman-space-telescope/first-images/</link>
-      <guid isPermaLink="true">https://science.nasa.gov/mission/roman-space-telescope/first-images/</guid>
-      <pubDate>Wed, 09 Dec 2026 23:25:00 +0000</pubDate>
-      <description>Daring Fireball</description>
     </item>
   </channel>
 </rss>

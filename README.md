@@ -208,11 +208,11 @@ Last Updated: Thursday, December 17th, 2026, 7:42:48 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Allison Johnson on What It’s Like Using ChatGPT’s Skydive](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) — *Daring Fireball* `12-16`
+- [Pluralistic: More of something worse (16 Dec 2026)](https://pluralistic.net/2026/12/16/see-you-in-2027/) — *Pluralistic: Daily links from Cory Doctorow* `12-16`
+- [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) — *Simon Willison's Weblog* `12-16`
 - [Apple + Micron, Sitting in a Tree](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx) — *Daring Fireball* `12-16`
-- [Variable Tab Widths in Pure CSS](https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/) — *Terence Eden’s Blog* `12-16`
-- [This Week in Source Control: 16 December 2026](https://nesbitt.io/2026/12/16/this-week-in-source-control.html) — *Andrew Nesbitt* `12-16`
-- [Handen uit de mouwen, voordat we compleet de moeder gehackt worden](https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/) — *Bert Hubert's writings* `12-16`
-- [datasette 1.0a49](https://simonwillison.net/2026/Dec/16/datasette/) — *Simon Willison's Weblog* `12-16`
+- [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/) — *Simon Willison's Weblog* `12-16`
 <!--BLOG_RADAR:end-->
 
 ---
