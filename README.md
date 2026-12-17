@@ -208,11 +208,11 @@ Last Updated: Friday, December 18th, 2026, 5:42:35 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Theatre Review: Choir of Man ★★☆☆☆](https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/) — *Terence Eden’s Blog* `12-17`
+- [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/) — *Simon Willison's Weblog* `12-17`
+- [★ Skydemo](https://daringfireball.net/2026/12/skydemo) — *Daring Fireball* `12-17`
+- [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/) — *John D. Cook* `12-17`
+- [I’M COMING WITH YOU](https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html) — *the singularity is nearer* `12-17`
 - [A Lean introduction to dependent types](https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/) — *Eli Bendersky's website* `12-17`
-- [Superintelligence Is Not a Useful Concept](https://borretti.me/article/superintelligence-is-not-a-useful-concept) — *Fernando Borretti* `12-17`
-- [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) — *Simon Willison's Weblog* `12-16`
-- [Allison Johnson on What It’s Like Using ChatGPT’s Skydive](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) — *Daring Fireball* `12-16`
 <!--BLOG_RADAR:end-->
 
 ---
