@@ -4,13 +4,27 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Thu, 17 Dec 2026 05:28:49 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:44:58 +0000</lastBuildDate>
+    <item>
+      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:34:47 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
     <item>
       <title>A Lean introduction to dependent types</title>
       <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
       <guid isPermaLink="true">https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
       <pubDate>Thu, 17 Dec 2026 01:56:00 +0000</pubDate>
       <description>Eli Bendersky's website</description>
+    </item>
+    <item>
+      <title>Superintelligence Is Not a Useful Concept</title>
+      <link>https://borretti.me/article/superintelligence-is-not-a-useful-concept</link>
+      <guid isPermaLink="true">https://borretti.me/article/superintelligence-is-not-a-useful-concept</guid>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Fernando Borretti</description>
     </item>
     <item>
       <title>Datasette Enrichments (Datasette Advent Day 16)</title>
@@ -104,18 +118,18 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>advent of places - the gila catwalk</title>
-      <link>https://computer.rip/2026-12-16-advent-16.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Anthropic has a new remote browser in Claude</title>
       <link>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
       <guid isPermaLink="true">https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
       <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
       <description>Martin Alderson</description>
+    </item>
+    <item>
+      <title>advent of places - the gila catwalk</title>
+      <link>https://computer.rip/2026-12-16-advent-16.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
@@ -573,18 +587,18 @@
       <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
-      <title>advent of places - the vermilion plains</title>
-      <link>https://computer.rip/2026-12-12-advent-12.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Rust needs to decentralize</title>
       <link>https://jyn.dev/rust-needs-to-decentralize/</link>
       <guid isPermaLink="true">https://jyn.dev/rust-needs-to-decentralize/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>the website of jyn</description>
+    </item>
+    <item>
+      <title>advent of places - the vermilion plains</title>
+      <link>https://computer.rip/2026-12-12-advent-12.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
@@ -727,18 +741,18 @@
       <description>Max Bernstein's Blog</description>
     </item>
     <item>
-      <title>advent of places - the monarch pass tram</title>
-      <link>https://computer.rip/2026-12-11-advent-11.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-11-advent-11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Open Source is about design work</title>
       <link>https://jyn.dev/open-source-is-about-interface-design/</link>
       <guid isPermaLink="true">https://jyn.dev/open-source-is-about-interface-design/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>the website of jyn</description>
+    </item>
+    <item>
+      <title>advent of places - the monarch pass tram</title>
+      <link>https://computer.rip/2026-12-11-advent-11.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-11-advent-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</title>
@@ -830,20 +844,6 @@
       <guid isPermaLink="true">https://www.construction-physics.com/p/the-structure-of-technological-search</guid>
       <pubDate>Thu, 10 Dec 2026 13:01:59 +0000</pubDate>
       <description>Construction Physics</description>
-    </item>
-    <item>
-      <title>uvx livereload is the easiest server for testing static HTML pages</title>
-      <link>https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/uvx-livereload-is-the-easiest-server-for-testing-static-html-pages/</guid>
-      <pubDate>Thu, 10 Dec 2026 12:34:29 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Pluralistic: Swindle or scam (10 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/12/10/wouldja-like-to-buy-an-o/</guid>
-      <pubDate>Thu, 10 Dec 2026 09:20:33 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
     </item>
   </channel>
 </rss>
