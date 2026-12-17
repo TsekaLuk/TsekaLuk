@@ -208,11 +208,11 @@ Last Updated: Thursday, December 17th, 2026, 12:18:59 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [A Lean introduction to dependent types](https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/) — *Eli Bendersky's website* `12-17`
+- [Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/) — *Simon Willison's Weblog* `12-16`
 - [Allison Johnson on What It’s Like Using ChatGPT’s Skydive](https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on) — *Daring Fireball* `12-16`
 - [Pluralistic: More of something worse (16 Dec 2026)](https://pluralistic.net/2026/12/16/see-you-in-2027/) — *Pluralistic: Daily links from Cory Doctorow* `12-16`
 - [xkcd 3338: Internet Friends](https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/) — *Simon Willison's Weblog* `12-16`
-- [Apple + Micron, Sitting in a Tree](https://investors.micron.com/news/press-release/2026/Micron-and-Apple-Expand-Partnership-with-American-made-Memory/default.aspx) — *Daring Fireball* `12-16`
-- [California Brown Pelican](https://simonwillison.net/2026/Dec/16/sighting-420517649/) — *Simon Willison's Weblog* `12-16`
 <!--BLOG_RADAR:end-->
 
 ---
