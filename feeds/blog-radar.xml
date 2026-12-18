@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 18 Dec 2026 04:54:09 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:23:47 +0000</lastBuildDate>
+    <item>
+      <title>Stumbling into an interesting problem</title>
+      <link>https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:09:47 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Quoting Hang Xu</title>
+      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
+      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>llm-openai-via-codex 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/</guid>
+      <pubDate>Fri, 18 Dec 2026 07:10:13 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>XKCD: ‘Internet Friends’</title>
       <link>https://xkcd.com/3338/</link>
@@ -60,6 +81,13 @@
       <guid isPermaLink="true">https://daringfireball.net/2026/12/skydemo</guid>
       <pubDate>Thu, 17 Dec 2026 20:37:29 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>If We’re Not Being Honest, This Whole Thing Is Stupid</title>
+      <link>https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/</guid>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
     </item>
     <item>
       <title>Pell’s equation and Chebyshev’s polynomials</title>
@@ -552,18 +580,18 @@
       <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>A Language For Nobody</title>
       <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
       <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
+    <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>advent of places - sun sites</title>
@@ -643,18 +671,18 @@
       <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
-      <title>advent of places - the vermilion plains</title>
-      <link>https://computer.rip/2026-12-12-advent-12.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Rust needs to decentralize</title>
       <link>https://jyn.dev/rust-needs-to-decentralize/</link>
       <guid isPermaLink="true">https://jyn.dev/rust-needs-to-decentralize/</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>the website of jyn</description>
+    </item>
+    <item>
+      <title>advent of places - the vermilion plains</title>
+      <link>https://computer.rip/2026-12-12-advent-12.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
@@ -783,18 +811,18 @@
       <description>Max Bernstein's Blog</description>
     </item>
     <item>
-      <title>advent of places - the monarch pass tram</title>
-      <link>https://computer.rip/2026-12-11-advent-11.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-11-advent-11.html</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Open Source is about design work</title>
       <link>https://jyn.dev/open-source-is-about-interface-design/</link>
       <guid isPermaLink="true">https://jyn.dev/open-source-is-about-interface-design/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <description>the website of jyn</description>
+    </item>
+    <item>
+      <title>advent of places - the monarch pass tram</title>
+      <link>https://computer.rip/2026-12-11-advent-11.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-11-advent-11.html</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</title>
@@ -815,34 +843,6 @@
       <link>https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</link>
       <guid isPermaLink="true">https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/</guid>
       <pubDate>Thu, 10 Dec 2026 23:01:42 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>iPhone Duo Is Widely Available</title>
-      <link>https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</link>
-      <guid isPermaLink="true">https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/</guid>
-      <pubDate>Thu, 10 Dec 2026 22:28:06 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Are we ever gonna have open source AI?</title>
-      <link>https://idiallo.com/byte-size/where-is-open-source-ai</link>
-      <guid isPermaLink="true">https://idiallo.com/byte-size/where-is-open-source-ai</guid>
-      <pubDate>Thu, 10 Dec 2026 22:08:14 +0000</pubDate>
-      <description>Software and Tech stories from an Insider - iDiallo.com</description>
-    </item>
-    <item>
-      <title>Flyrail — New (Pre-Release) Font by Dan Cederholm</title>
-      <link>https://simplebits.com/n/flyrail-pre-release/</link>
-      <guid isPermaLink="true">https://simplebits.com/n/flyrail-pre-release/</guid>
-      <pubDate>Thu, 10 Dec 2026 22:07:51 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>The Talk Show: ‘Make Oscar Sing’</title>
-      <link>https://daringfireball.net/thetalkshow/2026/12/04/ep-459</link>
-      <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/12/04/ep-459</guid>
-      <pubDate>Thu, 10 Dec 2026 19:18:22 +0000</pubDate>
       <description>Daring Fireball</description>
     </item>
   </channel>

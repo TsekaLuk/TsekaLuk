@@ -208,11 +208,11 @@ Last Updated: Friday, December 18th, 2026, 7:52:38 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Stumbling into an interesting problem](https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/) — *John D. Cook* `12-18`
+- [Quoting Hang Xu](https://simonwillison.net/2026/Dec/18/hang-xu/) — *Simon Willison's Weblog* `12-18`
+- [llm-openai-via-codex 0.1a1](https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/) — *Simon Willison's Weblog* `12-18`
 - [XKCD: ‘Internet Friends’](https://xkcd.com/3338/) — *Daring Fireball* `12-18`
 - [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — *Simon Willison's Weblog* `12-18`
-- [The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/) — *seangoedecke.com RSS feed* `12-18`
-- [Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle](https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/) — *Daring Fireball* `12-17`
-- [In-Store Good vs. At-Home Good](https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9) — *Daring Fireball* `12-17`
 <!--BLOG_RADAR:end-->
 
 ---
