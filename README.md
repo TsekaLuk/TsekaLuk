@@ -208,11 +208,11 @@ Last Updated: Friday, December 18th, 2026, 11:38:58 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)](https://simonwillison.net/2026/Dec/17/datasette-paper/) — *Simon Willison's Weblog* `12-17`
-- [★ Skydemo](https://daringfireball.net/2026/12/skydemo) — *Daring Fireball* `12-17`
-- [Pell’s equation and Chebyshev’s polynomials](https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/) — *John D. Cook* `12-17`
-- [I’M COMING WITH YOU](https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html) — *the singularity is nearer* `12-17`
-- [A Lean introduction to dependent types](https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/) — *Eli Bendersky's website* `12-17`
+- [XKCD: ‘Internet Friends’](https://xkcd.com/3338/) — *Daring Fireball* `12-18`
+- [Quoting Gilad Edelman](https://simonwillison.net/2026/Dec/18/gilad-edelman/) — *Simon Willison's Weblog* `12-18`
+- [The internet didn't get worse, you just got old](https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/) — *seangoedecke.com RSS feed* `12-18`
+- [Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle](https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/) — *Daring Fireball* `12-17`
+- [In-Store Good vs. At-Home Good](https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9) — *Daring Fireball* `12-17`
 <!--BLOG_RADAR:end-->
 
 ---
