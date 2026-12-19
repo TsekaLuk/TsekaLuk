@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 16:51:07 +0000</lastBuildDate>
+    <item>
+      <title>Connecting statistics and complex analysis</title>
+      <link>https://www.johndcook.com/blog/2026/12/19/r-variance/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/19/r-variance/</guid>
+      <pubDate>Sat, 19 Dec 2026 15:48:25 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Reading List 12/19/26</title>
+      <link>https://www.construction-physics.com/p/reading-list-121926</link>
+      <guid isPermaLink="true">https://www.construction-physics.com/p/reading-list-121926</guid>
+      <pubDate>Sat, 19 Dec 2026 13:02:24 +0000</pubDate>
+      <description>Construction Physics</description>
+    </item>
+    <item>
+      <title>Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:34:11 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
     <item>
       <title>This Week in Package Management: 19 December 2026</title>
       <link>https://nesbitt.io/2026/12/19/this-week-in-package-management.html</link>
@@ -692,7 +713,7 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>Feed readers have colossal screaming design issues</title>
+      <title>Why people don’t use RSS readers</title>
       <link>https://dynomight.net/feed-readers/</link>
       <guid isPermaLink="true">https://dynomight.net/feed-readers/</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://www.construction-physics.com/p/reading-list-121226</guid>
       <pubDate>Sat, 12 Dec 2026 13:02:22 +0000</pubDate>
       <description>Construction Physics</description>
-    </item>
-    <item>
-      <title>Book Review: 81 Jokes for the ZX-81 by Rob Manuel ★★★★★</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-81-jokes-for-the-zx-81-by-rob-manuel/</guid>
-      <pubDate>Sat, 12 Dec 2026 12:34:39 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>This Week in Package Management: 12 December 2026</title>
-      <link>https://nesbitt.io/2026/12/12/this-week-in-package-management.html</link>
-      <guid isPermaLink="true">https://nesbitt.io/2026/12/12/this-week-in-package-management.html</guid>
-      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
-      <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>Debugging Routers</title>
-      <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/12/debugging-routers/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
   </channel>
 </rss>

@@ -208,11 +208,11 @@ Last Updated: Sunday, December 20th, 2026, 12:24:55 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Connecting statistics and complex analysis](https://www.johndcook.com/blog/2026/12/19/r-variance/) — *John D. Cook* `12-19`
+- [Reading List 12/19/26](https://www.construction-physics.com/p/reading-list-121926) — *Construction Physics* `12-19`
+- [Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/) — *Terence Eden’s Blog* `12-19`
 - [This Week in Package Management: 19 December 2026](https://nesbitt.io/2026/12/19/this-week-in-package-management.html) — *Andrew Nesbitt* `12-19`
 - [The Talk Show: ‘Scheme Theorists’](https://daringfireball.net/thetalkshow/2026/12/18/ep-460) — *Daring Fireball* `12-19`
-- [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/) — *Daring Fireball* `12-18`
-- [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) — *Simon Willison's Weblog* `12-18`
-- [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/) — *Daring Fireball* `12-18`
 <!--BLOG_RADAR:end-->
 
 ---
