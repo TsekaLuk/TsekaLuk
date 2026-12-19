@@ -4,7 +4,21 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 18 Dec 2026 21:47:22 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:46:17 +0000</lastBuildDate>
+    <item>
+      <title>The Talk Show: ‘Scheme Theorists’</title>
+      <link>https://daringfireball.net/thetalkshow/2026/12/18/ep-460</link>
+      <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/12/18/ep-460</guid>
+      <pubDate>Sat, 19 Dec 2026 03:58:20 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera</title>
+      <link>https://www.lux.camera/iphone-18-pro-review/</link>
+      <guid isPermaLink="true">https://www.lux.camera/iphone-18-pro-review/</guid>
+      <pubDate>Fri, 18 Dec 2026 22:02:06 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
     <item>
       <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
       <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
@@ -34,11 +48,32 @@
       <description>Ed Zitron's Where's Your Ed At</description>
     </item>
     <item>
+      <title>datasette-import-from-url 0.1a1</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>datasette-open-data-search 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</guid>
+      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
       <title>The iPhone Duo Is Marques Brownlee’s Phone of the Year</title>
       <link>https://www.youtube.com/watch?v=FKPw0JcmFrE</link>
       <guid isPermaLink="true">https://www.youtube.com/watch?v=FKPw0JcmFrE</guid>
       <pubDate>Fri, 18 Dec 2026 17:34:27 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>ijson-pyodide 3.6.0.post1</title>
+      <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/ijson-pyodide/</guid>
+      <pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
     </item>
     <item>
       <title>Baldur’s Gate II</title>
@@ -53,6 +88,13 @@
       <guid isPermaLink="true">https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</guid>
       <pubDate>Fri, 18 Dec 2026 15:33:49 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>datasette-unsafe-root-for-all 0.1a0</title>
+      <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</guid>
+      <pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
     </item>
     <item>
       <title>Jensen Huang Admitted to Affairs With More Foreign Women</title>
@@ -123,6 +165,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/the-internet-didnt-get-worse-you-just-got-old/</guid>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>advent of places - radar station B-71</title>
+      <link>https://computer.rip/2026-12-18-advent-18.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-18-advent-18.html</guid>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle</title>
@@ -231,8 +280,8 @@
     </item>
     <item>
       <title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on</guid>
+      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</link>
+      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</guid>
       <pubDate>Wed, 16 Dec 2026 23:46:41 +0000</pubDate>
       <description>Daring Fireball</description>
     </item>
@@ -678,13 +727,6 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
       <title>Software bugs are socially constructed</title>
       <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
       <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
@@ -697,6 +739,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>A Language For Nobody</title>
@@ -790,60 +839,11 @@
       <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
-      <title>Rust needs to decentralize</title>
-      <link>https://jyn.dev/rust-needs-to-decentralize/</link>
-      <guid isPermaLink="true">https://jyn.dev/rust-needs-to-decentralize/</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <description>the website of jyn</description>
-    </item>
-    <item>
       <title>advent of places - the vermilion plains</title>
       <link>https://computer.rip/2026-12-12-advent-12.html</link>
       <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
       <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
       <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</title>
-      <link>https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/</guid>
-      <pubDate>Fri, 11 Dec 2026 23:52:35 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra</title>
-      <link>https://simonwillison.net/2026/Dec/11/gpt-63-astra/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/gpt-63-astra/</guid>
-      <pubDate>Fri, 11 Dec 2026 22:30:41 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>datasette-graphql 3.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/11/datasette-graphql/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/11/datasette-graphql/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:16:05 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Flashing the NanoVNA DipStick Firmware for a modern VNA UI</title>
-      <link>https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/nanovna-dipstick-firmware/</guid>
-      <pubDate>Fri, 11 Dec 2026 21:10:00 +0000</pubDate>
-      <description>Jeff Geerling</description>
-    </item>
-    <item>
-      <title>‘Rebuild What, Exactly?’</title>
-      <link>https://samhenri.gold/blog/20261209-rebuild-what-exactly/</link>
-      <guid isPermaLink="true">https://samhenri.gold/blog/20261209-rebuild-what-exactly/</guid>
-      <pubDate>Fri, 11 Dec 2026 20:29:45 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>re: Infecting</title>
-      <link>https://blog.jim-nielsen.com/2026/re-infecting/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/re-infecting/</guid>
-      <pubDate>Fri, 11 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
     </item>
   </channel>
 </rss>

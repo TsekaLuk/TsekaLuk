@@ -208,11 +208,11 @@ Last Updated: Saturday, December 19th, 2026, 11:34:05 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [The Talk Show: ‘Scheme Theorists’](https://daringfireball.net/thetalkshow/2026/12/18/ep-460) — *Daring Fireball* `12-19`
+- [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/) — *Daring Fireball* `12-18`
 - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) — *Simon Willison's Weblog* `12-18`
 - [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/) — *Daring Fireball* `12-18`
 - [Tyler Stalman’s Photographer’s Review of the iPhone Duo](https://www.youtube.com/watch?v=dxF1r2BMqjU) — *Daring Fireball* `12-18`
-- [Premium: The Hater's Guide to Supermicro](https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/) — *Ed Zitron's Where's Your Ed At* `12-18`
-- [The iPhone Duo Is Marques Brownlee’s Phone of the Year](https://www.youtube.com/watch?v=FKPw0JcmFrE) — *Daring Fireball* `12-18`
 <!--BLOG_RADAR:end-->
 
 ---
