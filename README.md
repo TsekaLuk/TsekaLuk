@@ -208,11 +208,11 @@ Last Updated: Sunday, December 20th, 2026, 4:47:43 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — *Ken Shirriff's blog* `12-19`
+- [Fermat’s Latest Theorem](https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/) — *John D. Cook* `12-19`
 - [Connecting statistics and complex analysis](https://www.johndcook.com/blog/2026/12/19/r-variance/) — *John D. Cook* `12-19`
 - [Reading List 12/19/26](https://www.construction-physics.com/p/reading-list-121926) — *Construction Physics* `12-19`
-- [Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆](https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/) — *Terence Eden’s Blog* `12-19`
 - [This Week in Package Management: 19 December 2026](https://nesbitt.io/2026/12/19/this-week-in-package-management.html) — *Andrew Nesbitt* `12-19`
-- [The Talk Show: ‘Scheme Theorists’](https://daringfireball.net/thetalkshow/2026/12/18/ep-460) — *Daring Fireball* `12-19`
 <!--BLOG_RADAR:end-->
 
 ---

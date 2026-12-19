@@ -4,7 +4,21 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 19 Dec 2026 16:51:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:05:35 +0000</lastBuildDate>
+    <item>
+      <title>Brilliant Computer Chip Diné Weaving</title>
+      <link>http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</link>
+      <guid isPermaLink="true">http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html</guid>
+      <pubDate>Sat, 19 Dec 2026 17:56:10 +0000</pubDate>
+      <description>Ken Shirriff's blog</description>
+    </item>
+    <item>
+      <title>Fermat’s Latest Theorem</title>
+      <link>https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/</guid>
+      <pubDate>Sat, 19 Dec 2026 16:52:15 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
     <item>
       <title>Connecting statistics and complex analysis</title>
       <link>https://www.johndcook.com/blog/2026/12/19/r-variance/</link>
@@ -20,13 +34,6 @@
       <description>Construction Physics</description>
     </item>
     <item>
-      <title>Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</guid>
-      <pubDate>Sat, 19 Dec 2026 12:34:11 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>This Week in Package Management: 19 December 2026</title>
       <link>https://nesbitt.io/2026/12/19/this-week-in-package-management.html</link>
       <guid isPermaLink="true">https://nesbitt.io/2026/12/19/this-week-in-package-management.html</guid>
@@ -34,11 +41,25 @@
       <description>Andrew Nesbitt</description>
     </item>
     <item>
+      <title>Basic beep theory</title>
+      <link>https://blog.coredump.cx/p/basic-beep-theory</link>
+      <guid isPermaLink="true">https://blog.coredump.cx/p/basic-beep-theory</guid>
+      <pubDate>Sat, 19 Dec 2026 07:08:13 +0000</pubDate>
+      <description>lcamtuf’s thing</description>
+    </item>
+    <item>
       <title>The Talk Show: ‘Scheme Theorists’</title>
       <link>https://daringfireball.net/thetalkshow/2026/12/18/ep-460</link>
       <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/12/18/ep-460</guid>
       <pubDate>Sat, 19 Dec 2026 03:58:20 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>advent of places - alameda non-potable pumping station</title>
+      <link>https://computer.rip/2026-12-19-advent-19.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-19-advent-19.html</guid>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera</title>
@@ -146,13 +167,6 @@
       <description>matduggan.com</description>
     </item>
     <item>
-      <title>Crossing the unread book event horizon</title>
-      <link>https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:34:16 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>Stumbling into an interesting problem</title>
       <link>https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</guid>
@@ -251,13 +265,6 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:47 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>I’M COMING WITH YOU</title>
       <link>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</link>
       <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</guid>
@@ -340,13 +347,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/sighting-420517649/</guid>
       <pubDate>Wed, 16 Dec 2026 16:35:00 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Variable Tab Widths in Pure CSS</title>
-      <link>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:34:01 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>This Week in Source Control: 16 December 2026</title>
@@ -531,13 +531,6 @@
       <description>Troy Hunt</description>
     </item>
     <item>
-      <title>Gadget Review: Thermal Master's THOR ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:34:56 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>Technofeudalism</title>
       <link>https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html</link>
       <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html</guid>
@@ -685,13 +678,6 @@
       <description>Steve Blank</description>
     </item>
     <item>
-      <title>Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:34:44 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>I Already Had OpenSSH</title>
       <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
@@ -746,13 +732,6 @@
       <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/absorbing-friction/</guid>
       <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
       <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>RSS to LinkedIn</title>
-      <link>https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</guid>
-      <pubDate>Sun, 13 Dec 2026 12:34:17 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>Software bugs are socially constructed</title>
@@ -844,6 +823,27 @@
       <guid isPermaLink="true">https://www.construction-physics.com/p/reading-list-121226</guid>
       <pubDate>Sat, 12 Dec 2026 13:02:22 +0000</pubDate>
       <description>Construction Physics</description>
+    </item>
+    <item>
+      <title>This Week in Package Management: 12 December 2026</title>
+      <link>https://nesbitt.io/2026/12/12/this-week-in-package-management.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/12/this-week-in-package-management.html</guid>
+      <pubDate>Sat, 12 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>Debugging Routers</title>
+      <link>https://lucumr.pocoo.org/2026/12/12/debugging-routers/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/12/debugging-routers/</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
+    <item>
+      <title>advent of places - the vermilion plains</title>
+      <link>https://computer.rip/2026-12-12-advent-12.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-12-advent-12.html</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
   </channel>
 </rss>
