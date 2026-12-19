@@ -208,11 +208,11 @@ Last Updated: Saturday, December 19th, 2026, 7:22:25 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [This Week in Package Management: 19 December 2026](https://nesbitt.io/2026/12/19/this-week-in-package-management.html) — *Andrew Nesbitt* `12-19`
 - [The Talk Show: ‘Scheme Theorists’](https://daringfireball.net/thetalkshow/2026/12/18/ep-460) — *Daring Fireball* `12-19`
 - [Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera](https://www.lux.camera/iphone-18-pro-review/) — *Daring Fireball* `12-18`
 - [Search open data portals and import data into Datasette (Datasette Advent Day 18)](https://simonwillison.net/2026/Dec/18/search-open-data-portals/) — *Simon Willison's Weblog* `12-18`
 - [Ben Sandofsky’s iPhone Duo Camera Review](https://www.lux.camera/iphone-duo-camera-review/) — *Daring Fireball* `12-18`
-- [Tyler Stalman’s Photographer’s Review of the iPhone Duo](https://www.youtube.com/watch?v=dxF1r2BMqjU) — *Daring Fireball* `12-18`
 <!--BLOG_RADAR:end-->
 
 ---
