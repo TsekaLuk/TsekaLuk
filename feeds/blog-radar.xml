@@ -4,7 +4,7 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 20 Dec 2026 04:35:14 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:53:54 +0000</lastBuildDate>
     <item>
       <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
       <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
@@ -804,6 +804,13 @@
       <description>Terence Eden’s Blog</description>
     </item>
     <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
+    </item>
+    <item>
       <title>Software bugs are socially constructed</title>
       <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
       <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
@@ -816,13 +823,6 @@
       <guid isPermaLink="true">https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
     </item>
     <item>
       <title>A Language For Nobody</title>
