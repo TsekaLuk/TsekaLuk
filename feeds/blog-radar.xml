@@ -4,7 +4,21 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 20 Dec 2026 17:06:12 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:22:18 +0000</lastBuildDate>
+    <item>
+      <title>Nano Banana 3 can reliably generate images that are not “AI Slop”</title>
+      <link>https://minimaxir.com/2026/12/nano-banana-3/</link>
+      <guid isPermaLink="true">https://minimaxir.com/2026/12/nano-banana-3/</guid>
+      <pubDate>Sun, 20 Dec 2026 21:15:00 +0000</pubDate>
+      <description>Max Woolf's Blog</description>
+    </item>
+    <item>
+      <title>Write What You Understood, Don't Send a Copy and Paste</title>
+      <link>https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste</link>
+      <guid isPermaLink="true">https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste</guid>
+      <pubDate>Sun, 20 Dec 2026 17:58:45 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
     <item>
       <title>WorkOS: Give AI Agents Their Own Identity</title>
       <link>https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</link>
@@ -830,20 +844,6 @@
       <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</guid>
       <pubDate>Sun, 13 Dec 2026 12:34:17 +0000</pubDate>
       <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Bullying works</title>
-      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
-      <title>Software bugs are socially constructed</title>
-      <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
     </item>
   </channel>
 </rss>

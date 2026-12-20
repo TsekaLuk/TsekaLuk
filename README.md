@@ -208,11 +208,11 @@ Last Updated: Monday, December 21st, 2026, 4:59:14 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) — *Max Woolf's Blog* `12-20`
+- [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) — *Software and Tech stories from an Insider - iDiallo.com* `12-20`
 - [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-20`
 - [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/) — *John D. Cook* `12-20`
 - [Tensor rank](https://www.johndcook.com/blog/2026/12/20/tensor-rank/) — *John D. Cook* `12-20`
-- [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) — *Terence Eden’s Blog* `12-20`
-- [It’s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) — *the singularity is nearer* `12-20`
 <!--BLOG_RADAR:end-->
 
 ---
