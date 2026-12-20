@@ -4,7 +4,42 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 20 Dec 2026 11:53:54 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 17:06:12 +0000</lastBuildDate>
+    <item>
+      <title>WorkOS: Give AI Agents Their Own Identity</title>
+      <link>https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</link>
+      <guid isPermaLink="true">https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</guid>
+      <pubDate>Sun, 20 Dec 2026 16:30:06 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Winter solstice</title>
+      <link>https://www.johndcook.com/blog/2026/12/20/winter-solstice/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/20/winter-solstice/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:32:44 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Tensor rank</title>
+      <link>https://www.johndcook.com/blog/2026/12/20/tensor-rank/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/20/tensor-rank/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:25:55 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Two Years of FIRE - what's worked, what hasn't</title>
+      <link>https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</guid>
+      <pubDate>Sun, 20 Dec 2026 12:34:32 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>It’s already too late</title>
+      <link>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</link>
+      <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</guid>
+      <pubDate>Sun, 20 Dec 2026 05:00:00 +0000</pubDate>
+      <description>the singularity is nearer</description>
+    </item>
     <item>
       <title>Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)</title>
       <link>https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html</link>
@@ -601,13 +636,6 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>[Sponsor] WorkOS: Give AI Agents Their Own Identity</title>
-      <link>https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</link>
-      <guid isPermaLink="true">https://www.agentauth.com/?utm_source=daringfireball&amp;utm_medium=newsletter&amp;utm_campaign=q42026</guid>
-      <pubDate>Tue, 15 Dec 2026 01:14:14 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
       <title>By the Way, Those Siri AI By-the-Way’s Suck</title>
       <link>https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates</link>
       <guid isPermaLink="true">https://daringfireball.net/linked/2026/12/14/siri-ai-273-updates</guid>
@@ -816,34 +844,6 @@
       <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
       <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>AI cyberattacks will be good for software engineers</title>
-      <link>https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
-      <title>A Language For Nobody</title>
-      <link>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
-    </item>
-    <item>
-      <title>advent of places - sun sites</title>
-      <link>https://computer.rip/2026-12-13-advent-13.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-13-advent-13.html</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</title>
-      <link>https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/</guid>
-      <pubDate>Sat, 12 Dec 2026 23:54:53 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
     </item>
   </channel>
 </rss>

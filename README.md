@@ -208,11 +208,11 @@ Last Updated: Monday, December 21st, 2026, 12:40:28 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)](https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) — *Old Vintage Computing Research* `12-20`
-- [Finding hay in a haystack](https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/) — *John D. Cook* `12-20`
-- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) — *Simon Willison's Weblog* `12-19`
-- [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) — *Simon Willison's Weblog* `12-19`
-- [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — *Ken Shirriff's blog* `12-19`
+- [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-20`
+- [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/) — *John D. Cook* `12-20`
+- [Tensor rank](https://www.johndcook.com/blog/2026/12/20/tensor-rank/) — *John D. Cook* `12-20`
+- [Two Years of FIRE - what's worked, what hasn't](https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/) — *Terence Eden’s Blog* `12-20`
+- [It’s already too late](https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html) — *the singularity is nearer* `12-20`
 <!--BLOG_RADAR:end-->
 
 ---
