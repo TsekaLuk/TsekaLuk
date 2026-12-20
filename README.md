@@ -208,11 +208,11 @@ Last Updated: Sunday, December 20th, 2026, 11:16:16 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Tomy Tutor Transfer: a bitbanged serial port in TMS9995 assembly (plus: the Tomy Tutor schematic!)](https://oldvcr.blogspot.com/2026/12/tomy-tutor-transfer-bitbanged-serial.html) — *Old Vintage Computing Research* `12-20`
+- [Finding hay in a haystack](https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/) — *John D. Cook* `12-20`
+- [How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/) — *Simon Willison's Weblog* `12-19`
+- [Quoting Maciej Cegłowski](https://simonwillison.net/2026/Dec/19/maciej-ceglowski/) — *Simon Willison's Weblog* `12-19`
 - [Brilliant Computer Chip Diné Weaving](http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html) — *Ken Shirriff's blog* `12-19`
-- [Fermat’s Latest Theorem](https://www.johndcook.com/blog/2026/12/19/fermats-latest-theorem/) — *John D. Cook* `12-19`
-- [Connecting statistics and complex analysis](https://www.johndcook.com/blog/2026/12/19/r-variance/) — *John D. Cook* `12-19`
-- [Reading List 12/19/26](https://www.construction-physics.com/p/reading-list-121926) — *Construction Physics* `12-19`
-- [This Week in Package Management: 19 December 2026](https://nesbitt.io/2026/12/19/this-week-in-package-management.html) — *Andrew Nesbitt* `12-19`
 <!--BLOG_RADAR:end-->
 
 ---
