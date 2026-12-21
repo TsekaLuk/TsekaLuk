@@ -208,11 +208,11 @@ Last Updated: Monday, December 21st, 2026, 9:59:23 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [A Link To Links About Links](https://blog.jim-nielsen.com/2026/links-links-links/) — *Jim Nielsen’s Blog* `12-21`
+- [The NetBSD Underneath: Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/) — *IT Notes* `12-21`
 - [Human Knowledge and Misuse Risk](https://borretti.me/article/human-knowledge-and-misuse-risk) — *Fernando Borretti* `12-21`
+- [Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) — *Marcus on AI* `12-20`
 - [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — *Simon Willison's Weblog* `12-20`
-- [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) — *Max Woolf's Blog* `12-20`
-- [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) — *Software and Tech stories from an Insider - iDiallo.com* `12-20`
-- [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-20`
 <!--BLOG_RADAR:end-->
 
 ---

@@ -4,13 +4,34 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Mon, 21 Dec 2026 05:00:17 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:48:17 +0000</lastBuildDate>
+    <item>
+      <title>A Link To Links About Links</title>
+      <link>https://blog.jim-nielsen.com/2026/links-links-links/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/links-links-links/</guid>
+      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
+      <title>The NetBSD Underneath: Xen, NVMM and ZFS</title>
+      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
+      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
+      <pubDate>Mon, 21 Dec 2026 08:35:00 +0000</pubDate>
+      <description>IT Notes</description>
+    </item>
     <item>
       <title>Human Knowledge and Misuse Risk</title>
       <link>https://borretti.me/article/human-knowledge-and-misuse-risk</link>
       <guid isPermaLink="true">https://borretti.me/article/human-knowledge-and-misuse-risk</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Fernando Borretti</description>
+    </item>
+    <item>
+      <title>Nine predictions for 2027 from a generative AI realist</title>
+      <link>https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</link>
+      <guid isPermaLink="true">https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</guid>
+      <pubDate>Sun, 20 Dec 2026 23:22:10 +0000</pubDate>
+      <description>Marcus on AI</description>
     </item>
     <item>
       <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
@@ -53,13 +74,6 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/20/tensor-rank/</guid>
       <pubDate>Sun, 20 Dec 2026 13:25:55 +0000</pubDate>
       <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Two Years of FIRE - what's worked, what hasn't</title>
-      <link>https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</guid>
-      <pubDate>Sun, 20 Dec 2026 12:34:32 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>It’s already too late</title>
@@ -132,18 +146,18 @@
       <description>Construction Physics</description>
     </item>
     <item>
-      <title>Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</guid>
-      <pubDate>Sat, 19 Dec 2026 12:34:11 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>This Week in Package Management: 19 December 2026</title>
       <link>https://nesbitt.io/2026/12/19/this-week-in-package-management.html</link>
       <guid isPermaLink="true">https://nesbitt.io/2026/12/19/this-week-in-package-management.html</guid>
       <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
       <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>Basic beep theory</title>
+      <link>https://blog.coredump.cx/p/basic-beep-theory</link>
+      <guid isPermaLink="true">https://blog.coredump.cx/p/basic-beep-theory</guid>
+      <pubDate>Sat, 19 Dec 2026 07:08:13 +0000</pubDate>
+      <description>lcamtuf’s thing</description>
     </item>
     <item>
       <title>The Talk Show: ‘Scheme Theorists’</title>
@@ -223,13 +237,6 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Baldur’s Gate II</title>
-      <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
-      <guid isPermaLink="true">https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:06:53 +0000</pubDate>
-      <description>The Digital Antiquarian</description>
-    </item>
-    <item>
       <title>One of These News Organizations Is Not Like the Others</title>
       <link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
       <guid isPermaLink="true">https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</guid>
@@ -263,13 +270,6 @@
       <guid isPermaLink="true">https://matduggan.com/biking-through-your-feelings-in-copenhagen/</guid>
       <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
       <description>matduggan.com</description>
-    </item>
-    <item>
-      <title>Crossing the unread book event horizon</title>
-      <link>https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:34:16 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>Stumbling into an interesting problem</title>
@@ -370,13 +370,6 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:47 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>I’M COMING WITH YOU</title>
       <link>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</link>
       <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</guid>
@@ -459,13 +452,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/sighting-420517649/</guid>
       <pubDate>Wed, 16 Dec 2026 16:35:00 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Variable Tab Widths in Pure CSS</title>
-      <link>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</guid>
-      <pubDate>Wed, 16 Dec 2026 12:34:01 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>This Week in Source Control: 16 December 2026</title>
@@ -650,13 +636,6 @@
       <description>Troy Hunt</description>
     </item>
     <item>
-      <title>Gadget Review: Thermal Master's THOR ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-thermal-masters-thor/</guid>
-      <pubDate>Tue, 15 Dec 2026 12:34:56 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>Technofeudalism</title>
       <link>https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html</link>
       <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/15/technofeudalism.html</guid>
@@ -797,13 +776,6 @@
       <description>Steve Blank</description>
     </item>
     <item>
-      <title>Book Review: The Wizard of the Kremlin by Giuliano da Empoli ★★★☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-wizard-of-the-kremlin-by-giuliano-da-empoli/</guid>
-      <pubDate>Mon, 14 Dec 2026 12:34:44 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
       <title>I Already Had OpenSSH</title>
       <link>https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</link>
       <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/</guid>
@@ -844,6 +816,34 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
       <pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
+      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
+      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Absorbing Friction For Others</title>
+      <link>https://blog.jim-nielsen.com/2026/absorbing-friction/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/absorbing-friction/</guid>
+      <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
+      <title>Bullying works</title>
+      <link>https://xeiaso.net/blog/2026/bullying-works/</link>
+      <guid isPermaLink="true">https://xeiaso.net/blog/2026/bullying-works/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Xe Iaso's blog</description>
+    </item>
+    <item>
+      <title>Software bugs are socially constructed</title>
+      <link>https://seangoedecke.com/software-bugs-are-socially-constructed/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/software-bugs-are-socially-constructed/</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
     </item>
   </channel>
 </rss>
