@@ -208,11 +208,11 @@ Last Updated: Monday, December 21st, 2026, 11:38:38 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Human Knowledge and Misuse Risk](https://borretti.me/article/human-knowledge-and-misuse-risk) — *Fernando Borretti* `12-21`
+- [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — *Simon Willison's Weblog* `12-20`
 - [Nano Banana 3 can reliably generate images that are not “AI Slop”](https://minimaxir.com/2026/12/nano-banana-3/) — *Max Woolf's Blog* `12-20`
 - [Write What You Understood, Don't Send a Copy and Paste](https://idiallo.com/byte-size/write-what-you-understood-not-a-copy-and-paste) — *Software and Tech stories from an Insider - iDiallo.com* `12-20`
 - [WorkOS: Give AI Agents Their Own Identity](https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026) — *Daring Fireball* `12-20`
-- [Winter solstice](https://www.johndcook.com/blog/2026/12/20/winter-solstice/) — *John D. Cook* `12-20`
-- [Tensor rank](https://www.johndcook.com/blog/2026/12/20/tensor-rank/) — *John D. Cook* `12-20`
 <!--BLOG_RADAR:end-->
 
 ---

@@ -4,7 +4,21 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 20 Dec 2026 21:22:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:00:17 +0000</lastBuildDate>
+    <item>
+      <title>Human Knowledge and Misuse Risk</title>
+      <link>https://borretti.me/article/human-knowledge-and-misuse-risk</link>
+      <guid isPermaLink="true">https://borretti.me/article/human-knowledge-and-misuse-risk</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Fernando Borretti</description>
+    </item>
+    <item>
+      <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
+      <link>https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/</guid>
+      <pubDate>Sun, 20 Dec 2026 22:50:17 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
     <item>
       <title>Nano Banana 3 can reliably generate images that are not “AI Slop”</title>
       <link>https://minimaxir.com/2026/12/nano-banana-3/</link>
@@ -67,6 +81,13 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/</guid>
       <pubDate>Sun, 20 Dec 2026 02:09:08 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>advent of places - the cal-linn building</title>
+      <link>https://computer.rip/2026-12-20-advent-20.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-20-advent-20.html</guid>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/shot-scraper-video/</guid>
       <pubDate>Sun, 13 Dec 2026 23:45:15 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>GPT-6.3 Astra is a beast at video creation and 3D modeling</title>
-      <link>https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/13/astra-is-a-beast/</guid>
-      <pubDate>Sun, 13 Dec 2026 22:16:51 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Absorbing Friction For Others</title>
-      <link>https://blog.jim-nielsen.com/2026/absorbing-friction/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/absorbing-friction/</guid>
-      <pubDate>Sun, 13 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>RSS to LinkedIn</title>
-      <link>https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/rss-to-linkedin/</guid>
-      <pubDate>Sun, 13 Dec 2026 12:34:17 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
     </item>
   </channel>
 </rss>
