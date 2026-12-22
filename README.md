@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 22nd, 2026, 7:57:52 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [A Link To Links About Links](https://blog.jim-nielsen.com/2026/links-links-links/) — *Jim Nielsen’s Blog* `12-21`
-- [The NetBSD Underneath: Xen, NVMM and ZFS](https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/) — *IT Notes* `12-21`
-- [Human Knowledge and Misuse Risk](https://borretti.me/article/human-knowledge-and-misuse-risk) — *Fernando Borretti* `12-21`
-- [Nine predictions for 2027 from a generative AI realist](https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a) — *Marcus on AI* `12-20`
-- [The <datasette-lite> Web Component (Datasette Advent Day 20)](https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/) — *Simon Willison's Weblog* `12-20`
+- [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) — *seangoedecke.com RSS feed* `12-22`
+- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — *Simon Willison's Weblog* `12-21`
+- [[Sponsor] Queue: Your New Contacts App](https://queue.community/?ref=df-post) — *Daring Fireball* `12-21`
+- [Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you](https://simonwillison.net/2026/Dec/21/claude-5-6/) — *Simon Willison's Weblog* `12-21`
+- [Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge](https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/) — *Krebs on Security* `12-21`
 <!--BLOG_RADAR:end-->
 
 ---
