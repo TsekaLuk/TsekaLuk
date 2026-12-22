@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:18:25 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 13:47:36 +0000</lastBuildDate>
+    <item>
+      <title>Post-quantum digital signatures</title>
+      <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:42:33 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:34:30 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>What's that file on your computer?</title>
+      <link>https://idiallo.com/blog/whats-that-file-on-your-computer</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/whats-that-file-on-your-computer</guid>
+      <pubDate>Tue, 22 Dec 2026 08:00:00 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
     <item>
       <title>2026 was another great year for this blog</title>
       <link>https://seangoedecke.com/2026-wrapup/</link>
@@ -39,6 +60,13 @@
       <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</guid>
       <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
       <description>Krebs on Security</description>
+    </item>
+    <item>
+      <title>VC time travelling in Emacs</title>
+      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
+      <pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
+      <description>Entropic Thoughts</description>
     </item>
     <item>
       <title>How to install an app on your Commodore 64</title>
@@ -123,6 +151,13 @@
       <guid isPermaLink="true">https://borretti.me/article/human-knowledge-and-misuse-risk</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>Fernando Borretti</description>
+    </item>
+    <item>
+      <title>advent of places - little devil's slide military reservation</title>
+      <link>https://computer.rip/2026-12-21-advent-21.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-21-advent-21.html</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
@@ -809,41 +844,6 @@
       <guid isPermaLink="true">https://danieldelaney.net/ownership/</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <description>Daniel De Laney</description>
-    </item>
-    <item>
-      <title>You can have power over AI’s presence in your life</title>
-      <link>https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/</link>
-      <guid isPermaLink="true">https://www.anildash.com/2026/12/15/power-over-ai-in-your-life/</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>advent of places - the glass beach</title>
-      <link>https://computer.rip/2026-12-15-advent-15.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-15-advent-15.html</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Refactoring tables in Datasette with "extract columns" (Datasette Advent Day 14)</title>
-      <link>https://simonwillison.net/2026/Dec/14/refactoring-tables/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/refactoring-tables/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:52:55 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Quoting Sarah Drasner</title>
-      <link>https://simonwillison.net/2026/Dec/14/sarah-drasner/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/14/sarah-drasner/</guid>
-      <pubDate>Mon, 14 Dec 2026 23:01:10 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>LLMs set alert thresholds</title>
-      <link>https://entropicthoughts.com/llms-set-alert-thresholds</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/llms-set-alert-thresholds</guid>
-      <pubDate>Mon, 14 Dec 2026 23:00:00 +0000</pubDate>
-      <description>Entropic Thoughts</description>
     </item>
   </channel>
 </rss>
