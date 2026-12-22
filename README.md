@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 23rd, 2026, 6:41:16 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) — *Dwarkesh Podcast* `12-22`
+- [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) — *Computer Things* `12-22`
 - [Post-quantum digital signatures](https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/) — *John D. Cook* `12-22`
 - [Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) — *Terence Eden’s Blog* `12-22`
 - [What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer) — *Software and Tech stories from an Insider - iDiallo.com* `12-22`
-- [2026 was another great year for this blog](https://seangoedecke.com/2026-wrapup/) — *seangoedecke.com RSS feed* `12-22`
-- [Quoting Artificial Analysis](https://simonwillison.net/2026/Dec/21/artificial-analysis/) — *Simon Willison's Weblog* `12-21`
 <!--BLOG_RADAR:end-->
 
 ---
