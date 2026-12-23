@@ -209,10 +209,10 @@ Last Updated: Thursday, December 24th, 2026, 6:29:11 AM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
-- [Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆](https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/) — *Terence Eden’s Blog* `12-23`
-- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) — *Simon Willison's Weblog* `12-23`
-- [This Week in Source Control: 23 December 2026](https://nesbitt.io/2026/12/23/this-week-in-source-control.html) — *Andrew Nesbitt* `12-23`
-- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — *Simon Willison's Weblog* `12-22`
+- [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT) — *Daring Fireball* `12-23`
+- [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) — *Ed Zitron's Where's Your Ed At* `12-23`
+- [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/) — *Ed Zitron's Where's Your Ed At* `12-23`
+- [Is Technological Stagnation Behind Construction’s Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) — *Construction Physics* `12-23`
 <!--BLOG_RADAR:end-->
 
 ---
