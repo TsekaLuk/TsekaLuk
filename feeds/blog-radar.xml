@@ -4,13 +4,34 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Wed, 23 Dec 2026 05:39:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:29:23 +0000</lastBuildDate>
     <item>
       <title>Dec '26 Notes</title>
       <link>https://susam.net/26l.html</link>
       <guid isPermaLink="true">https://susam.net/26l.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Susam Pal</description>
+    </item>
+    <item>
+      <title>Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:34:18 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Quoting Boris Cherny</title>
+      <link>https://simonwillison.net/2026/Dec/23/boris-cherny/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/23/boris-cherny/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:29:47 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>This Week in Source Control: 23 December 2026</title>
+      <link>https://nesbitt.io/2026/12/23/this-week-in-source-control.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/23/this-week-in-source-control.html</guid>
+      <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
     </item>
     <item>
       <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -454,13 +475,6 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Baldur’s Gate II</title>
-      <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
-      <guid isPermaLink="true">https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:06:53 +0000</pubDate>
-      <description>The Digital Antiquarian</description>
-    </item>
-    <item>
       <title>One of These News Organizations Is Not Like the Others</title>
       <link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
       <guid isPermaLink="true">https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</guid>
@@ -762,13 +776,6 @@
       <description>John D. Cook</description>
     </item>
     <item>
-      <title>advent of places - the gila catwalk</title>
-      <link>https://computer.rip/2026-12-16-advent-16.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>Anthropic has a new remote browser in Claude</title>
       <link>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
       <guid isPermaLink="true">https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
@@ -776,17 +783,17 @@
       <description>Martin Alderson</description>
     </item>
     <item>
+      <title>advent of places - the gila catwalk</title>
+      <link>https://computer.rip/2026-12-16-advent-16.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
+    </item>
+    <item>
       <title>Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</title>
       <link>https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/</guid>
       <pubDate>Tue, 15 Dec 2026 23:54:07 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>datasette-agent-sandbox-sprites 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/</guid>
-      <pubDate>Tue, 15 Dec 2026 22:58:14 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
@@ -836,13 +843,6 @@
       <link>https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/discrete-log-odd-characteristic/</guid>
       <pubDate>Tue, 15 Dec 2026 15:46:16 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>New sphere packing result</title>
-      <link>https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/new-sphere-packing-result/</guid>
-      <pubDate>Tue, 15 Dec 2026 15:03:44 +0000</pubDate>
       <description>John D. Cook</description>
     </item>
   </channel>

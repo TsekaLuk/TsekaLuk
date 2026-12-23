@@ -209,10 +209,10 @@ Last Updated: Wednesday, December 23rd, 2026, 8:58:30 PM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆](https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/) — *Terence Eden’s Blog* `12-23`
+- [Quoting Boris Cherny](https://simonwillison.net/2026/Dec/23/boris-cherny/) — *Simon Willison's Weblog* `12-23`
+- [This Week in Source Control: 23 December 2026](https://nesbitt.io/2026/12/23/this-week-in-source-control.html) — *Andrew Nesbitt* `12-23`
 - [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — *Simon Willison's Weblog* `12-22`
-- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) — *Simon Willison's Weblog* `12-22`
-- [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/) — *Simon Willison's Weblog* `12-22`
-- [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/) — *Simon Willison's Weblog* `12-22`
 <!--BLOG_RADAR:end-->
 
 ---
