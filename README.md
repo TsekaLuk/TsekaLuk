@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 23rd, 2026, 12:28:31 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Sergey Levine – Will we unlock general-purpose robotics in 2027?](https://www.dwarkesh.com/p/sergey-levine-2) — *Dwarkesh Podcast* `12-22`
-- [My challenge to everyone making TLA+ model checkers](https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/) — *Computer Things* `12-22`
-- [Post-quantum digital signatures](https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/) — *John D. Cook* `12-22`
-- [Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆](https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/) — *Terence Eden’s Blog* `12-22`
-- [What's that file on your computer?](https://idiallo.com/blog/whats-that-file-on-your-computer) — *Software and Tech stories from an Insider - iDiallo.com* `12-22`
+- [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)](https://simonwillison.net/2026/Dec/22/opentelemetry-traces/) — *Simon Willison's Weblog* `12-22`
+- [datasette-export-database 0.3a3](https://simonwillison.net/2026/Dec/22/datasette-export-database/) — *Simon Willison's Weblog* `12-22`
+- [llm-anthropic 0.32](https://simonwillison.net/2026/Dec/22/llm-anthropic/) — *Simon Willison's Weblog* `12-22`
+- [asgi-gzip 0.4](https://simonwillison.net/2026/Dec/22/asgi-gzip/) — *Simon Willison's Weblog* `12-22`
 <!--BLOG_RADAR:end-->
 
 ---
