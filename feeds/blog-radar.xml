@@ -4,13 +4,20 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Thu, 24 Dec 2026 05:43:05 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:37:10 +0000</lastBuildDate>
     <item>
       <title>Dec '26 Notes</title>
       <link>https://susam.net/26l.html</link>
       <guid isPermaLink="true">https://susam.net/26l.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Susam Pal</description>
+    </item>
+    <item>
+      <title>Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:34:39 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>Datasette Edit (Datasette Advent Day 23)</title>
@@ -74,6 +81,13 @@
       <guid isPermaLink="true">https://repebble.com/blog/mega-pebble-software-update</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Eric Migicovsky's Blog RSS Feed</description>
+    </item>
+    <item>
+      <title>advent of places - sunset springs</title>
+      <link>https://computer.rip/2026-12-23-advent-23.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-23-advent-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>An overview of inference economics</title>
@@ -830,20 +844,6 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/</guid>
       <pubDate>Wed, 16 Dec 2026 00:25:31 +0000</pubDate>
       <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>advent of places - the gila catwalk</title>
-      <link>https://computer.rip/2026-12-16-advent-16.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Anthropic has a new remote browser in Claude</title>
-      <link>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid isPermaLink="true">https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Martin Alderson</description>
     </item>
   </channel>
 </rss>
