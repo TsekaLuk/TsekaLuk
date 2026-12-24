@@ -209,10 +209,10 @@ Last Updated: Friday, December 25th, 2026, 6:25:10 AM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
-- [Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) — *Terence Eden’s Blog* `12-24`
+- [Another Southern Hemisphere classic computer Christmas](https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html) — *Old Vintage Computing Research* `12-24`
+- [Watch the watch!](https://garymarcus.substack.com/p/watch-the-watch) — *Marcus on AI* `12-24`
+- [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — *Jeff Geerling* `12-24`
 - [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) — *Simon Willison's Weblog* `12-23`
-- [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT) — *Daring Fireball* `12-23`
-- [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) — *Ed Zitron's Where's Your Ed At* `12-23`
 <!--BLOG_RADAR:end-->
 
 ---
