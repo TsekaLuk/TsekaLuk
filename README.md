@@ -209,10 +209,10 @@ Last Updated: Thursday, December 24th, 2026, 12:35:30 PM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) — *Simon Willison's Weblog* `12-23`
 - [Clint Eastwood Dies at 96](https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT) — *Daring Fireball* `12-23`
 - [The 2026 Hater's Guide To The AI Bubble](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble/) — *Ed Zitron's Where's Your Ed At* `12-23`
 - [The 2026 Hater's Guide To The AI Bubble [Ad-Free]](https://www.wheresyoured.at/the-2026-haters-guide-to-the-ai-bubble-ad-free/) — *Ed Zitron's Where's Your Ed At* `12-23`
-- [Is Technological Stagnation Behind Construction’s Poor Productivity?](https://www.construction-physics.com/p/is-technological-stagnation-behind) — *Construction Physics* `12-23`
 <!--BLOG_RADAR:end-->
 
 ---
