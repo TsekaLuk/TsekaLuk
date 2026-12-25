@@ -4,13 +4,20 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Thu, 24 Dec 2026 22:40:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 05:32:06 +0000</lastBuildDate>
     <item>
       <title>Dec '26 Notes</title>
       <link>https://susam.net/26l.html</link>
       <guid isPermaLink="true">https://susam.net/26l.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Susam Pal</description>
+    </item>
+    <item>
+      <title>Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</title>
+      <link>https://simonwillison.net/2026/Dec/24/dbshare-town/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/24/dbshare-town/</guid>
+      <pubDate>Thu, 24 Dec 2026 22:58:15 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
     </item>
     <item>
       <title>Another Southern Hemisphere classic computer Christmas</title>
@@ -20,18 +27,25 @@
       <description>Old Vintage Computing Research</description>
     </item>
     <item>
-      <title>Watch the watch!</title>
-      <link>https://garymarcus.substack.com/p/watch-the-watch</link>
-      <guid isPermaLink="true">https://garymarcus.substack.com/p/watch-the-watch</guid>
-      <pubDate>Thu, 24 Dec 2026 18:55:02 +0000</pubDate>
-      <description>Marcus on AI</description>
-    </item>
-    <item>
       <title>An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs</title>
       <link>https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</link>
       <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/</guid>
       <pubDate>Thu, 24 Dec 2026 15:00:00 +0000</pubDate>
       <description>Jeff Geerling</description>
+    </item>
+    <item>
+      <title>Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/</guid>
+      <pubDate>Thu, 24 Dec 2026 12:34:39 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>advent of places - lefty o'doul bridge</title>
+      <link>https://computer.rip/2026-12-24-advent-24.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-24-advent-24.html</guid>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Datasette Edit (Datasette Advent Day 23)</title>
@@ -67,6 +81,13 @@
       <guid isPermaLink="true">https://www.construction-physics.com/p/is-technological-stagnation-behind</guid>
       <pubDate>Wed, 23 Dec 2026 14:03:49 +0000</pubDate>
       <description>Construction Physics</description>
+    </item>
+    <item>
+      <title>Detecting sewage pipe overflows with cheap Zigbee sensors (Z3-SJ / SNZB-05P) ★★★⯪☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/detecting-sewage-pipe-overflows-with-cheap-zigbee-sensors-z3-sj-snzb-05p/</guid>
+      <pubDate>Wed, 23 Dec 2026 12:34:18 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>Quoting Boris Cherny</title>
@@ -132,13 +153,6 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Anthropic’s efforts at AI safety have been a failure, and a charade</title>
-      <link>https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have</link>
-      <guid isPermaLink="true">https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have</guid>
-      <pubDate>Tue, 22 Dec 2026 20:40:37 +0000</pubDate>
-      <description>Marcus on AI</description>
-    </item>
-    <item>
       <title>Sergey Levine – Will we unlock general-purpose robotics in 2027?</title>
       <link>https://www.dwarkesh.com/p/sergey-levine-2</link>
       <guid isPermaLink="true">https://www.dwarkesh.com/p/sergey-levine-2</guid>
@@ -153,18 +167,18 @@
       <description>Computer Things</description>
     </item>
     <item>
-      <title>How bad might things get?</title>
-      <link>https://garymarcus.substack.com/p/how-bad-might-things-get</link>
-      <guid isPermaLink="true">https://garymarcus.substack.com/p/how-bad-might-things-get</guid>
-      <pubDate>Tue, 22 Dec 2026 14:52:47 +0000</pubDate>
-      <description>Marcus on AI</description>
-    </item>
-    <item>
       <title>Post-quantum digital signatures</title>
       <link>https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/22/post-quantum-digital-signatures/</guid>
       <pubDate>Tue, 22 Dec 2026 12:42:33 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Gadget Review: Cheap ZigBee Lux Sensor ★★★★☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-lux-sensor/</guid>
+      <pubDate>Tue, 22 Dec 2026 12:34:30 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>What's that file on your computer?</title>
@@ -272,13 +286,6 @@
       <description>Troy Hunt</description>
     </item>
     <item>
-      <title>Pay me nine figures and nobody gets hurt</title>
-      <link>https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets</link>
-      <guid isPermaLink="true">https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets</guid>
-      <pubDate>Mon, 21 Dec 2026 15:38:48 +0000</pubDate>
-      <description>Marcus on AI</description>
-    </item>
-    <item>
       <title>Shape vs Position</title>
       <link>https://www.johndcook.com/blog/2026/12/21/shape-vs-position/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/21/shape-vs-position/</guid>
@@ -291,6 +298,13 @@
       <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
       <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
       <description>The Old New Thing</description>
+    </item>
+    <item>
+      <title>Gadget Review: Cheap ZigBee Presence Detector ★★★★☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:34:42 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>The NetBSD Underneath: Xen, NVMM and ZFS</title>
@@ -326,13 +340,6 @@
       <guid isPermaLink="true">https://computer.rip/2026-12-21-advent-21.html</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Nine predictions for 2027 from a generative AI realist</title>
-      <link>https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</link>
-      <guid isPermaLink="true">https://garymarcus.substack.com/p/nine-predictions-for-2027-from-a</guid>
-      <pubDate>Sun, 20 Dec 2026 23:22:10 +0000</pubDate>
-      <description>Marcus on AI</description>
     </item>
     <item>
       <title>The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</title>
@@ -375,6 +382,13 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/20/tensor-rank/</guid>
       <pubDate>Sun, 20 Dec 2026 13:25:55 +0000</pubDate>
       <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Two Years of FIRE - what's worked, what hasn't</title>
+      <link>https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/</guid>
+      <pubDate>Sun, 20 Dec 2026 12:34:32 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
     </item>
     <item>
       <title>It’s already too late</title>
@@ -461,18 +475,18 @@
       <description>Construction Physics</description>
     </item>
     <item>
+      <title>Book Review: The End of Everything by M. John Harrison ★⯪☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/book-review-the-end-of-everything-by-m-john-harrison/</guid>
+      <pubDate>Sat, 19 Dec 2026 12:34:11 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
       <title>This Week in Package Management: 19 December 2026</title>
       <link>https://nesbitt.io/2026/12/19/this-week-in-package-management.html</link>
       <guid isPermaLink="true">https://nesbitt.io/2026/12/19/this-week-in-package-management.html</guid>
       <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
       <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>Basic beep theory</title>
-      <link>https://blog.coredump.cx/p/basic-beep-theory</link>
-      <guid isPermaLink="true">https://blog.coredump.cx/p/basic-beep-theory</guid>
-      <pubDate>Sat, 19 Dec 2026 07:08:13 +0000</pubDate>
-      <description>lcamtuf’s thing</description>
     </item>
     <item>
       <title>The Talk Show: ‘Scheme Theorists’</title>
@@ -601,6 +615,13 @@
       <description>matduggan.com</description>
     </item>
     <item>
+      <title>Crossing the unread book event horizon</title>
+      <link>https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</guid>
+      <pubDate>Fri, 18 Dec 2026 12:34:16 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
       <title>Stumbling into an interesting problem</title>
       <link>https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</link>
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</guid>
@@ -706,6 +727,13 @@
       <description>The Old New Thing</description>
     </item>
     <item>
+      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
+      <pubDate>Thu, 17 Dec 2026 12:34:47 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
       <title>I’M COMING WITH YOU</title>
       <link>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</link>
       <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</guid>
@@ -797,6 +825,13 @@
       <description>The Old New Thing</description>
     </item>
     <item>
+      <title>Variable Tab Widths in Pure CSS</title>
+      <link>https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/variable-tab-widths-in-pure-css/</guid>
+      <pubDate>Wed, 16 Dec 2026 12:34:01 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
       <title>This Week in Source Control: 16 December 2026</title>
       <link>https://nesbitt.io/2026/12/16/this-week-in-source-control.html</link>
       <guid isPermaLink="true">https://nesbitt.io/2026/12/16/this-week-in-source-control.html</guid>
@@ -809,41 +844,6 @@
       <guid isPermaLink="true">https://berthub.eu/articles/posts/it-ai-en-digitale-autonomie/</guid>
       <pubDate>Wed, 16 Dec 2026 08:45:00 +0000</pubDate>
       <description>Bert Hubert's writings</description>
-    </item>
-    <item>
-      <title>datasette 1.0a49</title>
-      <link>https://simonwillison.net/2026/Dec/16/datasette/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette/</guid>
-      <pubDate>Wed, 16 Dec 2026 05:30:37 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>macOS 27 runs on Raspberry Pi 5 (bare metal XNU)</title>
-      <link>https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</link>
-      <guid isPermaLink="true">https://www.jeffgeerling.com/blog/2026/macos-27-on-raspberry-pi-5/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:50:00 +0000</pubDate>
-      <description>Jeff Geerling</description>
-    </item>
-    <item>
-      <title>AI Attack Tools are Making Margin Calls on Tech Debt</title>
-      <link>https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</link>
-      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/</guid>
-      <pubDate>Wed, 16 Dec 2026 03:00:29 +0000</pubDate>
-      <description>Krebs on Security</description>
-    </item>
-    <item>
-      <title>New discrete logarithm algorithm for elliptic curves</title>
-      <link>https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/15/elliptic-curve-discrete-log-algorithm/</guid>
-      <pubDate>Wed, 16 Dec 2026 00:25:31 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>advent of places - the gila catwalk</title>
-      <link>https://computer.rip/2026-12-16-advent-16.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-16-advent-16.html</guid>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
     </item>
   </channel>
 </rss>

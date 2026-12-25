@@ -209,10 +209,10 @@ Last Updated: Friday, December 25th, 2026, 12:15:23 PM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) — *Simon Willison's Weblog* `12-24`
 - [Another Southern Hemisphere classic computer Christmas](https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html) — *Old Vintage Computing Research* `12-24`
-- [Watch the watch!](https://garymarcus.substack.com/p/watch-the-watch) — *Marcus on AI* `12-24`
 - [An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/) — *Jeff Geerling* `12-24`
-- [Datasette Edit (Datasette Advent Day 23)](https://simonwillison.net/2026/Dec/23/datasette-edit/) — *Simon Willison's Weblog* `12-23`
+- [Feeling the motion - a 4-in-1 Zigbee sensor (_TZE284_gnpflcoq TS0601) ★★⯪☆☆](https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601/) — *Terence Eden’s Blog* `12-24`
 <!--BLOG_RADAR:end-->
 
 ---
