@@ -209,10 +209,10 @@ Last Updated: Saturday, December 26th, 2026, 6:22:54 AM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — *Simon Willison's Weblog* `12-25`
 - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — *Simon Willison's Weblog* `12-25`
 - [My vibe-coded Go WiFi supplicant gets me online!](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/) — *Michael Stapelbergs Website* `12-25`
-- [Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)](https://simonwillison.net/2026/Dec/24/dbshare-town/) — *Simon Willison's Weblog* `12-24`
-- [Another Southern Hemisphere classic computer Christmas](https://oldvcr.blogspot.com/2026/12/another-southern-hemisphere-classic.html) — *Old Vintage Computing Research* `12-24`
+- [advent of places - colmor cutoff](https://computer.rip/2026-12-25-advent-25.html) — *computers are bad* `12-25`
 <!--BLOG_RADAR:end-->
 
 ---
