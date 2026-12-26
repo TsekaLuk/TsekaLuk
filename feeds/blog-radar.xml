@@ -4,13 +4,34 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 26 Dec 2026 05:28:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:45:48 +0000</lastBuildDate>
     <item>
       <title>Dec '26 Notes</title>
       <link>https://susam.net/26l.html</link>
       <guid isPermaLink="true">https://susam.net/26l.html</guid>
       <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
       <description>Susam Pal</description>
+    </item>
+    <item>
+      <title>Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/</guid>
+      <pubDate>Sat, 26 Dec 2026 12:34:14 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>This Week in Package Management: 26 December 2026</title>
+      <link>https://nesbitt.io/2026/12/26/this-week-in-package-management.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/26/this-week-in-package-management.html</guid>
+      <pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
+    <item>
+      <title>AI Videos are just like Six Seven</title>
+      <link>https://idiallo.com/blog/ai-videos-are-six-seven</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/ai-videos-are-six-seven</guid>
+      <pubDate>Sat, 26 Dec 2026 08:45:00 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
     </item>
     <item>
       <title>Quoting Sholto Douglas, Anthropic</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://computer.rip/2026-12-17-advent-17.html</guid>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Datasette Enrichments (Datasette Advent Day 16)</title>
-      <link>https://simonwillison.net/2026/Dec/16/datasette-enrichments/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/16/datasette-enrichments/</guid>
-      <pubDate>Wed, 16 Dec 2026 23:54:15 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Allison Johnson on What It’s Like Using ChatGPT’s Skydive</title>
-      <link>https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</link>
-      <guid isPermaLink="true">https://www.theverge.com/ai-artificial-intelligence/1056919/chatgpt-skydive-voice-control-hands-on?view_token=eyJhbGciOiJIUzI1NiJ9.eyJpZCI6IjFFNUVwNmh0TnIiLCJwIjoiL2FpLWFydGlmaWNpYWwtaW50ZWxsaWdlbmNlLzEwNTY5MTkvY2hhdGdwdC1za3lkaXZlLXZvaWNlLWNvbnRyb2wtaGFuZHMtb24iLCJleHAiOjE3OTgwODQxMjgsImlhdCI6MTc5NzY1MjEyOH0.rsKovBBW-zo1zE7hBT9GXtgfi-1-bs-zPAsuRB_E-go</guid>
-      <pubDate>Wed, 16 Dec 2026 23:46:41 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Pluralistic: More of something worse (16 Dec 2026)</title>
-      <link>https://pluralistic.net/2026/12/16/see-you-in-2027/</link>
-      <guid isPermaLink="true">https://pluralistic.net/2026/12/16/see-you-in-2027/</guid>
-      <pubDate>Wed, 16 Dec 2026 22:54:32 +0000</pubDate>
-      <description>Pluralistic: Daily links from Cory Doctorow</description>
     </item>
   </channel>
 </rss>

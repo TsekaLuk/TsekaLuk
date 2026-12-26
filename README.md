@@ -209,10 +209,10 @@ Last Updated: Saturday, December 26th, 2026, 8:16:41 PM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆](https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) — *Terence Eden’s Blog* `12-26`
+- [This Week in Package Management: 26 December 2026](https://nesbitt.io/2026/12/26/this-week-in-package-management.html) — *Andrew Nesbitt* `12-26`
+- [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven) — *Software and Tech stories from an Insider - iDiallo.com* `12-26`
 - [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — *Simon Willison's Weblog* `12-26`
-- [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — *Simon Willison's Weblog* `12-25`
-- [Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆](https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/) — *Terence Eden’s Blog* `12-25`
-- [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — *Simon Willison's Weblog* `12-25`
 <!--BLOG_RADAR:end-->
 
 ---
