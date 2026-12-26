@@ -208,11 +208,11 @@ Last Updated: Sunday, December 27th, 2026, 5:17:23 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/) — *John D. Cook* `12-26`
+- [Good Integers](https://www.johndcook.com/blog/2026/12/26/good-integers/) — *John D. Cook* `12-26`
+- [Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of) — *Construction Physics* `12-26`
+- [Solving configuration issues](https://www.johndcook.com/blog/2026/12/26/configuration-issue/) — *John D. Cook* `12-26`
 - [Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆](https://shkspr.mobi/blog/2026/12/gadget-review-portable-and-flexible-10w-solar-panel/) — *Terence Eden’s Blog* `12-26`
-- [This Week in Package Management: 26 December 2026](https://nesbitt.io/2026/12/26/this-week-in-package-management.html) — *Andrew Nesbitt* `12-26`
-- [AI Videos are just like Six Seven](https://idiallo.com/blog/ai-videos-are-six-seven) — *Software and Tech stories from an Insider - iDiallo.com* `12-26`
-- [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — *Simon Willison's Weblog* `12-26`
 <!--BLOG_RADAR:end-->
 
 ---

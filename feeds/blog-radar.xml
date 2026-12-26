@@ -4,13 +4,34 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:45:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 21:36:55 +0000</lastBuildDate>
     <item>
-      <title>Dec '26 Notes</title>
-      <link>https://susam.net/26l.html</link>
-      <guid isPermaLink="true">https://susam.net/26l.html</guid>
-      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Susam Pal</description>
+      <title>Widest possible Möbius strip</title>
+      <link>https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/</guid>
+      <pubDate>Sat, 26 Dec 2026 16:59:36 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Good Integers</title>
+      <link>https://www.johndcook.com/blog/2026/12/26/good-integers/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/26/good-integers/</guid>
+      <pubDate>Sat, 26 Dec 2026 13:39:35 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>Top Construction Physics Posts of 2026, and Suggest a Post Idea</title>
+      <link>https://www.construction-physics.com/p/top-construction-physics-posts-of</link>
+      <guid isPermaLink="true">https://www.construction-physics.com/p/top-construction-physics-posts-of</guid>
+      <pubDate>Sat, 26 Dec 2026 13:37:13 +0000</pubDate>
+      <description>Construction Physics</description>
+    </item>
+    <item>
+      <title>Solving configuration issues</title>
+      <link>https://www.johndcook.com/blog/2026/12/26/configuration-issue/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/26/configuration-issue/</guid>
+      <pubDate>Sat, 26 Dec 2026 13:14:26 +0000</pubDate>
+      <description>John D. Cook</description>
     </item>
     <item>
       <title>Gadget Review: Portable and Flexible 10W(?) Solar Panel ★★☆☆☆</title>
@@ -27,7 +48,7 @@
       <description>Andrew Nesbitt</description>
     </item>
     <item>
-      <title>AI Videos are just like Six Seven</title>
+      <title>AI Videos are a lot like Six Seven</title>
       <link>https://idiallo.com/blog/ai-videos-are-six-seven</link>
       <guid isPermaLink="true">https://idiallo.com/blog/ai-videos-are-six-seven</guid>
       <pubDate>Sat, 26 Dec 2026 08:45:00 +0000</pubDate>
@@ -59,6 +80,13 @@
       <link>https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</link>
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/building-datasette-plugins/</guid>
       <pubDate>Fri, 25 Dec 2026 11:31:54 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>datasette-sparklines 0.1</title>
+      <link>https://simonwillison.net/2026/Dec/25/datasette-sparklines/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/25/datasette-sparklines/</guid>
+      <pubDate>Fri, 25 Dec 2026 08:57:27 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
@@ -181,18 +209,18 @@
       <description>Eric Migicovsky's Blog RSS Feed</description>
     </item>
     <item>
-      <title>advent of places - sunset springs</title>
-      <link>https://computer.rip/2026-12-23-advent-23.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-23-advent-23.html</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
       <title>An overview of inference economics</title>
       <link>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
       <guid isPermaLink="true">https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>Martin Alderson</description>
+    </item>
+    <item>
+      <title>advent of places - sunset springs</title>
+      <link>https://computer.rip/2026-12-23-advent-23.html</link>
+      <guid isPermaLink="true">https://computer.rip/2026-12-23-advent-23.html</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>computers are bad</description>
     </item>
     <item>
       <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -480,13 +508,6 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/19/finding-hay-in-a-haystack/</guid>
       <pubDate>Sun, 20 Dec 2026 02:09:08 +0000</pubDate>
       <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>RSS Club</title>
-      <link>https://susam.net/rss-club.html</link>
-      <guid isPermaLink="true">https://susam.net/rss-club.html</guid>
-      <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Susam Pal</description>
     </item>
     <item>
       <title>Nothing’s A Lost Cause</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</guid>
       <pubDate>Thu, 17 Dec 2026 01:02:01 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>re2-pyodide v1.1.20261208</title>
-      <link>https://simonwillison.net/2026/Dec/17/re2-pyodide/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/re2-pyodide/</guid>
-      <pubDate>Thu, 17 Dec 2026 00:42:42 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Superintelligence Is Not a Useful Concept</title>
-      <link>https://borretti.me/article/superintelligence-is-not-a-useful-concept</link>
-      <guid isPermaLink="true">https://borretti.me/article/superintelligence-is-not-a-useful-concept</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Fernando Borretti</description>
-    </item>
-    <item>
-      <title>advent of places - clines corners</title>
-      <link>https://computer.rip/2026-12-17-advent-17.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-17-advent-17.html</guid>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
     </item>
   </channel>
 </rss>
