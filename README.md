@@ -209,10 +209,10 @@ Last Updated: Saturday, December 26th, 2026, 12:13:26 PM
 
 <!--BLOG_RADAR:start-->
 - [Dec '26 Notes](https://susam.net/26l.html) — *Susam Pal* `12-28`
+- [Quoting Sholto Douglas, Anthropic](https://simonwillison.net/2026/Dec/26/sholto-douglas/) — *Simon Willison's Weblog* `12-26`
 - [Pelican brass band Christmas carols](https://simonwillison.net/2026/Dec/25/pelican-brass-band/) — *Simon Willison's Weblog* `12-25`
+- [Book Review: The Serviceberry - Abundance and Reciprocity in the Natural World by Robin Wall Kimmerer ★★★★☆](https://shkspr.mobi/blog/2026/12/book-review-the-serviceberry-abundance-and-reciprocity-in-the-natural-world-by-robin-wall-kimmerer/) — *Terence Eden’s Blog* `12-25`
 - [How I build and release Datasette plugins (Datasette Advent Day 25)](https://simonwillison.net/2026/Dec/25/building-datasette-plugins/) — *Simon Willison's Weblog* `12-25`
-- [My vibe-coded Go WiFi supplicant gets me online!](https://michael.stapelberg.ch/posts/2026-12-25-gokrazy-wifi-vibe-supplicant/) — *Michael Stapelbergs Website* `12-25`
-- [advent of places - colmor cutoff](https://computer.rip/2026-12-25-advent-25.html) — *computers are bad* `12-25`
 <!--BLOG_RADAR:end-->
 
 ---
