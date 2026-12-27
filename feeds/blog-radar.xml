@@ -4,7 +4,49 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 27 Dec 2026 05:16:44 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:57:03 +0000</lastBuildDate>
+    <item>
+      <title>"Goodbye, World!" A funeral for coding</title>
+      <link>https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:34:35 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>Publishing Git repos with a static site generator</title>
+      <link>https://simonwillison.net/2026/Dec/27/git-repos-static/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/git-repos-static/</guid>
+      <pubDate>Sun, 27 Dec 2026 12:25:25 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 11:54:04 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>You Can't Force People to Fix Things: An Interview with Colin Percival</title>
+      <link>https://simonwillison.net/2026/Dec/27/hn-51072289/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/27/hn-51072289/</guid>
+      <pubDate>Sun, 27 Dec 2026 10:05:56 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Managers, here's why you should still hire human engineers</title>
+      <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
     <item>
       <title>★ Textism, Retooled and Rejoiced</title>
       <link>https://daringfireball.net/2026/12/textism_retooled_and_rejoiced</link>
@@ -790,13 +832,6 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-paper/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-paper/</guid>
-      <pubDate>Thu, 17 Dec 2026 21:14:21 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
       <title>★ Skydemo</title>
       <link>https://daringfireball.net/2026/12/skydemo</link>
       <guid isPermaLink="true">https://daringfireball.net/2026/12/skydemo</guid>
@@ -809,41 +844,6 @@
       <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/</guid>
       <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
       <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>Pell’s equation and Chebyshev’s polynomials</title>
-      <link>https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/17/pell-chebyshev/</guid>
-      <pubDate>Thu, 17 Dec 2026 17:09:41 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>What was the native font control in the common controls library?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261217-00/?p=112959/</guid>
-      <pubDate>Thu, 17 Dec 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Theatre Review: Choir of Man ★★☆☆☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/theatre-review-choir-of-man/</guid>
-      <pubDate>Thu, 17 Dec 2026 12:34:47 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>I’M COMING WITH YOU</title>
-      <link>https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</link>
-      <guid isPermaLink="true">https://geohot.github.io//blog/jekyll/update/2026/12/17/coming-with-you.html</guid>
-      <pubDate>Thu, 17 Dec 2026 05:00:00 +0000</pubDate>
-      <description>the singularity is nearer</description>
-    </item>
-    <item>
-      <title>A Lean introduction to dependent types</title>
-      <link>https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</link>
-      <guid isPermaLink="true">https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:56:00 +0000</pubDate>
-      <description>Eli Bendersky's website</description>
     </item>
   </channel>
 </rss>

@@ -208,11 +208,11 @@ Last Updated: Sunday, December 27th, 2026, 8:31:08 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [★ Textism, Retooled and Rejoiced](https://daringfireball.net/2026/12/textism_retooled_and_rejoiced) — *Daring Fireball* `12-26`
-- [Widest possible Möbius strip](https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/) — *John D. Cook* `12-26`
-- [Good Integers](https://www.johndcook.com/blog/2026/12/26/good-integers/) — *John D. Cook* `12-26`
-- [Top Construction Physics Posts of 2026, and Suggest a Post Idea](https://www.construction-physics.com/p/top-construction-physics-posts-of) — *Construction Physics* `12-26`
-- [Solving configuration issues](https://www.johndcook.com/blog/2026/12/26/configuration-issue/) — *John D. Cook* `12-26`
+- ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) — *Terence Eden’s Blog* `12-27`
+- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — *Simon Willison's Weblog* `12-27`
+- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — *Simon Willison's Weblog* `12-27`
+- [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — *Simon Willison's Weblog* `12-27`
+- [Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) — *seangoedecke.com RSS feed* `12-27`
 <!--BLOG_RADAR:end-->
 
 ---
