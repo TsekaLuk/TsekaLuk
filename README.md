@@ -208,11 +208,11 @@ Last Updated: Monday, December 28th, 2026, 5:47:44 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Queue](https://queue.community/?ref=df-post) — *Daring Fireball* `12-27`
 - ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) — *Terence Eden’s Blog* `12-27`
 - [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — *Simon Willison's Weblog* `12-27`
 - [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — *Simon Willison's Weblog* `12-27`
 - [You Can't Force People to Fix Things: An Interview with Colin Percival](https://simonwillison.net/2026/Dec/27/hn-51072289/) — *Simon Willison's Weblog* `12-27`
-- [Managers, here's why you should still hire human engineers](https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/) — *seangoedecke.com RSS feed* `12-27`
 <!--BLOG_RADAR:end-->
 
 ---
