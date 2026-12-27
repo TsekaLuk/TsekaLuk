@@ -4,7 +4,14 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sat, 26 Dec 2026 21:36:55 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 05:16:44 +0000</lastBuildDate>
+    <item>
+      <title>★ Textism, Retooled and Rejoiced</title>
+      <link>https://daringfireball.net/2026/12/textism_retooled_and_rejoiced</link>
+      <guid isPermaLink="true">https://daringfireball.net/2026/12/textism_retooled_and_rejoiced</guid>
+      <pubDate>Sat, 26 Dec 2026 23:08:16 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
     <item>
       <title>Widest possible Möbius strip</title>
       <link>https://www.johndcook.com/blog/2026/12/26/widest-possible-mobius-strip/</link>
@@ -209,18 +216,18 @@
       <description>Eric Migicovsky's Blog RSS Feed</description>
     </item>
     <item>
-      <title>An overview of inference economics</title>
-      <link>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
-      <guid isPermaLink="true">https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
-      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Martin Alderson</description>
-    </item>
-    <item>
       <title>advent of places - sunset springs</title>
       <link>https://computer.rip/2026-12-23-advent-23.html</link>
       <guid isPermaLink="true">https://computer.rip/2026-12-23-advent-23.html</guid>
       <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
       <description>computers are bad</description>
+    </item>
+    <item>
+      <title>An overview of inference economics</title>
+      <link>https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</link>
+      <guid isPermaLink="true">https://martinalderson.com/posts/inference-economics-overview/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feed</guid>
+      <pubDate>Wed, 23 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Martin Alderson</description>
     </item>
     <item>
       <title>Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</title>
@@ -837,13 +844,6 @@
       <guid isPermaLink="true">https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/</guid>
       <pubDate>Thu, 17 Dec 2026 01:56:00 +0000</pubDate>
       <description>Eli Bendersky's website</description>
-    </item>
-    <item>
-      <title>datasette-enrichments-re2 0.2a0</title>
-      <link>https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/</guid>
-      <pubDate>Thu, 17 Dec 2026 01:02:01 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
     </item>
   </channel>
 </rss>
