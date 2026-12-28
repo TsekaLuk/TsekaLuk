@@ -208,11 +208,11 @@ Last Updated: Monday, December 28th, 2026, 11:22:14 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [World Leaders Tweet on X Regarding the U.S. Attack on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction) — *Daring Fireball* `12-28`
+- [Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) — *John D. Cook* `12-28`
+- [Anthropic has lost the plot](https://garymarcus.substack.com/p/anthropic-has-lost-the-plot) — *Marcus on AI* `12-28`
+- [I Already Had tmux](https://it-notes.dragas.net/2026/12/28/i-already-had-tmux/) — *IT Notes* `12-28`
 - [Nobody Complains About Freedom of Speech](https://idiallo.com/byte-size/free-speech-violation) — *Software and Tech stories from an Insider - iDiallo.com* `12-28`
-- [Queue](https://queue.community/?ref=df-post) — *Daring Fireball* `12-27`
-- ["Goodbye, World!" A funeral for coding](https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/) — *Terence Eden’s Blog* `12-27`
-- [Publishing Git repos with a static site generator](https://simonwillison.net/2026/Dec/27/git-repos-static/) — *Simon Willison's Weblog* `12-27`
-- [Endings and Beginnings](https://simonwillison.net/2026/Dec/27/endings-and-beginnings/) — *Simon Willison's Weblog* `12-27`
 <!--BLOG_RADAR:end-->
 
 ---
