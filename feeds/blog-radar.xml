@@ -4,7 +4,14 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Sun, 27 Dec 2026 22:00:56 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 05:47:31 +0000</lastBuildDate>
+    <item>
+      <title>Nobody Complains About Freedom of Speech</title>
+      <link>https://idiallo.com/byte-size/free-speech-violation</link>
+      <guid isPermaLink="true">https://idiallo.com/byte-size/free-speech-violation</guid>
+      <pubDate>Mon, 28 Dec 2026 02:55:58 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
     <item>
       <title>Queue</title>
       <link>https://queue.community/?ref=df-post</link>
@@ -41,6 +48,13 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
+      <title>Endings and Beginnings</title>
+      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
+    <item>
       <title>Managers, here's why you should still hire human engineers</title>
       <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
       <guid isPermaLink="true">https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
@@ -48,11 +62,11 @@
       <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
-      <title>Endings and Beginnings</title>
-      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
+      <title>Happy Holidays!</title>
+      <link>https://susam.net/fc.html</link>
+      <guid isPermaLink="true">https://susam.net/fc.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
+      <description>Susam Pal</description>
     </item>
     <item>
       <title>★ Textism, Retooled and Rejoiced</title>
@@ -830,20 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/</guid>
       <pubDate>Thu, 17 Dec 2026 22:32:19 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>★ Skydemo</title>
-      <link>https://daringfireball.net/2026/12/skydemo</link>
-      <guid isPermaLink="true">https://daringfireball.net/2026/12/skydemo</guid>
-      <pubDate>Thu, 17 Dec 2026 20:37:29 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>If We’re Not Being Honest, This Whole Thing Is Stupid</title>
-      <link>https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/be-honest-or-this-is-stupid/</guid>
-      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
     </item>
   </channel>
 </rss>
