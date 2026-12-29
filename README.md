@@ -208,11 +208,11 @@ Last Updated: Tuesday, December 29th, 2026, 10:24:28 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Game Review: Split Fiction ★★★☆☆](https://shkspr.mobi/blog/2026/12/game-review-split-fiction/) — *Terence Eden’s Blog* `12-29`
 - [In the Bunker With Larry David](https://new.life.com/stories-details/larry-david-golf) — *Daring Fireball* `12-29`
+- [Simple VM isolation for agents on macOS](https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos) — *Rakhim's blog* `12-29`
+- [One-liner for percentile annotations](https://entropicthoughts.com/percentile-annotations-oneliner) — *Entropic Thoughts* `12-28`
 - [[Sponsor] Copilot Money](https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING) — *Daring Fireball* `12-28`
-- [Zack ‘JerryRigEverything’ Nelson: ‘I Am Sorry for Everything I Said About Tesla’](https://www.youtube.com/watch?v=ww4C4RSbaC0) — *Daring Fireball* `12-28`
-- [World Leaders Tweet on X Regarding the U.S. Attack on Cuba](https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military#cuba-strike-trump-world-reaction) — *Daring Fireball* `12-28`
-- [Top 10 posts of 2026](https://www.johndcook.com/blog/2026/12/28/top-10-posts-of-2026/) — *John D. Cook* `12-28`
 <!--BLOG_RADAR:end-->
 
 ---

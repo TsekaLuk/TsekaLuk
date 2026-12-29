@@ -4,13 +4,34 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 29 Dec 2026 01:40:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:50:03 +0000</lastBuildDate>
+    <item>
+      <title>Game Review: Split Fiction ★★★☆☆</title>
+      <link>https://shkspr.mobi/blog/2026/12/game-review-split-fiction/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/game-review-split-fiction/</guid>
+      <pubDate>Tue, 29 Dec 2026 12:34:14 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
     <item>
       <title>In the Bunker With Larry David</title>
       <link>https://new.life.com/stories-details/larry-david-golf</link>
       <guid isPermaLink="true">https://new.life.com/stories-details/larry-david-golf</guid>
       <pubDate>Tue, 29 Dec 2026 00:29:30 +0000</pubDate>
       <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Simple VM isolation for agents on macOS</title>
+      <link>https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos</link>
+      <guid isPermaLink="true">https://rakhim.exotext.com/simple-vm-isolation-for-agents-on-macos</guid>
+      <pubDate>Tue, 29 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Rakhim's blog</description>
+    </item>
+    <item>
+      <title>One-liner for percentile annotations</title>
+      <link>https://entropicthoughts.com/percentile-annotations-oneliner</link>
+      <guid isPermaLink="true">https://entropicthoughts.com/percentile-annotations-oneliner</guid>
+      <pubDate>Mon, 28 Dec 2026 23:00:00 +0000</pubDate>
+      <description>Entropic Thoughts</description>
     </item>
     <item>
       <title>[Sponsor] Copilot Money</title>
@@ -104,18 +125,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Managers, here's why you should still hire human engineers</title>
-      <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
-      <guid isPermaLink="true">https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>seangoedecke.com RSS feed</description>
-    </item>
-    <item>
       <title>Endings and Beginnings</title>
       <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
       <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <description>Armin Ronacher's Thoughts and Writings</description>
+    </item>
+    <item>
+      <title>Managers, here's why you should still hire human engineers</title>
+      <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
     </item>
     <item>
       <title>Happy Holidays!</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://matduggan.com/biking-through-your-feelings-in-copenhagen/</guid>
       <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
       <description>matduggan.com</description>
-    </item>
-    <item>
-      <title>Crossing the unread book event horizon</title>
-      <link>https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/crossing-the-unread-book-event-horizon/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:34:16 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>Stumbling into an interesting problem</title>
-      <link>https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/18/stumbling-into-an-interesting-problem/</guid>
-      <pubDate>Fri, 18 Dec 2026 12:09:47 +0000</pubDate>
-      <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Quoting Hang Xu</title>
-      <link>https://simonwillison.net/2026/Dec/18/hang-xu/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/hang-xu/</guid>
-      <pubDate>Fri, 18 Dec 2026 08:03:51 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
     </item>
   </channel>
 </rss>
