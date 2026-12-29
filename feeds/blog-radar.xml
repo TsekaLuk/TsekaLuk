@@ -4,7 +4,77 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 29 Dec 2026 14:50:03 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 23:20:46 +0000</lastBuildDate>
+    <item>
+      <title>A Brief History of Human Condition</title>
+      <link>https://matklad.github.io/2026/12/30/history-of-human-condition.html</link>
+      <guid isPermaLink="true">https://matklad.github.io/2026/12/30/history-of-human-condition.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>matklad</description>
+    </item>
+    <item>
+      <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
+      <link>https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</link>
+      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/</guid>
+      <pubDate>Tue, 29 Dec 2026 23:17:21 +0000</pubDate>
+      <description>Krebs on Security</description>
+    </item>
+    <item>
+      <title>You Can’t Reorder StandBy Faces, Either</title>
+      <link>https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios</link>
+      <guid isPermaLink="true">https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios</guid>
+      <pubDate>Tue, 29 Dec 2026 21:40:13 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Datasette video advent calendar retrospective</title>
+      <link>https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/</guid>
+      <pubDate>Tue, 29 Dec 2026 20:24:35 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be</title>
+      <link>https://mbbischoff.com/radars/FB26086302/</link>
+      <guid isPermaLink="true">https://mbbischoff.com/radars/FB26086302/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:57:06 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Follow-Up on Last Month’s 1Password Breach</title>
+      <link>https://mjtsai.com/blog/2026/12/28/1password-breach/</link>
+      <guid isPermaLink="true">https://mjtsai.com/blog/2026/12/28/1password-breach/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:36:42 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Trust in Claude Is Eroding</title>
+      <link>https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/</link>
+      <guid isPermaLink="true">https://www.linkedin.com/feed/update/urn:li:activity:7540331406317715456/</guid>
+      <pubDate>Tue, 29 Dec 2026 18:33:42 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>★ Anthropic Removes Spyware Keylogger From Claude Desktop App, for Both Mac and Windows, After It Was Discovered</title>
+      <link>https://daringfireball.net/2026/12/anthropic_claude_spyware</link>
+      <guid isPermaLink="true">https://daringfireball.net/2026/12/anthropic_claude_spyware</guid>
+      <pubDate>Tue, 29 Dec 2026 18:00:28 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Site updates</title>
+      <link>https://www.johndcook.com/blog/2026/12/29/site-updates/</link>
+      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/29/site-updates/</guid>
+      <pubDate>Tue, 29 Dec 2026 16:57:22 +0000</pubDate>
+      <description>John D. Cook</description>
+    </item>
+    <item>
+      <title>How Anthropic Runs</title>
+      <link>https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</link>
+      <guid isPermaLink="true">https://blog.redwoodresearch.org/p/my-personal-takes-on-metrs-alignment</guid>
+      <pubDate>Tue, 29 Dec 2026 15:15:09 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
     <item>
       <title>Game Review: Split Fiction ★★★☆☆</title>
       <link>https://shkspr.mobi/blog/2026/12/game-review-split-fiction/</link>
@@ -774,76 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</guid>
       <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>datasette-open-data-search 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-open-data-search/</guid>
-      <pubDate>Fri, 18 Dec 2026 19:54:46 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>The iPhone Duo Is Marques Brownlee’s Phone of the Year</title>
-      <link>https://www.youtube.com/watch?v=FKPw0JcmFrE</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=FKPw0JcmFrE</guid>
-      <pubDate>Fri, 18 Dec 2026 17:34:27 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>ijson-pyodide 3.6.0.post1</title>
-      <link>https://simonwillison.net/2026/Dec/18/ijson-pyodide/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/ijson-pyodide/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:30:39 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Baldur’s Gate II</title>
-      <link>https://www.filfre.net/2026/12/baldurs-gate-ii/</link>
-      <guid isPermaLink="true">https://www.filfre.net/2026/12/baldurs-gate-ii/</guid>
-      <pubDate>Fri, 18 Dec 2026 17:06:53 +0000</pubDate>
-      <description>The Digital Antiquarian</description>
-    </item>
-    <item>
-      <title>One of These News Organizations Is Not Like the Others</title>
-      <link>https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</link>
-      <guid isPermaLink="true">https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:33:49 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>datasette-unsafe-root-for-all 0.1a0</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:33:37 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Jensen Huang Admitted to Affairs With More Foreign Women</title>
-      <link>https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share</link>
-      <guid isPermaLink="true">https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html?unlocked_article_code=1.YVE.urxw.dCW9GoiJstEy&amp;smid=nytcore-ios-share</guid>
-      <pubDate>Fri, 18 Dec 2026 15:19:43 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>FLAME — Marco Arment’s New MP3 Encoder</title>
-      <link>https://mastodon.social/@marcoarment/117804529493248057</link>
-      <guid isPermaLink="true">https://mastodon.social/@marcoarment/117804529493248057</guid>
-      <pubDate>Fri, 18 Dec 2026 15:06:28 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>How do I parse the XML from an MMC snap-in to get the icon?</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261218-00/?p=112961/</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Biking through your feelings in Copenhagen</title>
-      <link>https://matduggan.com/biking-through-your-feelings-in-copenhagen/</link>
-      <guid isPermaLink="true">https://matduggan.com/biking-through-your-feelings-in-copenhagen/</guid>
-      <pubDate>Fri, 18 Dec 2026 13:00:00 +0000</pubDate>
-      <description>matduggan.com</description>
     </item>
   </channel>
 </rss>
