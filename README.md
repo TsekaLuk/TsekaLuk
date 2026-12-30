@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 30th, 2026, 9:31:18 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/) — *Jim Nielsen’s Blog* `12-30`
+- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — *Simon Willison's Weblog* `12-30`
+- [Why can't you buy eBooks with National Book Tokens?](https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/) — *Terence Eden’s Blog* `12-30`
+- [This Week in Source Control: 30 December 2026](https://nesbitt.io/2026/12/30/this-week-in-source-control.html) — *Andrew Nesbitt* `12-30`
 - [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — *Simon Willison's Weblog* `12-30`
-- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — *Simon Willison's Weblog* `12-30`
-- [I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — *Daring Fireball* `12-30`
-- [A Brief History of Human Condition](https://matklad.github.io/2026/12/30/history-of-human-condition.html) — *matklad* `12-30`
-- [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — *Krebs on Security* `12-29`
 <!--BLOG_RADAR:end-->
 
 ---

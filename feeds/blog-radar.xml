@@ -4,7 +4,35 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Wed, 30 Dec 2026 05:51:12 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:57:40 +0000</lastBuildDate>
+    <item>
+      <title>LLM vs. MP3 Player</title>
+      <link>https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/</guid>
+      <pubDate>Wed, 30 Dec 2026 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
+    <item>
+      <title>Quoting Helen Toner</title>
+      <link>https://simonwillison.net/2026/Dec/30/helen-toner/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/helen-toner/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:44:22 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Why can't you buy eBooks with National Book Tokens?</title>
+      <link>https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/</guid>
+      <pubDate>Wed, 30 Dec 2026 12:34:56 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
+    <item>
+      <title>This Week in Source Control: 30 December 2026</title>
+      <link>https://nesbitt.io/2026/12/30/this-week-in-source-control.html</link>
+      <guid isPermaLink="true">https://nesbitt.io/2026/12/30/this-week-in-source-control.html</guid>
+      <pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+      <description>Andrew Nesbitt</description>
+    </item>
     <item>
       <title>Jarvis</title>
       <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
@@ -32,6 +60,13 @@
       <guid isPermaLink="true">https://matklad.github.io/2026/12/30/history-of-human-condition.html</guid>
       <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
       <description>matklad</description>
+    </item>
+    <item>
+      <title>Dec '26 Notes</title>
+      <link>https://susam.net/26l.html</link>
+      <guid isPermaLink="true">https://susam.net/26l.html</guid>
+      <pubDate>Wed, 30 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Susam Pal</description>
     </item>
     <item>
       <title>Happy 17th Birthday to KrebsOnSecurity.com</title>
@@ -230,7 +265,7 @@
       <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
-      <title>Happy Holidays!</title>
+      <title>Happy Holidays</title>
       <link>https://susam.net/fc.html</link>
       <guid isPermaLink="true">https://susam.net/fc.html</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
@@ -809,41 +844,6 @@
       <guid isPermaLink="true">https://nesbitt.io/2026/12/19/this-week-in-package-management.html</guid>
       <pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
       <description>Andrew Nesbitt</description>
-    </item>
-    <item>
-      <title>The Talk Show: ‘Scheme Theorists’</title>
-      <link>https://daringfireball.net/thetalkshow/2026/12/18/ep-460</link>
-      <guid isPermaLink="true">https://daringfireball.net/thetalkshow/2026/12/18/ep-460</guid>
-      <pubDate>Sat, 19 Dec 2026 03:58:20 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>advent of places - alameda non-potable pumping station</title>
-      <link>https://computer.rip/2026-12-19-advent-19.html</link>
-      <guid isPermaLink="true">https://computer.rip/2026-12-19-advent-19.html</guid>
-      <pubDate>Sat, 19 Dec 2026 00:00:00 +0000</pubDate>
-      <description>computers are bad</description>
-    </item>
-    <item>
-      <title>Ben Sandofsky’s iPhone 18 Pro Camera Review: The Everywhere Camera</title>
-      <link>https://www.lux.camera/iphone-18-pro-review/</link>
-      <guid isPermaLink="true">https://www.lux.camera/iphone-18-pro-review/</guid>
-      <pubDate>Fri, 18 Dec 2026 22:02:06 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Search open data portals and import data into Datasette (Datasette Advent Day 18)</title>
-      <link>https://simonwillison.net/2026/Dec/18/search-open-data-portals/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/search-open-data-portals/</guid>
-      <pubDate>Fri, 18 Dec 2026 21:31:00 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Ben Sandofsky’s iPhone Duo Camera Review</title>
-      <link>https://www.lux.camera/iphone-duo-camera-review/</link>
-      <guid isPermaLink="true">https://www.lux.camera/iphone-duo-camera-review/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:22:53 +0000</pubDate>
-      <description>Daring Fireball</description>
     </item>
   </channel>
 </rss>
