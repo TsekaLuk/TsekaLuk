@@ -208,11 +208,11 @@ Last Updated: Thursday, December 31st, 2026, 7:11:00 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) — *Software and Tech stories from an Insider - iDiallo.com* `12-30`
+- [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) — *Daring Fireball* `12-30`
+- [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad) — *Giles' blog* `12-30`
 - [LLM vs. MP3 Player](https://blog.jim-nielsen.com/2026/llm-vs-mp3-player/) — *Jim Nielsen’s Blog* `12-30`
-- [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/) — *Simon Willison's Weblog* `12-30`
-- [Why can't you buy eBooks with National Book Tokens?](https://shkspr.mobi/blog/2026/12/why-cant-you-buy-ebooks-with-national-book-tokens/) — *Terence Eden’s Blog* `12-30`
-- [This Week in Source Control: 30 December 2026](https://nesbitt.io/2026/12/30/this-week-in-source-control.html) — *Andrew Nesbitt* `12-30`
-- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — *Simon Willison's Weblog* `12-30`
+- [‘Clear and Present Danger: The AI Broligarchy’](https://talkingpointsmemo.com/edblog/clear-and-present-danger-the-ai-broligarchy/sharetoken/55f8c471-9d85-4531-891b-8bff8e26565a) — *Daring Fireball* `12-30`
 <!--BLOG_RADAR:end-->
 
 ---
