@@ -208,11 +208,11 @@ Last Updated: Wednesday, December 30th, 2026, 12:38:07 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/) — *Simon Willison's Weblog* `12-30`
+- [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/) — *Simon Willison's Weblog* `12-30`
+- [I Agree With This Part: ‘Humans Are So Stupid’](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd) — *Daring Fireball* `12-30`
 - [A Brief History of Human Condition](https://matklad.github.io/2026/12/30/history-of-human-condition.html) — *matklad* `12-30`
 - [Happy 17th Birthday to KrebsOnSecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/) — *Krebs on Security* `12-29`
-- [You Can’t Reorder StandBy Faces, Either](https://support.apple.com/guide/iphone/use-standby-iph878d77632/ios) — *Daring Fireball* `12-29`
-- [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/) — *Simon Willison's Weblog* `12-29`
-- [There’s No Way to Rearrange iOS Lock Screens, and Clearly There Ought to Be](https://mbbischoff.com/radars/FB26086302/) — *Daring Fireball* `12-29`
 <!--BLOG_RADAR:end-->
 
 ---

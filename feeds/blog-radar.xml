@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Tue, 29 Dec 2026 23:20:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:51:12 +0000</lastBuildDate>
+    <item>
+      <title>Jarvis</title>
+      <link>https://simonwillison.net/2026/Dec/30/jarvis/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/jarvis/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:28:11 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Quoting Amos Wenger</title>
+      <link>https://simonwillison.net/2026/Dec/30/amos-wenger/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/30/amos-wenger/</guid>
+      <pubDate>Wed, 30 Dec 2026 01:19:23 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>I Agree With This Part: ‘Humans Are So Stupid’</title>
+      <link>https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd</link>
+      <guid isPermaLink="true">https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html?unlocked_article_code=1.blE.gpBc.v_bp7RVyahCd</guid>
+      <pubDate>Wed, 30 Dec 2026 00:22:22 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
     <item>
       <title>A Brief History of Human Condition</title>
       <link>https://matklad.github.io/2026/12/30/history-of-human-condition.html</link>
@@ -195,18 +216,18 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>Endings and Beginnings</title>
-      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
-      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Armin Ronacher's Thoughts and Writings</description>
-    </item>
-    <item>
       <title>Managers, here's why you should still hire human engineers</title>
       <link>https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</link>
       <guid isPermaLink="true">https://seangoedecke.com/managers-heres-why-you-should-still-hire-human-engineers/</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Endings and Beginnings</title>
+      <link>https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/</guid>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
       <title>Happy Holidays!</title>
@@ -823,27 +844,6 @@
       <guid isPermaLink="true">https://www.lux.camera/iphone-duo-camera-review/</guid>
       <pubDate>Fri, 18 Dec 2026 20:22:53 +0000</pubDate>
       <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Tyler Stalman’s Photographer’s Review of the iPhone Duo</title>
-      <link>https://www.youtube.com/watch?v=dxF1r2BMqjU</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=dxF1r2BMqjU</guid>
-      <pubDate>Fri, 18 Dec 2026 20:15:18 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>Premium: The Hater's Guide to Supermicro</title>
-      <link>https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/</link>
-      <guid isPermaLink="true">https://www.wheresyoured.at/premium-the-haters-guide-to-supermicro/</guid>
-      <pubDate>Fri, 18 Dec 2026 20:11:33 +0000</pubDate>
-      <description>Ed Zitron's Where's Your Ed At</description>
-    </item>
-    <item>
-      <title>datasette-import-from-url 0.1a1</title>
-      <link>https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/18/datasette-import-from-url/</guid>
-      <pubDate>Fri, 18 Dec 2026 19:58:31 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
     </item>
   </channel>
 </rss>
