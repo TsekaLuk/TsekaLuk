@@ -208,11 +208,11 @@ Last Updated: Thursday, December 31st, 2026, 9:46:46 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Kieran Healy: ‘Cars and Income in New York City’](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) — *Daring Fireball* `12-31`
+- [The Federal Government Should Do Cost-Benefit Analysis of Building Codes](https://www.construction-physics.com/p/the-federal-government-should-do) — *Construction Physics* `12-31`
 - [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `12-31`
 - [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `12-31`
 - [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) — *Software and Tech stories from an Insider - iDiallo.com* `12-30`
-- [The New York Times on SpaceX Distilling Claude to Train Grok on Programming Tasks](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html?unlocked_article_code=1.b1E.GDq8.KX1rPBIQ4Mn3) — *Daring Fireball* `12-30`
-- [A metaverse for the rest of us](https://www.gilesthomas.com/2026/12/the-world-wide-wad) — *Giles' blog* `12-30`
 <!--BLOG_RADAR:end-->
 
 ---
