@@ -208,11 +208,11 @@ Last Updated: Friday, January 1st, 2027, 7:02:20 AM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
-- [Kieran Healy: ‘Cars and Income in New York City’](https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/) — *Daring Fireball* `12-31`
-- [The Federal Government Should Do Cost-Benefit Analysis of Building Codes](https://www.construction-physics.com/p/the-federal-government-should-do) — *Construction Physics* `12-31`
-- [How to install an app on your Commodore 64](https://www.anildash.com/2026/10/08/install-an-app-commodore-64/) — *Anil Dash* `12-31`
-- [NYC’s venture capitalists need to love themselves](https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/) — *Anil Dash* `12-31`
-- [I was about to delete Ladybird, but they added extensions](https://idiallo.com/byte-size/ladybird-browser-now-runs-extensions) — *Software and Tech stories from an Insider - iDiallo.com* `12-30`
+- [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2) — *Fernando Borretti* `01-01`
+- [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) — *Software and Tech stories from an Insider - iDiallo.com* `12-31`
+- [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments) — *Daring Fireball* `12-31`
+- [Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains](https://www.troyhunt.com/weekly-update-536/) — *Troy Hunt* `12-31`
+- [Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) — *Jeff Geerling* `12-31`
 <!--BLOG_RADAR:end-->
 
 ---
