@@ -208,11 +208,11 @@ Last Updated: Friday, January 1st, 2027, 10:22:19 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Flask in 2026](https://blog.miguelgrinberg.com/post/flask-in-2026) — *Miguel Grinberg's Blog* `01-01`
+- [Introducing OoOpsie](http://xania.org/202701/introducing-ooopsie?utm_source=feed&utm_medium=rss) — *Matt Godbolt’s blog* `01-01`
+- [My ears are getting worse and disk space is getting more expensive](https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/) — *Terence Eden’s Blog* `01-01`
 - [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) — *Simon Willison's Weblog* `01-01`
 - [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/) — *Eli Bendersky's website* `01-01`
-- [My 2026 Web Traffic](https://idiallo.com/blog/my-2026-web-traffic) — *Software and Tech stories from an Insider - iDiallo.com* `01-01`
-- [Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/) — *seangoedecke.com RSS feed* `01-01`
-- [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2) — *Fernando Borretti* `01-01`
 <!--BLOG_RADAR:end-->
 
 ---

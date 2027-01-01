@@ -4,7 +4,28 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 01 Jan 2027 06:17:10 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 19:40:59 +0000</lastBuildDate>
+    <item>
+      <title>Flask in 2026</title>
+      <link>https://blog.miguelgrinberg.com/post/flask-in-2026</link>
+      <guid isPermaLink="true">https://blog.miguelgrinberg.com/post/flask-in-2026</guid>
+      <pubDate>Fri, 01 Jan 2027 14:59:45 +0000</pubDate>
+      <description>Miguel Grinberg's Blog</description>
+    </item>
+    <item>
+      <title>Introducing OoOpsie</title>
+      <link>http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</link>
+      <guid isPermaLink="true">http://xania.org/202701/introducing-ooopsie?utm_source=feed&amp;utm_medium=rss</guid>
+      <pubDate>Fri, 01 Jan 2027 13:24:00 +0000</pubDate>
+      <description>Matt Godbolt’s blog</description>
+    </item>
+    <item>
+      <title>My ears are getting worse and disk space is getting more expensive</title>
+      <link>https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/</link>
+      <guid isPermaLink="true">https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/</guid>
+      <pubDate>Fri, 01 Jan 2027 12:34:55 +0000</pubDate>
+      <description>Terence Eden’s Blog</description>
+    </item>
     <item>
       <title>Quoting Ben Collins</title>
       <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
@@ -32,6 +53,13 @@
       <guid isPermaLink="true">https://seangoedecke.com/moral-mazes/</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>Agents Don’t Hallucinate</title>
+      <link>https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</link>
+      <guid isPermaLink="true">https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>Armin Ronacher's Thoughts and Writings</description>
     </item>
     <item>
       <title>Books I Enjoyed In 2026H2</title>
@@ -123,20 +151,6 @@
       <guid isPermaLink="true">https://evanhahn.com/notes-from-december-2026/</guid>
       <pubDate>Thu, 31 Dec 2026 06:00:00 +0000</pubDate>
       <description>Evan Hahn</description>
-    </item>
-    <item>
-      <title>How to install an app on your Commodore 64</title>
-      <link>https://www.anildash.com/2026/10/08/install-an-app-commodore-64/</link>
-      <guid isPermaLink="true">https://www.anildash.com/2026/10/08/install-an-app-commodore-64/</guid>
-      <pubDate>Thu, 31 Dec 2026 05:32:08 +0000</pubDate>
-      <description>Anil Dash</description>
-    </item>
-    <item>
-      <title>NYC’s venture capitalists need to love themselves</title>
-      <link>https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</link>
-      <guid isPermaLink="true">https://www.anildash.com/2026/11/03/nyc-venture-capitalists-love-themselves/</guid>
-      <pubDate>Thu, 31 Dec 2026 05:32:08 +0000</pubDate>
-      <description>Anil Dash</description>
     </item>
     <item>
       <title>I was about to delete Ladybird, but they added extensions</title>
@@ -830,20 +844,6 @@
       <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/links-links-links/</guid>
       <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
       <description>Jim Nielsen’s Blog</description>
-    </item>
-    <item>
-      <title>Weekly Update 535: Live From Oslo With Stefán</title>
-      <link>https://www.troyhunt.com/weekly-update-535/</link>
-      <guid isPermaLink="true">https://www.troyhunt.com/weekly-update-535/</guid>
-      <pubDate>Mon, 21 Dec 2026 17:40:04 +0000</pubDate>
-      <description>Troy Hunt</description>
-    </item>
-    <item>
-      <title>Shape vs Position</title>
-      <link>https://www.johndcook.com/blog/2026/12/21/shape-vs-position/</link>
-      <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/21/shape-vs-position/</guid>
-      <pubDate>Mon, 21 Dec 2026 15:09:10 +0000</pubDate>
-      <description>John D. Cook</description>
     </item>
   </channel>
 </rss>
