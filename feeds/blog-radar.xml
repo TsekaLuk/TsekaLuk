@@ -4,13 +4,55 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Thu, 31 Dec 2026 23:21:26 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 06:17:10 +0000</lastBuildDate>
+    <item>
+      <title>Quoting Ben Collins</title>
+      <link>https://simonwillison.net/2027/Jan/1/ben-collins/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/ben-collins/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:39:12 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Summary of reading: October - December 2026</title>
+      <link>https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/</link>
+      <guid isPermaLink="true">https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/</guid>
+      <pubDate>Fri, 01 Jan 2027 01:06:00 +0000</pubDate>
+      <description>Eli Bendersky's website</description>
+    </item>
+    <item>
+      <title>My 2026 Web Traffic</title>
+      <link>https://idiallo.com/blog/my-2026-web-traffic</link>
+      <guid isPermaLink="true">https://idiallo.com/blog/my-2026-web-traffic</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:01 +0000</pubDate>
+      <description>Software and Tech stories from an Insider - iDiallo.com</description>
+    </item>
+    <item>
+      <title>Moral mazes in big tech companies</title>
+      <link>https://seangoedecke.com/moral-mazes/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/moral-mazes/</guid>
+      <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
+    </item>
     <item>
       <title>Books I Enjoyed In 2026H2</title>
       <link>https://borretti.me/article/books-i-enjoyed-in-2026h2</link>
       <guid isPermaLink="true">https://borretti.me/article/books-i-enjoyed-in-2026h2</guid>
       <pubDate>Fri, 01 Jan 2027 00:00:00 +0000</pubDate>
       <description>Fernando Borretti</description>
+    </item>
+    <item>
+      <title>unkernel</title>
+      <link>https://simonwillison.net/2026/Dec/31/unkernel/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/unkernel/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:47:39 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Grok 5 and River-1-Base</title>
+      <link>https://simonwillison.net/2026/Dec/31/grok-5-river-1/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/31/grok-5-river-1/</guid>
+      <pubDate>Thu, 31 Dec 2026 23:33:36 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
     </item>
     <item>
       <title>You Were Never Getting That Job</title>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">https://www.johndcook.com/blog/2026/12/21/shape-vs-position/</guid>
       <pubDate>Mon, 21 Dec 2026 15:09:10 +0000</pubDate>
       <description>John D. Cook</description>
-    </item>
-    <item>
-      <title>Before coming up with a solution to a problem, make sure it’s the right problem: Point clustering</title>
-      <link>https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</link>
-      <guid isPermaLink="true">https://devblogs.microsoft.com/oldnewthing/20261221-00/?p=112968/</guid>
-      <pubDate>Mon, 21 Dec 2026 15:00:00 +0000</pubDate>
-      <description>The Old New Thing</description>
-    </item>
-    <item>
-      <title>Gadget Review: Cheap ZigBee Presence Detector ★★★★☆</title>
-      <link>https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/</link>
-      <guid isPermaLink="true">https://shkspr.mobi/blog/2026/12/gadget-review-cheap-zigbee-presence-detector/</guid>
-      <pubDate>Mon, 21 Dec 2026 12:34:42 +0000</pubDate>
-      <description>Terence Eden’s Blog</description>
-    </item>
-    <item>
-      <title>The NetBSD Underneath: Xen, NVMM and ZFS</title>
-      <link>https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</link>
-      <guid isPermaLink="true">https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/</guid>
-      <pubDate>Mon, 21 Dec 2026 08:35:00 +0000</pubDate>
-      <description>IT Notes</description>
-    </item>
-    <item>
-      <title>Fetching and streaming user-provided URLs with safehttpx</title>
-      <link>https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/</guid>
-      <pubDate>Mon, 21 Dec 2026 04:55:00 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Proposal for Anubis v2's configuration parser via HCL</title>
-      <link>https://xeiaso.net/blog/2026/anubis-v2-hcl/</link>
-      <guid isPermaLink="true">https://xeiaso.net/blog/2026/anubis-v2-hcl/</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Xe Iaso's blog</description>
-    </item>
-    <item>
-      <title>Human Knowledge and Misuse Risk</title>
-      <link>https://borretti.me/article/human-knowledge-and-misuse-risk</link>
-      <guid isPermaLink="true">https://borretti.me/article/human-knowledge-and-misuse-risk</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <description>Fernando Borretti</description>
     </item>
   </channel>
 </rss>

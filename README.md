@@ -208,11 +208,11 @@ Last Updated: Friday, January 1st, 2027, 12:58:57 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Quoting Ben Collins](https://simonwillison.net/2027/Jan/1/ben-collins/) — *Simon Willison's Weblog* `01-01`
+- [Summary of reading: October - December 2026](https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/) — *Eli Bendersky's website* `01-01`
+- [My 2026 Web Traffic](https://idiallo.com/blog/my-2026-web-traffic) — *Software and Tech stories from an Insider - iDiallo.com* `01-01`
+- [Moral mazes in big tech companies](https://seangoedecke.com/moral-mazes/) — *seangoedecke.com RSS feed* `01-01`
 - [Books I Enjoyed In 2026H2](https://borretti.me/article/books-i-enjoyed-in-2026h2) — *Fernando Borretti* `01-01`
-- [You Were Never Getting That Job](https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job) — *Software and Tech stories from an Insider - iDiallo.com* `12-31`
-- [★ The Ten Badge Commandments](https://daringfireball.net/2026/12/the_ten_badge_commandments) — *Daring Fireball* `12-31`
-- [Weekly Update 536: live with Scott Helme from a cabin in the Norwegian mountains](https://www.troyhunt.com/weekly-update-536/) — *Troy Hunt* `12-31`
-- [Wake-on-LAN on a Raspberry Pi 5 (macOS only)](https://www.jeffgeerling.com/blog/2026/wake-on-lan-on-a-raspberry-pi-5-macos-only/) — *Jeff Geerling* `12-31`
 <!--BLOG_RADAR:end-->
 
 ---
