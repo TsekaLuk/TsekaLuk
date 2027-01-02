@@ -4,7 +4,49 @@
     <title>TsekaLuk Blog Radar</title>
     <link>https://github.com/TsekaLuk/TsekaLuk</link>
     <description>Merged feed from 92 subscriptions</description>
-    <lastBuildDate>Fri, 01 Jan 2027 19:40:59 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:42:51 +0000</lastBuildDate>
+    <item>
+      <title>Stewart Brand has died</title>
+      <link>https://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html</link>
+      <guid isPermaLink="true">https://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html</guid>
+      <pubDate>Sat, 02 Jan 2027 05:38:31 +0000</pubDate>
+      <description>Old Vintage Computing Research</description>
+    </item>
+    <item>
+      <title>Ten reasons to be optimistic about software engineering and AI</title>
+      <link>https://seangoedecke.com/reasons-to-be-optimistic/</link>
+      <guid isPermaLink="true">https://seangoedecke.com/reasons-to-be-optimistic/</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
+      <description>seangoedecke.com RSS feed</description>
+    </item>
+    <item>
+      <title>2026 in LLMs: The year of tools in a loop</title>
+      <link>https://simonwillison.net/2027/Jan/1/2026-in-llms/</link>
+      <guid isPermaLink="true">https://simonwillison.net/2027/Jan/1/2026-in-llms/</guid>
+      <pubDate>Fri, 01 Jan 2027 23:58:18 +0000</pubDate>
+      <description>Simon Willison's Weblog</description>
+    </item>
+    <item>
+      <title>Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’</title>
+      <link>https://matthewbutterick.com/chron/domination.html</link>
+      <guid isPermaLink="true">https://matthewbutterick.com/chron/domination.html</guid>
+      <pubDate>Fri, 01 Jan 2027 21:50:50 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>‘Will We All Go Together When We Go?’</title>
+      <link>https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/</link>
+      <guid isPermaLink="true">https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:53:17 +0000</pubDate>
+      <description>Daring Fireball</description>
+    </item>
+    <item>
+      <title>Building an Understanding Before Building</title>
+      <link>https://blog.jim-nielsen.com/2027/building-an-understanding/</link>
+      <guid isPermaLink="true">https://blog.jim-nielsen.com/2027/building-an-understanding/</guid>
+      <pubDate>Fri, 01 Jan 2027 19:00:00 +0000</pubDate>
+      <description>Jim Nielsen’s Blog</description>
+    </item>
     <item>
       <title>Flask in 2026</title>
       <link>https://blog.miguelgrinberg.com/post/flask-in-2026</link>
@@ -83,7 +125,7 @@
       <description>Simon Willison's Weblog</description>
     </item>
     <item>
-      <title>You Were Never Getting That Job</title>
+      <title>I found out why they post fake job listing</title>
       <link>https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job</link>
       <guid isPermaLink="true">https://idiallo.com/byte-size/that-hr-policy-prevents-you-from-getting-the-job</guid>
       <pubDate>Thu, 31 Dec 2026 23:08:01 +0000</pubDate>
@@ -802,48 +844,6 @@
       <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/artificial-analysis/</guid>
       <pubDate>Mon, 21 Dec 2026 23:59:32 +0000</pubDate>
       <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you</title>
-      <link>https://simonwillison.net/2026/Dec/21/claude-5-6/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/claude-5-6/</guid>
-      <pubDate>Mon, 21 Dec 2026 23:47:39 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge</title>
-      <link>https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</link>
-      <guid isPermaLink="true">https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/</guid>
-      <pubDate>Mon, 21 Dec 2026 23:05:56 +0000</pubDate>
-      <description>Krebs on Security</description>
-    </item>
-    <item>
-      <title>VC time travelling in Emacs</title>
-      <link>https://entropicthoughts.com/time-travelling-with-vc-mode</link>
-      <guid isPermaLink="true">https://entropicthoughts.com/time-travelling-with-vc-mode</guid>
-      <pubDate>Mon, 21 Dec 2026 23:00:00 +0000</pubDate>
-      <description>Entropic Thoughts</description>
-    </item>
-    <item>
-      <title>Datasette Files (Datasette Advent Day 21)</title>
-      <link>https://simonwillison.net/2026/Dec/21/datasette-files/</link>
-      <guid isPermaLink="true">https://simonwillison.net/2026/Dec/21/datasette-files/</guid>
-      <pubDate>Mon, 21 Dec 2026 20:27:51 +0000</pubDate>
-      <description>Simon Willison's Weblog</description>
-    </item>
-    <item>
-      <title>A Two-Minute Taste of Newsmax</title>
-      <link>https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c</link>
-      <guid isPermaLink="true">https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c</guid>
-      <pubDate>Mon, 21 Dec 2026 19:03:40 +0000</pubDate>
-      <description>Daring Fireball</description>
-    </item>
-    <item>
-      <title>A Link To Links About Links</title>
-      <link>https://blog.jim-nielsen.com/2026/links-links-links/</link>
-      <guid isPermaLink="true">https://blog.jim-nielsen.com/2026/links-links-links/</guid>
-      <pubDate>Mon, 21 Dec 2026 19:00:00 +0000</pubDate>
-      <description>Jim Nielsen’s Blog</description>
     </item>
   </channel>
 </rss>
