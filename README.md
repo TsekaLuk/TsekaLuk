@@ -208,11 +208,11 @@ Last Updated: Saturday, January 2nd, 2027, 8:54:39 PM
 *What I'm reading — auto-updated from 80+ subscribed tech blogs.*
 
 <!--BLOG_RADAR:start-->
+- [Reading List 01/02/27](https://www.construction-physics.com/p/reading-list-010227) — *Construction Physics* `01-02`
+- [My First iPhone ★★⯪☆☆](https://shkspr.mobi/blog/2027/01/my-first-iphone/) — *Terence Eden’s Blog* `01-02`
+- [This Week in Package Management: 2 January 2027](https://nesbitt.io/2027/01/02/this-week-in-package-management.html) — *Andrew Nesbitt* `01-02`
+- [No more trivial problems](https://simonwillison.net/2027/Jan/2/trivial/) — *Simon Willison's Weblog* `01-02`
 - [Stewart Brand has died](https://oldvcr.blogspot.com/2027/01/stewart-brand-has-died.html) — *Old Vintage Computing Research* `01-02`
-- [Ten reasons to be optimistic about software engineering and AI](https://seangoedecke.com/reasons-to-be-optimistic/) — *seangoedecke.com RSS feed* `01-02`
-- [2026 in LLMs: The year of tools in a loop](https://simonwillison.net/2027/Jan/1/2026-in-llms/) — *Simon Willison's Weblog* `01-01`
-- [Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’](https://matthewbutterick.com/chron/domination.html) — *Daring Fireball* `01-01`
-- [‘Will We All Go Together When We Go?’](https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/) — *Daring Fireball* `01-01`
 <!--BLOG_RADAR:end-->
 
 ---
